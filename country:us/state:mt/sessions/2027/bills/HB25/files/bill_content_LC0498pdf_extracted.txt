@@ -1,0 +1,621 @@
+Title: 
+Official Title: 
+Source: versions - LC0498.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0498
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE CHILDREN, FAMILIES, HEALTH AND HUMAN SERVICES INTERIM COMMITTEE
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT ADOPTING THE EMERGENCY MEDICAL SERVICES
+6 PERSONNEL LICENSURE INTERSTATE COMPACT; PROVIDING RULEMAKING AUTHORITY; PROVIDING
+7 DEFINITIONS; CREATING A FINGERPRINT BACKGROUND CHECK REQUIREMENT FOR LICENSURE;
+8 ESTABLISHING LICENSURE DATA-SHARING REQUIREMENTS; EXPANDING THE DEPARTMENT OF
+9 LABOR AND INDUSTRY'S RULEMAKING AUTHORITY FOR EMERGENCY CARE PROVIDER LICENSURE
+10 TO INCLUDE RULES RELATED TO LICENSURE DATA SHARING; AND AMENDING SECTION 50-6-203,
+11 MCA.”
+12
+13 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+14
+15 NEW SECTION. Section 1. Emergency medical services personnel licensure interstate
+16 compact -- enactment.
+17 SECTION 1. PURPOSE
+18 In order to protect the public through verification of competency and ensure accountability for patient
+19 care related activities, all states license emergency medical services (EMS) personnel, such as emergency
+20 medical technicians (EMTs), advanced EMTs, and paramedics. This compact is intended to facilitate the day-
+21 to-day movement of EMS personnel across state boundaries in the performance of their EMS duties as
+22 assigned by an appropriate authority and authorize state EMS offices to afford immediate legal recognition to
+23 EMS personnel licensed in a member state.
+24 This compact recognizes that states have a vested interest in protecting the public's health and safety
+25 through their licensing and regulation of EMS personnel and that such state regulation shared among the
+26 member states will best protect public health and safety. This compact is designed to achieve the following
+27 purposes and objectives:
+28 (1) increase public access to EMS personnel;
+- 1 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (2) enhance the states' ability to protect the public's health and safety, especially patient safety;
+2 (3) encourage the cooperation of member states in the areas of EMS personnel licensure and
+3 regulation;
+4 (4) support licensing of military members who are separating from an active-duty tour and their
+5 spouses;
+6 (5) facilitate the exchange of information between member states regarding EMS personnel
+7 licensure, adverse action, and significant investigatory information;
+8 (6) promote compliance with the laws governing EMS personnel practice in each member state;
+9 and
+10 (7) invest all member states with the authority to hold EMS personnel accountable through the
+11 mutual recognition of member state licenses.
+12 SECTION 2. DEFINITIONS
+13 In this compact:
+14 (1) "Advanced emergency medical technician (AEMT)" means an individual licensed with cognitive
+15 knowledge and a scope of practice that corresponds to that level in the national EMS education standards and
+16 national EMS scope of practice model.
+17 (2) "Adverse action" means any administrative, civil, equitable, or criminal action permitted by a
+18 state's laws that may be imposed against licensed EMS personnel by a state EMS authority or state court,
+19 including but not limited to actions against an individual's license such as revocation, suspension, probation,
+20 consent agreement, monitoring or other limitation or encumbrance on the individual's practice, letters of
+21 reprimand or admonition, fines, criminal convictions, and state court judgments enforcing adverse actions by
+22 the state EMS authority.
+23 (3) "Alternative program" means a voluntary, nondisciplinary substance abuse recovery program
+24 approved by a state EMS authority.
+25 (4) "Certification" means the successful verification of entry-level cognitive and psychomotor
+26 competency using a reliable, validated, and legally defensible examination.
+27 (5) "Commission" means the national administrative body of which all states that have enacted the
+28 compact are members.
+- 2 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (6) "Emergency medical technician (EMT)" means an individual licensed with cognitive knowledge
+2 and a scope of practice that corresponds to that level in the national EMS education standards and national
+3 EMS scope of practice model.
+4 (7) "Home state" means a member state where an individual is licensed to practice emergency
+5 medical services.
+6 (8) "License" means the authorization by a state for an individual to practice as an EMT, AEMT,
+7 paramedic, or a level in between EMT and paramedic.
+8 (9) "Medical director" means a physician licensed in a member state who is accountable for the
+9 care delivered by EMS personnel.
+10 (10) "Member state" means a state that has enacted this compact.
+11 (11) "Paramedic" means an individual licensed with cognitive knowledge and a scope of practice
+12 that corresponds to that level in the national EMS education standards and national EMS scope of practice
+13 model.
+14 (12) "Privilege to practice" means an individual's authority to deliver emergency medical services in
+15 remote states as authorized under this compact.
+16 (13) "Remote state" means a member state in which an individual is not licensed.
+17 (14) "Restricted" means the outcome of an adverse action that limits a license or the privilege to
+18 practice.
+19 (15) "Rule" means a written statement by the interstate commission promulgated pursuant to
+20 Section 12 of this compact that is of general applicability; implements, interprets, or prescribes a policy or
+21 provision of the compact; or is an organizational, procedural, or practice requirement of the commission and
+22 has the force and effect of statutory law in a member state and includes the amendment, repeal, or suspension
+23 of an existing rule.
+24 (16) "Scope of practice" means defined parameters of various duties or services that may be
+25 provided by an individual with specific credentials. Whether regulated by rule, statute, or court decision, it tends
+26 to represent the limits of services an individual may perform.
+27 (17) "Significant investigatory information" means:
+28 (a) investigative information that a state EMS authority, after a preliminary inquiry that includes
+- 3 - LC 498
+
+70th Legislature 2027 LC 0498
+1 notification and an opportunity to respond if required by state law, has reason to believe, if proved true, would
+2 result in the imposition of an adverse action on a license or privilege to practice; or
+3 (b) investigative information that indicates that the individual represents an immediate threat to
+4 public health and safety regardless of whether the individual has been notified and had an opportunity to
+5 respond.
+6 (18) "State" means any state, commonwealth, district, or territory of the United States.
+7 (19) "State EMS authority" means the board, office, or other agency with the legislative mandate to
+8 license EMS personnel.
+9 SECTION 3. HOME STATE LICENSURE
+10 (1) Any member state in which an individual holds a current license shall be deemed a home state
+11 for purposes of this compact.
+12 (2) Any member state may require an individual to obtain and retain a license to be authorized to
+13 practice in the member state under circumstances not authorized by the privilege to practice under the terms of
+14 this compact.
+15 (3) A home state's license authorizes an individual to practice in a remote state under the privilege
+16 to practice only if the home state:
+17 (a) currently requires the use of the national registry of emergency medical technicians (NREMT)
+18 examination as a condition of issuing initial licenses at the EMT and paramedic levels;
+19 (b) has a mechanism in place for receiving and investigating complaints about individuals;
+20 (c) notifies the commission, in compliance with the terms herein, of any adverse action or
+21 significant investigatory information regarding an individual;
+22 (d) requires a criminal background check of all applicants for initial licensure, including the use of
+23 the results of fingerprint or other biometric data checks compliant with the requirements of the federal bureau of
+24 investigation with the exception of federal employees who have suitability determination in accordance with 5
+25 CFR 731.202 and submit documentation of such as promulgated in the rules of the commission; and
+26 (e) complies with the rules of the commission.
+27 SECTION 4. COMPACT PRIVILEGE TO PRACTICE
+28 (1) Member states shall recognize the privilege to practice of an individual licensed in another
+- 4 - LC 498
+
+70th Legislature 2027 LC 0498
+1 member state that is in conformance with Section 3.
+2 (2) To exercise the privilege to practice under the terms and provisions of this compact, an
+3 individual must:
+4 (a) be at least 18 years of age;
+5 (b) possess a current unrestricted license in a member state as an EMT, AEMT, paramedic, or
+6 state recognized and licensed level with a scope of practice and authority between EMT and paramedic; and
+7 (c) practice under the supervision of a medical director, provided that for individuals exercising the
+8 privilege to practice in the state of Montana, this requirement may be satisfied by practice under the supervision
+9 of a physician assistant who is authorized to serve as an EMS medical director pursuant to Montana law and
+10 rules of the Montana board of medical examiners.
+11 (3) An individual providing patient care in a remote state under the privilege to practice shall
+12 function within the scope of practice authorized by the home state unless and until modified by an appropriate
+13 authority in the remote state as may be defined in the rules of the commission.
+14 (4) Except as provided in Section 4, subsection 3, an individual practicing in a remote state will be
+15 subject to the remote state's authority and laws. A remote state may, in accordance with due process and that
+16 state's laws, restrict, suspend, or revoke an individual's privilege to practice in the remote state and may take
+17 any other necessary actions to protect the health and safety of its citizens. If a remote state takes action, it shall
+18 promptly notify the home state and the commission.
+19 (5) If an individual's license in any home state is restricted or suspended, the individual shall not be
+20 eligible to practice in a remote state under the privilege to practice until the individual's home state license is
+21 restored.
+22 (6) If an individual's privilege to practice in any remote state is restricted, suspended, or revoked,
+23 the individual shall not be eligible to practice in any remote state until the individual's privilege to practice is
+24 restored.
+25 SECTION 5. CONDITIONS OF PRACTICE IN A REMOTE STATE
+26 An individual may practice in a remote state under a privilege to practice only in the performance of the
+27 individual's EMS duties as assigned by an appropriate authority, as defined in the rules of the commission, and
+28 under the following circumstances:
+- 5 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (1) the individual originates a patient transport in a home state and transports the patient to a
+2 remote state;
+3 (2) the individual originates in the home state and enters a remote state to pick up a patient and
+4 provide care and transport of the patient to the home state;
+5 (3) the individual enters a remote state to provide patient care and/or transport within that remote
+6 state;
+7 (4) the individual enters a remote state to pick up a patient and provide care and transport to a
+8 third member state; or
+9 (5) other conditions as determined by rules promulgated by the commission.
+10 SECTION 6. RELATIONSHIP TO EMERGENCY MANAGEMENT ASSISTANCE COMPACT
+11 Upon a member state's governor's declaration of a state of emergency or disaster that activates the
+12 emergency management assistance compact (EMAC), all relevant terms and provisions of EMAC shall apply
+13 and to the extent any terms or provisions of this compact conflicts with EMAC, the terms of EMAC shall prevail
+14 with respect to any individual practicing in the remote state in response to such declaration.
+15 SECTION 7. VETERANS, SERVICE MEMBERS SEPARATING FROM ACTIVE-DUTY MILITARY, AND THEIR
+16 SPOUSES
+17 (1) Member states shall consider a veteran, active military service member, and member of the
+18 national guard and reserves separating from an active-duty tour, and a spouse thereof, who holds a current
+19 valid and unrestricted NREMT certification at or above the level of the state license being sought as satisfying
+20 the minimum training and examination requirements for such licensure.
+21 (2) Member states shall expedite the processing of licensure applications submitted by veterans,
+22 active military service members, and members of the national guard and reserves separating from an active-
+23 duty tour, and their spouses.
+24 (3) All individuals functioning with a privilege to practice under this Section remain subject to the
+25 adverse actions provisions of Section 8.
+26 SECTION 8. ADVERSE ACTIONS
+27 (1) A home state shall have exclusive power to impose adverse action against an individual's
+28 license issued by the home state.
+- 6 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (2) If an individual's license in any home state is restricted or suspended, the individual shall not be
+2 eligible to practice in a remote state under the privilege to practice until the individual's home state license is
+3 restored.
+4 (a) All home state adverse action orders shall include a statement that the individual's compact
+5 privileges are inactive. The order may allow the individual to practice in remote states with prior written
+6 authorization from both the home state and remote state's EMS authority.
+7 (b) An individual currently subject to adverse action in the home state shall not practice in any
+8 remote state without prior written authorization from both the home state and remote state's EMS authority.
+9 (3) A member state shall report adverse actions and any occurrences that the individual's compact
+10 privileges are restricted, suspended, or revoked to the commission in accordance with the rules of the
+11 commission.
+12 (4) A remote state may take adverse action on an individual's privilege to practice within that state.
+13 (5) Any member state may take adverse action against an individual's privilege to practice in that
+14 state based on the factual findings of another member state, so long as each state follows its own procedures
+15 for imposing such adverse action.
+16 (6) A home state's EMS authority shall investigate and take appropriate action with respect to
+17 reported conduct in a remote state as it would if such conduct had occurred within the home state. In such
+18 cases, the home state's law shall control in determining the appropriate adverse action.
+19 (7) Nothing in this compact shall override a member state's decision that participation in an
+20 alternative program may be used in lieu of adverse action and that such participation shall remain nonpublic if
+21 required by the member state's laws. Member states must require individuals who enter any alternative
+22 programs to agree not to practice in any other member state during the term of the alternative program without
+23 prior authorization from such other member state.
+24 SECTION 9. ADDITIONAL POWERS INVESTED IN A MEMBER STATE'S EMS AUTHORITY
+25 A member state's EMS authority, in addition to any other powers granted under state law, is authorized
+26 under this compact to:
+27 (1) issue subpoenas for both hearings and investigations that require the attendance and
+28 testimony of witnesses and the production of evidence. Subpoenas issued by a member state's EMS authority
+- 7 - LC 498
+
+70th Legislature 2027 LC 0498
+1 for the attendance and testimony of witnesses, and/or the production of evidence from another member state,
+2 shall be enforced in the remote state by any court of competent jurisdiction, according to that court's practice
+3 and procedure in considering subpoenas issued in its own proceedings. The issuing state EMS authority shall
+4 pay any witness fees, travel expenses, mileage, and other fees required by the service statutes of the state
+5 where the witnesses and/or evidence are located; and
+6 (2) issue cease and desist orders to restrict, suspend, or revoke an individual's privilege to practice
+7 in the state.
+8 SECTION 10. ESTABLISHMENT OF THE INTERSTATE COMMISSION FOR EMS PERSONNEL PRACTICE
+9 (1) The compact states hereby create and establish a joint public agency known as the interstate
+10 commission for EMS personnel practice.
+11 (a) The commission is a body politic and an instrumentality of the compact states.
+12 (b) Venue is proper and judicial proceedings by or against the commission shall be brought solely
+13 and exclusively in a court of competent jurisdiction where the principal office of the commission is located. The
+14 commission may waive venue and jurisdictional defenses to the extent it adopts or consents to participate in
+15 alternative dispute resolution proceedings.
+16 (c) Nothing in this compact shall be construed to be a waiver of sovereign immunity.
+17 (2) Membership, voting, and meetings.
+18 (a) Each member state shall have and be limited to one delegate. The responsible official of the
+19 state EMS authority or the official's designee shall be the delegate to this compact for each member state. Any
+20 delegate may be removed or suspended from office as provided by the law of the state from which the delegate
+21 is appointed. Any vacancy occurring in the commission shall be filled in accordance with the laws of the
+22 member state in which the vacancy exists. In the event that more than one board, office, or other agency with
+23 the legislative mandate to license EMS personnel at and above the level of EMT exists, the governor of the
+24 state will determine which entity will be responsible for assigning the delegate.
+25 (b) Each delegate shall be entitled to one vote with regard to the promulgation of rules and
+26 creation of bylaws and shall otherwise have an opportunity to participate in the business and affairs of the
+27 commission. A delegate shall vote in person or by such other means as provided in the bylaws. The bylaws
+28 may provide for delegates' participation in meetings by telephone or other means of communication.
+- 8 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (c) The commission shall meet at least once during each calendar year. Additional meetings shall
+2 be held as set forth in the bylaws.
+3 (d) All meetings shall be open to the public, and public notice of meetings shall be given in the
+4 same manner as required under the rulemaking provisions in Section 12.
+5 (e) The commission may convene in a closed, nonpublic meeting if the commission must discuss:
+6 (i) noncompliance of a member state with its obligations under the compact;
+7 (ii) the employment, compensation, discipline or other personnel matters, practices or procedures
+8 related to specific employees or other matters related to the commission's internal personnel practices and
+9 procedures;
+10 (iii) current, threatened, or reasonably anticipated litigation;
+11 (iv) negotiation of contracts for the purchase or sale of goods, services, or real estate;
+12 (v) accusing any person of a crime or formally censuring any person;
+13 (vi) disclosure of trade secrets or commercial or financial information that is privileged or
+14 confidential;
+15 (vii) disclosure of information of a personal nature where disclosure would constitute a clearly
+16 unwarranted invasion of personal privacy;
+17 (viii) disclosure of investigatory records compiled for law enforcement purposes;
+18 (ix) disclosure of information related to any investigatory reports prepared by or on behalf of or for
+19 use of the commission or other committee charged with responsibility of investigation or determination of
+20 compliance issues pursuant to the compact; or
+21 (x) matters specifically exempted from disclosure by federal or member state statute.
+22 (f) If a meeting, or portion of a meeting, is closed pursuant to this provision, the commission's
+23 legal counsel or designee shall certify that the meeting may be closed and shall reference each relevant
+24 exempting provision. The commission shall keep minutes that fully and clearly describe all matters discussed in
+25 a meeting and shall provide a full and accurate summary of actions taken, and the reasons therefore, including
+26 a description of the views expressed. All documents considered in connection with an action shall be identified
+27 in such minutes. All minutes and documents of a closed meeting shall remain under seal, subject to release by
+28 a majority vote of the commission or order of a court of competent jurisdiction.
+- 9 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (3) The commission shall, by a majority vote of the delegates, prescribe bylaws and/or rules to
+2 govern its conduct as may be necessary or appropriate to carry out the purposes and exercise the powers of
+3 the compact, including but not limited to:
+4 (a) establishing the fiscal year of the commission;
+5 (b) providing reasonable standards and procedures:
+6 (i) for the establishment and meetings of other committees; and
+7 (ii) governing any general or specific delegation of any authority or function of the commission;
+8 (c) providing reasonable procedures for calling and conducting meetings of the commission,
+9 ensuring reasonable advance notice of all meetings, and providing an opportunity for attendance of such
+10 meetings by interested parties, with enumerated exceptions designed to protect the public's interest, the privacy
+11 of individuals, and proprietary information, including trade secrets. The commission may meet in closed session
+12 only after a majority of the membership votes to close a meeting in whole or in part. As soon as practicable, the
+13 commission must make public a copy of the vote to close the meeting revealing the vote of each member with
+14 no proxy votes allowed;
+15 (d) establishing the titles, duties and authority, and reasonable procedures for the election of the
+16 officers of the commission;
+17 (e) providing reasonable standards and procedures for the establishment of the personnel policies
+18 and programs of the commission. Notwithstanding any civil service or other similar laws of any member state,
+19 the bylaws shall exclusively govern the personnel policies and programs of the commission;
+20 (f) promulgating a code of ethics to address permissible and prohibited activities of commission
+21 members and employees; and
+22 (g) providing a mechanism for winding up the operations of the commission and the equitable
+23 disposition of any surplus funds that may exist after the termination of the compact after the payment and/or
+24 reserving of all of its debts and obligations.
+25 (4) The commission shall:
+26 (a) publish its bylaws and file a copy thereof, and a copy of any amendment thereto, with the
+27 appropriate agency or officer in each of the member states, if any;
+28 (b) maintain its financial records in accordance with the bylaws; and
+- 10 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (c) meet and take such actions as are consistent with the provisions of this compact and the
+2 bylaws.
+3 (5) The commission shall have the following powers:
+4 (a) the authority to promulgate uniform rules to facilitate and coordinate implementation and
+5 administration of this compact. The rules shall have the force and effect of law and shall be binding in all
+6 member states;
+7 (b) to bring and prosecute legal proceedings or actions in the name of the commission, provided
+8 that the standing of any state EMS authority or other regulatory body responsible for EMS personnel licensure
+9 to sue or be sued under applicable law shall not be affected;
+10 (c) to purchase and maintain insurance and bonds;
+11 (d) to borrow, accept, or contract for services of personnel, including, but not limited to, employees
+12 of a member state;
+13 (e) to hire employees, elect or appoint officers, fix compensation, define duties, grant such
+14 individuals appropriate authority to carry out the purposes of the compact, and to establish the commission's
+15 personnel policies and programs relating to conflicts of interest, qualifications of personnel, and other related
+16 personnel matters;
+17 (f) to accept any and all appropriate donations and grants of money, equipment, supplies,
+18 materials and services, and to receive, utilize and dispose of the same; provided that at all times the
+19 commission shall strive to avoid any appearance of impropriety and/or conflict of interest;
+20 (g) to lease, purchase, accept appropriate gifts or donations of, or otherwise to own, hold, improve
+21 or use, any property, real, personal, or mixed; provided that at all times the commission shall strive to avoid any
+22 appearance of impropriety;
+23 (h) to sell, convey, mortgage, pledge, lease, exchange, abandon, or otherwise dispose of any
+24 property real, personal, or mixed;
+25 (i) to establish a budget and make expenditures;
+26 (j) to borrow money;
+27 (k) to appoint committees, including advisory committees comprised of members, state regulators,
+28 state legislators or their representatives, and consumer representatives, and such other interested persons as
+- 11 - LC 498
+
+70th Legislature 2027 LC 0498
+1 may be designated in this compact and the bylaws;
+2 (l) to provide and receive information from, and to cooperate with, law enforcement agencies;
+3 (m) to adopt and use an official seal; and
+4 (n) to perform such other functions as may be necessary or appropriate to achieve the purposes of
+5 this compact consistent with the state regulation of EMS personnel licensure and practice.
+6 (6) Financing of the commission.
+7 (a) The commission shall pay, or provide for the payment of, the reasonable expenses of its
+8 establishment, organization, and ongoing activities.
+9 (b) The commission may accept any and all appropriate revenue sources, donations, and grants of
+10 money, equipment, supplies, materials, and services.
+11 (c) The commission may levy on and collect an annual assessment from each member state or
+12 impose fees on other parties to cover the cost of the operations and activities of the commission and its staff,
+13 which must be in a total amount sufficient to cover its annual budget as approved each year for which revenue
+14 is not provided by other sources. The aggregate annual assessment amount shall be allocated based upon a
+15 formula to be determined by the commission, which shall promulgate a rule binding upon all member states.
+16 (d) The commission shall not incur obligations of any kind prior to securing the funds adequate to
+17 meet the same; nor shall the commission pledge the credit of any of the member states, except by and with the
+18 authority of the member state.
+19 (e) The commission shall keep accurate accounts of all receipts and disbursements. The receipts
+20 and disbursements of the commission shall be subject to the audit and accounting procedures established
+21 under its bylaws. However, all receipts and disbursements of funds handled by the commission shall be audited
+22 yearly by a certified or licensed public accountant, and the report of the audit shall be included in and become
+23 part of the annual report of the commission.
+24 (7) Qualified immunity, defense, and indemnification.
+25 (a) The members, officers, executive director, employees, and representatives of the commission
+26 shall be immune from suit and liability, either personally or in their official capacity, for any claim for damage to
+27 or loss of property or personal injury or other civil liability caused by or arising out of any actual or alleged act,
+28 error, or omission that occurred, or that the person against whom the claim is made had a reasonable basis for
+- 12 - LC 498
+
+70th Legislature 2027 LC 0498
+1 believing occurred within the scope of commission employment, duties or responsibilities; provided that nothing
+2 in this paragraph shall be construed to protect any such person from suit and/or liability for any damage, loss,
+3 injury, or liability caused by the intentional or willful or wanton misconduct of that person.
+4 (b) The commission shall defend any member, officer, executive director, employee, or
+5 representative of the commission in any civil action seeking to impose liability arising out of any actual or
+6 alleged act, error, or omission that occurred within the scope of commission employment, duties, or
+7 responsibilities, or that the person against whom the claim is made had a reasonable basis for believing
+8 occurred within the scope of commission employment, duties, or responsibilities; provided that nothing herein
+9 shall be construed to prohibit that person from retaining his or her own counsel; and provided further, that the
+10 actual or alleged act, error, or omission did not result from that person's intentional or willful or wanton
+11 misconduct.
+12 (c) The commission shall indemnify and hold harmless any member, officer, executive director,
+13 employee, or representative of the commission for the amount of any settlement or judgment obtained against
+14 that person arising out of any actual or alleged act, error, or omission that occurred within the scope of
+15 commission employment, duties, or responsibilities, or that such person had a reasonable basis for believing
+16 occurred within the scope of commission employment, duties, or responsibilities, provided that the actual or
+17 alleged act, error, or omission did not result from the intentional or willful or wanton misconduct of that person.
+18 SECTION 11. COORDINATED DATABASE
+19 (1) The commission shall provide for the development and maintenance of a coordinated database
+20 and reporting system containing licensure, adverse action, and significant investigatory information on all
+21 licensed individuals in member states.
+22 (2) Notwithstanding any other provision of state law to the contrary, a member state shall submit a
+23 uniform data set to the coordinated database on all individuals to whom this compact is applicable as required
+24 by the rules of the commission, including:
+25 (a) identifying information;
+26 (b) licensure data;
+27 (c) significant investigatory information;
+28 (d) adverse actions against an individual's license;
+- 13 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (e) an indicator that an individual's privilege to practice is restricted, suspended or revoked;
+2 (f) nonconfidential information related to alternative program participation;
+3 (g) any denial of application for licensure, and the reason(s) for such denial; and
+4 (h) other information that may facilitate the administration of this compact, as determined by the
+5 rules of the commission.
+6 (3) The coordinated database administrator shall promptly notify all member states of any adverse
+7 action taken against, or significant investigative information on, any individual in a member state.
+8 (4) Member states contributing information to the coordinated database may designate information
+9 that may not be shared with the public without the express permission of the contributing state.
+10 (5) Any information submitted to the coordinated database that is subsequently required to be
+11 expunged by the laws of the member state contributing the information shall be removed from the coordinated
+12 database.
+13 SECTION 12. RULEMAKING
+14 (1) The commission shall exercise its rulemaking powers pursuant to the criteria set forth in this
+15 Section and the rules adopted thereunder. Rules and amendments shall become binding as of the date
+16 specified in each rule or amendment.
+17 (2) If a majority of the legislatures of the member states rejects a rule, by enactment of a statute or
+18 resolution in the same manner used to adopt the compact, then such rule shall have no further force and effect
+19 in any member state.
+20 (3) Rules or amendments to the rules shall be adopted at a regular or special meeting of the
+21 commission.
+22 (4) Prior to promulgation and adoption of a final rule or rules by the commission, and at least 60
+23 days in advance of the meeting at which the rule will be considered and voted upon, the commission shall file a
+24 notice of proposed rulemaking:
+25 (a) on the website of the commission; and
+26 (b) on the website of each member state EMS authority or the publication in which each state
+27 would otherwise publish proposed rules.
+28 (5) The notice of proposed rulemaking shall include:
+- 14 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (a) the proposed time, date, and location of the meeting in which the rule will be considered and
+2 voted upon;
+3 (b) the text of the proposed rule or amendment and the reason for the proposed rule;
+4 (c) a request for comments on the proposed rule from any interested person; and
+5 (d) the manner in which interested persons may submit notice to the commission of their intention
+6 to attend the public hearing and any written comments.
+7 (6) Prior to adoption of a proposed rule, the commission shall allow persons to submit written data,
+8 facts, opinions, and arguments, which shall be made available to the public.
+9 (7) The commission shall grant an opportunity for a public hearing before it adopts a rule or
+10 amendment if a hearing is requested by:
+11 (a) at least 25 persons;
+12 (b) a governmental subdivision or agency; or
+13 (c) an association having at least 25 members.
+14 (8) If a hearing is held on the proposed rule or amendment, the commission shall publish the
+15 place, time, and date of the scheduled public hearing.
+16 (a) All persons wishing to be heard at the hearing shall notify the executive director of the
+17 commission or other designated member in writing of their desire to appear and testify at the hearing not less
+18 than 5 business days before the scheduled date of the hearing.
+19 (b) Hearings shall be conducted in a manner providing each person who wishes to comment a fair
+20 and reasonable opportunity to comment orally or in writing.
+21 (c) No transcript of the hearing is required, unless a written request for a transcript is made, in
+22 which case the person requesting the transcript shall bear the cost of producing the transcript. A recording may
+23 be made in lieu of a transcript under the same terms and conditions as a transcript. This subsection (8)(c) shall
+24 not preclude the commission from making a transcript or recording of the hearing if it so chooses.
+25 (d) Nothing in this Section 12 shall be construed as requiring a separate hearing on each rule.
+26 Rules may be grouped for the convenience of the commission at hearings required by this Section 12.
+27 (9) Following the scheduled hearing date, or by the close of business on the scheduled hearing
+28 date if the hearing was not held, the commission shall consider all written and oral comments received.
+- 15 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (10) The commission shall, by majority vote of all members, take final action on the proposed rule
+2 and shall determine the effective date of the rule, if any, based on the rulemaking record and the full text of the
+3 rule.
+4 (11) If no written notice of intent to attend the public hearing by interested parties is received, the
+5 commission may proceed with promulgation of the proposed rule without a public hearing.
+6 (12) Upon determination that an emergency exists, the commission may consider and adopt an
+7 emergency rule without prior notice, opportunity for comment, or hearing, provided that the usual rulemaking
+8 procedures provided in the compact and in this Section 12 shall be retroactively applied to the rule as soon as
+9 reasonably possible, in no event later than 90 days after the effective date of the rule. For the purposes of this
+10 provision, an emergency rule is one that must be adopted immediately in order to:
+11 (a) meet an imminent threat to public health, safety, or welfare;
+12 (b) prevent a loss of commission or member state funds;
+13 (c) meet a deadline for the promulgation of an administrative rule that is established by federal law
+14 or rule; or
+15 (d) protect public health and safety.
+16 (13) The commission or an authorized committee of the commission may direct revisions to a
+17 previously adopted rule or amendment for purposes of correcting typographical errors, errors in format, errors in
+18 consistency, or grammatical errors. Public notice of any revisions shall be posted on the website of the
+19 commission. The revision shall be subject to challenge by any person for a period of 30 days after posting. The
+20 revision may be challenged only on grounds that the revision results in a material change to a rule. A challenge
+21 shall be made in writing and delivered to the chair of the commission prior to the end of the notice period. If no
+22 challenge is made, the revision will take effect without further action. If the revision is challenged, the revision
+23 may not take effect without the approval of the commission.
+24 SECTION 13. OVERSIGHT, DISPUTE RESOLUTION, AND ENFORCEMENT
+25 (1) Oversight.
+26 (a) The executive, legislative, and judicial branches of state government in each member state
+27 shall enforce this compact and take all actions necessary and appropriate to effectuate the compact's purposes
+28 and intent. The provisions of this compact and the rules promulgated hereunder shall have standing as
+- 16 - LC 498
+
+70th Legislature 2027 LC 0498
+1 statutory law.
+2 (b) All courts shall take judicial notice of the compact and the rules in any judicial or administrative
+3 proceeding in a member state pertaining to the subject matter of this compact that may affect the powers,
+4 responsibilities, or actions of the commission.
+5 (c) The commission shall be entitled to receive service of process in any such proceeding, and
+6 shall have standing to intervene in such a proceeding for all purposes. Failure to provide service of process to
+7 the commission shall render a judgment or order void as to the commission, this compact, or promulgated
+8 rules.
+9 (2) Default, technical assistance, and termination.
+10 (a) If the commission determines that a member state has defaulted in the performance of its
+11 obligations or responsibilities under this compact or the promulgated rules, the commission shall:
+12 (i) provide written notice to the defaulting state and other member states of the nature of the
+13 default, the proposed means of curing the default, and/or any other action to be taken by the commission; and
+14 (ii) provide remedial training and specific technical assistance regarding the default.
+15 (b) If a state in default fails to cure the default, the defaulting state may be terminated from the
+16 compact upon an affirmative vote of a majority of the member states, and all rights, privileges, and benefits
+17 conferred by this compact may be terminated on the effective date of termination. A cure of the default does not
+18 relieve the offending state of obligations or liabilities incurred during the period of default.
+19 (c) Termination of membership in the compact shall be imposed only after all other means of
+20 securing compliance have been exhausted. Notice of intent to suspend or terminate shall be given by the
+21 commission to the governor, the majority and minority leaders of the defaulting state's legislature, and each of
+22 the member states.
+23 (d) A state that has been terminated is responsible for all assessments, obligations, and liabilities
+24 incurred through the effective date of termination, including obligations that extend beyond the effective date of
+25 termination.
+26 (e) The commission shall not bear any costs related to a state that is found to be in default or that
+27 has been terminated from the compact, unless agreed upon in writing between the commission and the
+28 defaulting state.
+- 17 - LC 498
+
+70th Legislature 2027 LC 0498
+1 (f) The defaulting state may appeal the action of the commission by petitioning the U.S. district
+2 court for the District of Columbia or the federal district where the commission has its principal offices. The
+3 prevailing member shall be awarded all costs of such litigation, including reasonable attorney's fees.
+4 (3) Dispute resolution.
+5 (a) Upon request by a member state, the commission shall attempt to resolve disputes related to
+6 the compact that arise among member states and between member and nonmember states.
+7 (b) The commission shall promulgate a rule providing for both mediation and binding dispute
+8 resolution for disputes as appropriate.
+9 (4) Enforcement.
+10 (a) The commission, in the reasonable exercise of its discretion, shall enforce the provisions and
+11 rules of this compact.
+12 (b) By majority vote, the commission may initiate legal action in the U.S. district court for the
+13 District of Columbia or the federal district where the commission has its principal offices against a member state
+14 in default to enforce compliance with the provisions of the compact and its promulgated rules and bylaws. The
+15 relief sought may include both injunctive relief and damages. In the event judicial enforcement is necessary, the
+16 prevailing member shall be awarded all costs of such litigation, including reasonable attorney's fees.
+17 (c) The remedies herein shall not be the exclusive remedies of the commission. The commission
+18 may pursue any other remedies available under federal or state law.
+19 SECTION 14. DATE OF IMPLEMENTATION OF THE INTERSTATE COMMISSION FOR EMS PERSONNEL
+20 PRACTICE AND ASSOCIATED RULES, WITHDRAWAL, AND AMENDMENT
+21 (1) The compact shall come into effect on the date on which the compact statute is enacted into
+22 law in the 10th member state. The provisions, which become effective at that time, shall be limited to the
+23 powers granted to the commission relating to assembly and the promulgation of rules. Thereafter, the
+24 commission shall meet and exercise rulemaking powers necessary to the implementation and administration of
+25 the compact.
+26 (2) Any state that joins the compact subsequent to the commission's initial adoption of the rules
+27 shall be subject to the rules as they exist on the date on which the compact becomes law in that state. Any rule
+28 that has been previously adopted by the commission shall have the full force and effect of law on the day the
+- 18 - LC 498
+
+70th Legislature 2027 LC 0498
+1 compact becomes law in that state.
+2 (3) Any member state may withdraw from this compact by enacting a statute repealing the same. A
+3 member state's withdrawal shall not:
+4 (a) take effect until 6 months after enactment of the repealing statute; and
+5 (b) affect the continuing requirement of the withdrawing state's EMS authority to comply with the
+6 investigative and adverse action reporting requirements of this act prior to the effective date of withdrawal.
+7 (4) Nothing contained in this compact shall be construed to invalidate or prevent any EMS
+8 personnel licensure agreement or other cooperative arrangement between a member state and a nonmember
+9 state that does not conflict with the provisions of this compact.
+10 (5) This compact may be amended by the member states. No amendment to this compact shall
+11 become effective and binding upon any member state until it is enacted into the laws of all member states.
+12 SECTION 15. CONSTRUCTION AND SEVERABILITY
+13 This compact shall be liberally construed so as to effectuate the purposes thereof. If this compact shall
+14 be held contrary to the constitution of any state member thereto, the compact shall remain in full force and
+15 effect as to the remaining member states. Nothing in this compact supersedes state law or rules related to
+16 licensure of EMS agencies.
+17
+18 NEW SECTION. Section 2. Criminal background check. (1) Each applicant for licensure shall
+19 submit a full set of the applicant's fingerprints to the department of labor and industry for the purpose of
+20 obtaining a state and federal criminal history background check. The Montana department of justice may share
+21 this fingerprint data with the federal bureau of investigation.
+22 (2) Each license applicant is responsible to pay all fees charged in relation to obtaining the state
+23 and federal criminal history background check.
+24 (3) The department may require each licensee renewing a license to submit a full set of the
+25 licensee's fingerprints to the board for the purpose of obtaining a state and federal criminal history background
+26 check. The Montana department of justice may share this fingerprint data with the federal bureau of
+27 investigation.
+28
+- 19 - LC 498
+
+70th Legislature 2027 LC 0498
+1 NEW SECTION. Section 3. Licensure data sharing. The department of labor and industry shall
+2 share emergency care provider licensure data with the national EMS coordinated database. Licensure data
+3 must be reported as a uniform data set in the manner prescribed by the national EMS coordinated database.
+4
+5 Section 4. Section 50-6-203, MCA, is amended to read:
+6 "50-6-203. Rules. (1) The department of labor and industry, after consultation with the department of
+7 public health and human services and other appropriate departments, associations, and organizations, shall
+8 adopt rules implementing this part, including but not limited to:
+9 (a) training and licensure of emergency care providers;
+10 (b) the administration of drugs by emergency care providers; and
+11 (c) the handling of complaints involving patient care provided by emergency care providers; and
+12 (d) licensure data sharing pursuant to [section 3].
+13 (2) The department of labor and industry may, by rule, establish various levels of emergency care
+14 provider licensure and shall specify for each level the training requirements, acts allowed, relicensure
+15 requirements, and any other requirements regarding the training, performance, or licensure of that level of
+16 emergency care provider that it considers necessary, subject to the provisions of 37-1-138."
+17
+18 NEW SECTION. Section 5. Codification instruction. [Sections 1 through 3] are intended to be
+19 codified as a new part in Title 50, chapter 6, and the provisions of Title 50, chapter 6, apply to [sections 1
+20 through 3].
+21 - END -
+- 20 - LC 498

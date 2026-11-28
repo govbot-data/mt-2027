@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - LC0511.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0511.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE ENERGY AND TECHNOLOGY INTERIM COMMITTEE
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING CRYPTOCURRENCY LAWS;
+6 CLARIFYING THAT CRYPTOCURRENCY AND DIGITAL ASSETS ARE SUBJECT TO CRIMINAL
+7 FORFEITURE; REVISING UNCLAIMED PROPERTY LAWS TO INCLUDE CRYPTOCURRENCY AND
+8 DIGITAL ASSETS; ESTABLISHING A CRYPTOCURRENCY RESERVE ACCOUNT; PROVIDING FOR
+9 ALLOCATIONS OF FORFEITED CRYPTOCURRENCY; PROVIDING AN APPROPRIATION; AMENDING
+10 SECTIONS 44-12-101 AND 44-12-213, MCA; AND PROVIDING AN EFFECTIVE DATE.”
+11
+12 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+13
+14 Section 1. Section 44-12-101, MCA, is amended to read:
+15 "44-12-101. Definitions. As used in this chapter, the following definitions apply:
+16 (1) "Actual knowledge" means direct and clear awareness of information.
+17 (2) "Controlled substance" means any substance designated as a dangerous drug pursuant to Title
+18 50, chapter 32, parts 1 and 2.
+19 (3) "Money" or "personal property" includes but is not limited to any cryptocurrency or other
+20 intangible electronic property."
+21
+22 Section 2. Section 44-12-213, MCA, is amended to read:
+23 "44-12-213. Disposition of proceeds of sale -- cryptocurrency account. (1) Whenever property is
+24 seized, forfeited, and sold under the provisions of this chapter, the net proceeds of the sale must be distributed
+25 as follows:
+26 (a) to the holders of security interests who have presented proper proof of their claims, if any, up to
+27 the amount of their interests in the property;
+28 (b) the remainder, if any, to the county treasurer of the county in which the property was seized,
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0511.1
+1 who shall establish and maintain a drug forfeiture account and deposit the remainder into the account, except
+2 as provided in subsections (1)(c) through (1)(e);
+3 (c) if the property was seized within the corporate limits of a city or town by a law enforcement
+4 agency of that city or town, the remainder, if any, to the city or town treasurer, who shall establish and maintain
+5 a drug forfeiture account and deposit the remainder into the account, except as provided in subsections (1)(d)
+6 and (1)(e);
+7 (d) if the property was seized by an employee of the state, the remainder, if any, is allocated as
+8 provided in subsection (3), except as provided in subsection (1)(e); and
+9 (e) if the property was seized as a result of the efforts of more than one law enforcement agency,
+10 the remainder, if any, to the accounts required by this subsection (1), pro rata in the proportions represented by
+11 the agencies' expenses of investigation, as determined by the attorney general.
+12 (2) All proceeds from any source that are deposited into a county, city, or town drug forfeiture
+13 account must in each fiscal year be appropriated to and remain available until expended by the confiscating
+14 agency for drug laws enforcement and education concerning drugs.
+15 (3) (a) Each year, the first $125,000 of net proceeds received by the state under subsections (1)(d)
+16 and (1)(e) must be deposited in an account in the state special revenue fund to the credit of the department of
+17 justice. The department may expend the money in the account only for purposes of enforcement of drug laws.
+18 An amount up to $125,000 each year is statutorily appropriated, as provided in 17-7-502, to the attorney
+19 general for enforcement of drug laws. Any expenditure in excess of $125,000 each fiscal year requires approval
+20 through budget amendment, as provided in Title 17, chapter 7, part 4.
+21 (b) Each year, net proceeds in excess of $125,000 that are received by the state under
+22 subsections (1)(d) and (1)(e) must be deposited equally between the state special revenue account and the
+23 general fund.
+24 (c) Each year, the first $500,000 in net proceeds in forfeited money or personal property that
+25 consists of cryptocurrency or other intangible electronic property must be deposited into the cryptocurrency
+26 reserve account in the state special revenue fund to the credit of the department of justice for the purpose of
+27 administering the forfeiture of cryptocurrency or other intangible electronic property.
+28 (4) There is a cryptocurrency reserve account in the state special revenue fund established in 17-
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0511.1
+1 2-102 to the credit of the department of justice. The purpose of the fund is to build wealth, to diversify
+2 Montana's holdings, and to allow for a fund that accrues cryptocurrency or other intangible electronic property.
+3 (5) (a) Except as provided in subsections (3) and (5)(b), forfeited money or personal property that
+4 consists of cryptocurrency or other intangible electronic property must be deposited as provided:
+5 (i) 25% must be deposited in the account in the state special revenue fund to the credit of the
+6 department of justice for enforcement of drug laws;
+7 (ii) 25% may be used for victim restitution, if available, or to security holders who have presented
+8 proper proof of their claims, as provided in this chapter; and
+9 (iii) 50% must be deposited in the cryptocurrency reserve account, as provided in subsection (4).
+10 (b) The first $500,000 in forfeited money or personal property that consists of cryptocurrency or
+11 other intangible electronic property must be deposited in the account in the state special revenue fund to the
+12 credit of the department of justice for enforcement of drug laws."
+13
+14 NEW SECTION. Section 3. Appropriation. For the biennium beginning July 1, 2027, there is
+15 appropriated $500,000 from the general fund to the attorney general's office to facilitate the purchase of
+16 software, equipment, or services that would allow the attorney general to acquire forfeited cryptocurrency or
+17 other intangible electronic property resulting from a court order in a criminal action under Title 44, chapter 12.
+18
+19 NEW SECTION. Section 4. Effective date. [This act] is effective July 1, 2027.
+20 - END -
+- 3 - Authorized Print Version – ****

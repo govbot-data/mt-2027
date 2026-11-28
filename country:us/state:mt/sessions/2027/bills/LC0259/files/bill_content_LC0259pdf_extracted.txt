@@ -1,0 +1,666 @@
+Title: 
+Official Title: 
+Source: versions - LC0259.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0259.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING INCOME TAX RATES TO LOWER INCOME TAXES;
+5 PROVIDING FOR A FLAT RATE OF TAX ON NONQUALIFIED TAXABLE INCOME; AMENDING SECTIONS
+6 15-30-2103, 15-30-2522, 15-30-2538, 15-30-3312, 15-30-3313, 15-30-3326, 15-30-3404, 15-31-1003, 15-62-
+7 208, 17-1-405, AND 53-25-118, MCA; AND PROVIDING A DELAYED EFFECTIVE DATE AND AN
+8 APPLICABILITY DATE.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 Section 1. Section 15-30-2103, MCA, is amended to read:
+13 "15-30-2103. Rate of tax -- net long-term capital gains -- definitions. (1) Except as provided in
+14 subsections (2) and (3), there must be levied, collected, and paid for each tax year on the Montana taxable
+15 income of each taxpayer subject to this chapter a tax on the brackets of taxable income of 4.7% as follows:
+16 (a) for every married individual who files a joint return and for every surviving spouse:
+17 (i) on the first $130,000 of Montana taxable income or any part of that income, 4.7%;
+18 (ii) on any Montana taxable income in excess of $130,000 or any part of that income, 5.4%;
+19 (b) for every head of household:
+20 (i) on the first $97,500 of Montana taxable income or any part of that income, 4.7%;
+21 (ii) on any Montana taxable income in excess of $97,500 or any part of that income, 5.4%;
+22 (c) for every individual other than a surviving spouse or head of household who is not a married
+23 individual:
+24 (i) on the first $65,000 of Montana taxable income or any part of that income, 4.7%;
+25 (ii) on any Montana taxable income in excess of $65,000 or any part of that income, 5.4%;
+26 (d) for every married individual who does not make a joint return and for every estate or trust not
+27 exempt from taxation under the Internal Revenue Code:
+28 (i) on the first $65,000 of Montana taxable income or any part of that income, 4.7%;
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 (ii) on any Montana taxable income in excess of $65,000 or any part of that income, 5.4%.
+2 (2) Except as provided in 15-30-3704 and subsection (3) of this section, that portion of a taxpayer's
+3 Montana taxable income that consists of net long-term capital gains after accounting for amounts included in
+4 taxable income that is not net long-term capital gains is subject to a tax on the brackets of net long-term capital
+5 gains as follows:
+6 (a) for every married individual who files a joint return and for every surviving spouse:
+7 (i) on the first $130,000 less nonqualified taxable income of net long-term capital gains, 3.0%;
+8 (ii) on net long-term capital gains that exceed $130,000 less nonqualified taxable income or any
+9 part of that income, 4.1%, except that if the total nonqualified taxable income is $130,000 or greater, all of the
+10 net long-term capital gains are taxed at 4.1%;
+11 (b) for every head of household:
+12 (i) on the first $97,500 less nonqualified taxable income of net long-term capital gains, 3.0%;
+13 (ii) on any net long-term capital gains that exceed $97,500 less nonqualified taxable income or any
+14 part of that income, 4.1%, except that if the total nonqualified taxable income is $97,500 or greater, all of the net
+15 long-term capital gains are taxed at 4.1%;
+16 (c) for every individual other than a surviving spouse or head of household who is not a married
+17 individual:
+18 (i) on the first $65,000 less nonqualified taxable income of net long-term capital gains, 3.0%;
+19 (ii) on any net long-term capital gains that exceed $65,000 less nonqualified taxable income or any
+20 part of that income, 4.1%, except that if the total nonqualified taxable income is $65,000 or greater, all of the net
+21 long-term capital gains are taxed at 4.1%;
+22 (d) for every married individual who does not make a joint return and for every estate or trust that
+23 is not exempt from taxation under the Internal Revenue Code:
+24 (i) on the first $65,000 less nonqualified taxable income of net long-term capital gains, 3.0%;
+25 (ii) on any net long-term capital gains that exceed $65,000 less nonqualified taxable income or any
+26 part of that income, 4.1%, except that if the total nonqualified taxable income is $65,000 or greater, all of the net
+27 long-term capital gains are taxed at 4.1%.
+28 (3) By November 1 of each year, the department shall multiply the bracket amounts contained in
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 subsections (1) and subsection (2) by the modified inflation factor for the following tax year and round the
+2 cumulative brackets to the nearest $100. The resulting adjusted brackets are effective for that following tax year
+3 and must be used as the basis for imposition of the tax in subsections (1) and subsection (2).
+4 (4) For the purposes of this section, the following definitions apply:
+5 (a) "Modified inflation factor" has the same meaning as "inflation factor" as defined in 15-30-2101,
+6 except that the consumer price index for June 2026 is substituted for the consumer price index for June 2023.
+7 (b) "Net long-term capital gains" means net long-term capital gains as that term is defined in
+8 section 1222 of the Internal Revenue Code, 26 U.S.C. 1222.
+9 (c) "Nonqualified taxable income" means Montana taxable income that is not considered net long-
+10 term capital gains."
+11
+12 Section 2. Section 15-30-2522, MCA, is amended to read:
+13 "15-30-2522. Withholding of lottery winnings. (1) When making any payment of winnings that are
+14 subject to withholding, the state lottery and sports wagering commission, created under Title 23, chapter 7, part
+15 2, shall deduct and withhold from the payment a tax in an amount equal to the highest marginal rate tax rate in
+16 effect under 15-30-2103(1).
+17 (2) For the purposes of this section, the phrase "winnings that are subject to withholding" means
+18 the proceeds in excess of $5,000 won from a lottery game operated pursuant to Title 23, chapter 7.
+19 (3) Every person who receives a payment of winnings that are subject to withholding shall furnish
+20 the state lottery and sports wagering commission with a signed statement containing the name, address, and
+21 taxpayer identification number of the recipient and of every person entitled to any portion of the payment. The
+22 signed statement must be treated as a statement under oath or equivalent affirmation for the purposes of 45-7-
+23 202, relating to the criminal offense of false swearing."
+24
+25 Section 3. Section 15-30-2538, MCA, is amended to read:
+26 "15-30-2538. Withholding required on mineral royalty payments. Except as provided in 15-30-
+27 2539, each remitter shall withhold from each royalty payment made to a royalty owner an amount equal to the
+28 highest marginal tax rate in effect under 15-30-2103(1) of the net amount payable to the royalty owner."
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1
+2 Section 4. Section 15-30-3312, MCA, is amended to read:
+3 "15-30-3312. Composite returns and tax. (1) A partnership or S. corporation may elect to file a
+4 composite return and pay a composite tax on behalf of participants. A participant is a partner, shareholder,
+5 member, or other owner who:
+6 (a) is a nonresident individual, a nonresident estate, a nonresident trust, a foreign C. corporation,
+7 or a pass-through entity whose only Montana source income for the tax year is from the entity and other
+8 partnerships or S. corporations electing to file the composite return and pay the composite tax on behalf of that
+9 partner, shareholder, member, or other owner; and
+10 (b) consents to be included in the filing.
+11 (2) (a) Each participant's composite tax liability is the product obtained by:
+12 (i) determining the tax that would be imposed, using the rate specified in 15-30-2103(1)(d), on the
+13 sum obtained by subtracting the basic standard deduction of an individual who is not married and who is not a
+14 surviving spouse or head of household, as determined under section 63(c)(2)(C) of the Internal Revenue Code,
+15 26 U.S.C. 63(c)(2)(C), as adjusted under section 63(c)(4) of the Internal Revenue Code, from the participant's
+16 share of the entity's income from all sources as determined for Montana income tax purposes; and
+17 (ii) multiplying that amount by the ratio of the entity's Montana source income to the entity's
+18 income from all sources for Montana income tax purposes.
+19 (b) A participant's share of the entity's income is the aggregate of the participant's share of the
+20 entity's income, gain, loss, or deduction or item of income, gain, loss, or deduction.
+21 (3) The composite tax is the sum of each participant's composite tax liability.
+22 (4) The electing entity:
+23 (a) shall remit the composite tax to the department;
+24 (b) must be responsible for any assessments of additional tax, penalties, and interest, which
+25 additional assessments must be based on the total liability reflected in the composite return;
+26 (c) shall represent the participants in any appeals, claims for refund, hearing, or court proceeding
+27 in any matters relating to the filing of the composite return;
+28 (d) shall make quarterly estimated tax payments and be subject to the underpayment interest as
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 prescribed by 15-30-2512(5)(a) computed on the composite tax liability included in the filing of a composite
+2 return; and
+3 (e) shall retain powers of attorney executed by each participant included in the composite return,
+4 authorizing the entity to file the composite return and to act on behalf of each participant.
+5 (5) The composite return must be made on forms the department prescribes and filed on or before
+6 the due date, including extensions, for filing the entity information return. The composite return is in lieu of an
+7 individual income tax return required under 15-30-2602 and 15-30-2604, a corporate income tax return required
+8 under 15-31-111, and an alternative corporate income tax return required under 15-31-403.
+9 (6) The composite tax is in lieu of the taxes imposed under:
+10 (a) 15-30-2103 and 15-30-2104;
+11 (b) 15-31-101 and 15-31-121; and
+12 (c) 15-31-403.
+13 (7) The department may adopt rules that are necessary to implement and administer this section."
+14
+15 Section 5. Section 15-30-3313, MCA, is amended to read:
+16 "15-30-3313. Consent or withholding -- rulemaking. (1) A pass-through entity that is required to file
+17 an information return as provided in 15-30-3302 and that reports a distributive share of income of $1,000 or
+18 more of Montana source income during the tax year to a partner, shareholder, member, or other owner who is a
+19 nonresident individual, a foreign C. corporation, or any other entity, organization, or account whose principal
+20 place of business or administration is outside the state of Montana or that is itself a pass-through entity shall, on
+21 or before the due date, including extensions, for the information return:
+22 (a) with respect to any partner, shareholder, member, or other owner who is a nonresident
+23 individual:
+24 (i) file a composite return;
+25 (ii) file an agreement of the individual nonresident to:
+26 (A) file a return in accordance with the provisions of 15-30-2602;
+27 (B) timely pay all taxes imposed with respect to income of the pass-through entity; and
+28 (C) be subject to the personal jurisdiction of the state for the collection of income taxes and related
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 interest, penalties, and fees imposed with respect to the income of the pass-through entity; or
+2 (iii) remit an amount equal to the highest marginal tax rate in effect under 15-30-2103(1) multiplied
+3 by the nonresident individual's share of Montana source income reflected on the pass-through entity's
+4 information return;
+5 (b) with respect to any partner, shareholder, member, or other owner that is a foreign C.
+6 corporation:
+7 (i) file a composite return;
+8 (ii) file the foreign C. corporation's agreement to:
+9 (A) file a return in accordance with the provisions of 15-31-111;
+10 (B) timely pay all taxes imposed with respect to income of the pass-through entity; and
+11 (C) be subject to the personal jurisdiction of the state for the collection of income taxes, corporate
+12 income taxes, and alternative corporate income taxes and related interest, penalties, and fees imposed with
+13 respect to the income of the pass-through entity; or
+14 (iii) remit an amount equal to the tax rate in effect under 15-31-121 multiplied by the foreign C.
+15 corporation's share of Montana source income reflected on the pass-through entity's information return; and
+16 (c) with respect to any partner, shareholder, member, or other owner that is a pass-through entity,
+17 also referred to in this section as a "second-tier pass-through entity":
+18 (i) file a composite return; or
+19 (ii) remit an amount equal to the highest marginal tax rate in effect under 15-30-2103(1) multiplied
+20 by its share of Montana source income reflected on the pass-through entity's information return.
+21 (2) Any amount paid by a pass-through entity with respect to a nonresident individual pursuant to
+22 subsection (1)(a)(iii) must be considered as a payment on the account of the nonresident individual for the
+23 income tax imposed on the nonresident individual for the tax year pursuant to 15-30-2104. On or before the due
+24 date, including extensions, of the pass-through entity's information return provided in 15-30-3302, the pass-
+25 through entity shall furnish to the nonresident individual a record of the amount of tax paid on the taxpayer's
+26 behalf.
+27 (3) Any amount paid by a pass-through entity with respect to a foreign C. corporation pursuant to
+28 subsection (1)(b)(iii) must be considered as a payment on the account of the foreign C. corporation for the
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 corporate income tax imposed on the foreign C. corporation for the tax year pursuant to 15-31-101 or the
+2 alternative corporate income tax imposed on the foreign C. corporation for the tax year pursuant to 15-31-403.
+3 On or before the due date, including extensions, of the pass-through entity's information return provided in 15-
+4 30-3302, the pass-through entity shall furnish to the foreign C. corporation a record of the amount of tax paid on
+5 its behalf.
+6 (4) Any amount paid by a pass-through entity with respect to a second-tier pass-through entity
+7 pursuant to subsection (1)(c)(ii) must be considered as payment on the account of the individual, trust, estate,
+8 or C. corporation to which Montana source income is directly or indirectly passed through and must be claimed
+9 as the distributable share of a refundable credit of the pass-through entity partner, shareholder, member, or
+10 other owner on behalf of which the amount was paid. On or before the due date, including extensions, of the
+11 pass-through entity's information return provided in 15-30-3302, the pass-through entity shall furnish to the
+12 second-tier pass-through entity a record of the refundable credit that may be claimed for the amount paid on its
+13 behalf.
+14 (5) A pass-through entity is entitled to recover a payment made pursuant to subsection (1)(a)(iii),
+15 (1)(b)(iii), or (1)(c)(ii) from the partner, shareholder, member, or other owner on whose behalf the payment was
+16 made.
+17 (6) Following the department's notice to a pass-through entity that a nonresident individual or
+18 foreign C. corporation did not file a return or timely pay all taxes as provided in subsection (1), the pass-through
+19 entity must, with respect to any tax year thereafter for which the nonresident individual or foreign C. corporation
+20 is not included in the pass-through entity's composite return, remit the amount described in subsection (1)(a)(iii)
+21 for the nonresident individual and the amount described in subsection (1)(b)(iii) for the foreign C. corporation.
+22 (7) (a) A publicly traded partnership described in 15-30-3302(4) that agrees to file an annual
+23 information return reporting the name, address, and taxpayer identification number for each person or entity
+24 that has an interest in the partnership that results in Montana source income or that has sold its interest in the
+25 partnership during the tax year is exempt from the composite return and withholding requirements of Title 15,
+26 chapter 30. A publicly traded partnership shall provide the department with the information in an electronic form
+27 that is capable of being sorted and exported. Compliance with this subsection (7)(a) does not relieve a person
+28 or entity from its obligation to pay Montana income taxes.
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 (b) A pass-through entity may be allowed a waiver of the provisions of subsection (1)(c) if one or
+2 more publicly traded partnerships has a direct or indirect majority interest in the income distributed by the pass-
+3 through entity. The pass-through entity shall apply to the department in writing for the waiver of the withholding
+4 requirements set forth in subsection (1)(c).
+5 (c) Waivers issued by the department prior to January 1, 2016, to pass-through entities in which a
+6 publicly traded partnership has a direct or indirect majority interest will remain in effect in accordance with the
+7 law and rules in effect at the time the waiver was granted.
+8 (d) The department shall adopt rules outlining the requirements for the waiver request.
+9 (8) (a) A pass-through entity may be allowed a waiver of the provisions of subsection (1)(c) for any
+10 partner, shareholder, member, or other owner that is a domestic second-tier pass-through entity if:
+11 (i) the pass-through entity files a statement setting forth the name, address, and social security
+12 number or federal identification number of each of the domestic second-tier pass-through entity's partners,
+13 shareholders, members, or other owners; and
+14 (ii) the information establishes that the domestic second-tier pass-through entity's share of
+15 Montana source income should be fully accounted for in an income tax return required under Title 15, chapter
+16 30 or 31.
+17 (b) For purposes of this subsection (8), the following definitions apply:
+18 (i) "Domestic C. corporation" is a corporation that is engaged in or doing business in the state, as
+19 provided in 15-31-101.
+20 (ii) "Domestic second-tier pass-through entity" is a pass-through entity whose interest is entirely
+21 held, either directly or indirectly, by one or more resident individuals, domestic C. corporations, or any other
+22 entities, organizations, or accounts whose principal place of business or administration is located in the state of
+23 Montana or any combination of interests held by resident individuals, domestic C. corporations, or any other
+24 entities, organizations, or accounts whose principal place of business or administration is located in the state of
+25 Montana.
+26 (c) Subsequent to the initial approval of a waiver, the department may revoke the waiver if it
+27 determines that the partner, shareholder, member, or other owner no longer qualifies.
+28 (9) Nothing in this section may be construed as modifying the provisions of Article IV, subsection
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 (13), of 15-1-601 and 15-31-312 allowing a taxpayer to petition for and the department to require methods to
+2 fairly represent the extent of the taxpayer's business activity in the state.
+3 (10) The department may adopt rules to administer and enforce the provisions of this section."
+4
+5 Section 6. Section 15-30-3326, MCA, is amended to read:
+6 "15-30-3326. Pass-through entity tax. (1) Each electing pass-through entity shall, on or before the
+7 due date of the pass-through entity's tax return, pay an entity tax. The entity tax is equal to the highest marginal
+8 tax rate in effect under 15-30-2103(1) for the tax year the election is made multiplied by the distributive share of
+9 Montana source income calculated under 15-30-3302 for all owners taxed under this chapter. Electing entities
+10 may substitute the distributive share of Montana source income allocated to owners who are residents as
+11 defined in 15-30-2101 for the distributive share of Montana source income calculated under 15-30-3302 for all
+12 resident owners taxed under this chapter for the computation of the tax.
+13 (2) An electing pass-through entity shall allocate the entity tax to its owners based on their
+14 distributive share of Montana source income used to calculate the entity tax in subsection (1).
+15 (3) The entity tax is in lieu of the tax paid under 15-30-3312 and 15-30-3313. If the owner of an
+16 electing pass-through entity is a partnership or S. corporation that does not elect to pay the entity tax, any
+17 amount of Montana source income in addition to the income subject to the entity tax is subject to the tax paid
+18 under 15-30-3313. When the provisions under 15-30-3313 apply, the withholding threshold under 15-30-
+19 3313(1) must be determined without regard to the entity tax.
+20 (4) The electing entity shall make quarterly estimated tax payments and be subject to the
+21 underpayment interest as prescribed by 15-30-2512(5)(a) computed on the entity tax liability included on the
+22 pass-through entity return.
+23 (5) The entity tax under this section is subject to penalties and interest under 15-1-216.
+24 (6) A nonresident owner is not required to file an income tax return under the provisions of 15-30-
+25 2602 for a tax year if, for the tax year, all of the nonresident owner's Montana source income is subject to the
+26 entity tax.
+27 (7) The department may adopt rules and prescribe forms necessary to administer and enforce the
+28 provisions of 15-30-3325 through 15-30-3328."
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1
+2 Section 7. Section 15-30-3404, MCA, is amended to read:
+3 "15-30-3404. Election -- partnership pays -- rulemaking. (1) Subject to the limitations in subsection
+4 (2), an audited partnership making an election under this section shall:
+5 (a) no later than 90 days after the final determination date, file a completed federal adjustments
+6 report, including information required by the department, and notify the department that it is making the election
+7 under this section. A partnership that fails to file a timely completed federal adjustments report must be
+8 assessed a late file penalty as provided for in 15-30-3302(5)(d).
+9 (b) no later than 180 days after the final determination date, pay an amount, determined as
+10 follows, in lieu of taxes owed by its direct and indirect partners:
+11 (i) exclude from final federal adjustments the distributive share of these adjustments reported to a
+12 direct exempt partner not subject to tax under 15-31-102(3);
+13 (ii) for the total distributive shares of the remaining final federal adjustments reported to direct
+14 corporate partners subject to tax under 15-31-101 and to direct exempt partners subject to tax under 15-31-
+15 102(3), apportion and allocate the adjustments as provided in 15-31-301 and multiply the resulting amount by
+16 the appropriate tax rate under 15-31-121;
+17 (iii) for the total distributive shares of the remaining final federal adjustments reported to
+18 nonresident direct partners subject to tax under 15-30-3311 or 15-30-2151, determine the amount of the
+19 adjustments that are Montana source income under 15-30-3311 and multiply the resulting amount by the
+20 highest tax rate under 15-30-2103(1); and
+21 (iv) for the total distributive shares of the remaining final federal adjustments reported to tiered
+22 partners:
+23 (A) determine the amount of the adjustments that would be subject to sourcing to Montana under
+24 15-30-3302(6) and attributable to nonresident partners;
+25 (B) determine the amount of the adjustments not attributable to nonresident partners; and
+26 (C) determine the portion of the amount determined in subsection (1)(b)(iv)(B) that can be
+27 established, under regulations issued by the department, to be properly allocable to direct or indirect partners
+28 not subject to tax on the adjustments or that can be excluded under procedures for modified reporting and
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 payment methods allowed under 15-30-3405;
+2 (v) multiply the total of the amounts determined in subsections (1)(b)(iv)(A) and (1)(b)(iv)(B) and
+3 reduce by the amount determined in subsection (1)(b)(iv)(C) by the highest tax rate under 15-30-2103(1) or the
+4 appropriate tax rate in 15-31-121;
+5 (vi) for the total distributive shares of the remaining final federal adjustments reported to resident
+6 direct partners subject to tax under 15-30-3311, multiply that amount by the highest tax rate under 15-30-
+7 2103(1); and
+8 (vii) add the amounts determined in subsections (1)(b)(ii) through (1)(b)(vi), including penalty and
+9 interest as provided in 15-1-216.
+10 (2) Final federal adjustments subject to the election under this section exclude:
+11 (a) the distributive share of final audit adjustments that under 15-31-301 must be included in the
+12 unitary business income of any direct or indirect corporate partner, provided that the audited partnership can
+13 reasonably determine this; and
+14 (b) any final federal adjustments resulting from an administrative adjustment request.
+15 (3) The direct and indirect partners of an audited partnership that are tiered partners, and all of the
+16 partners of those tiered partners that are subject to tax under chapter 30 or 31, are subject to the reporting and
+17 payment requirements of 15-30-3403 and the tiered partners are entitled to make the election provided for in
+18 this section. The tiered partners or their partners shall make required reports and payments no later than 90
+19 days after the time for filing and furnishing statements to tiered partners and their partners as established under
+20 26 U.S.C. 6226 and the regulations thereunder. The department may promulgate regulations to establish
+21 procedures and interim time periods for the reports and payments required by tiered partners and their partners
+22 and for making the election under this section."
+23
+24 Section 8. Section 15-31-1003, MCA, is amended to read:
+25 "15-31-1003. Definitions. As used in this part, unless the context requires otherwise, the following
+26 definitions apply:
+27 (1) "Affiliate" means a subsidiary of which more than 50% of the voting stock is owned directly by
+28 the parent corporation or another member of the Montana combined group.
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 (2) "Base investment" means the amount expended by a production company as production
+2 expenditures and compensation incurred in this state that are directly used in a state-certified production.
+3 (3) (a) "Compensation" means Montana wages, salaries, commissions, payments to a loan-out
+4 company subject to the provisions of subsection (3)(c), union benefits, fringe benefits, and any other form of
+5 remuneration paid to employees for personal services performed in this state.
+6 (b) The term does not include compensation paid that is less than the minimum wage described in
+7 39-3-409.
+8 (c) The term includes payments to a loan-out company by a production company if the production
+9 company withheld and remitted Montana income tax at the highest marginal tax rate in effect under 15-30-
+10 2103(1) on all payments to the loan-out company for services performed in this state. The amount withheld is
+11 considered to have been withheld by the loan-out company on wages paid to its employees for services
+12 performed in this state. The amounts withheld must be allocated to the loan-out company's employees based
+13 on the payments made to the loan-out company's employees for services performed in Montana. For purposes
+14 of this chapter, loan-out company nonresident employees performing services in this state must be considered
+15 taxable nonresidents and the loan-out company is subject to income taxation in the tax year in which the loan-
+16 out company's employees perform services in this state, notwithstanding any other provisions of Title 15. The
+17 withholding liability is subject to penalties and interest as provided in 15-1-216.
+18 (d) With respect to a single crew member or production staff member, excluding an actor, director,
+19 producer, or writer, the portion of any compensation that exceeds $500,000 for a single production is not
+20 included when calculating the base investment.
+21 (e) All payments to a single employee and any legal entity in which the employee has any direct or
+22 indirect ownership interest are considered as having been paid to the employee and must be aggregated
+23 regardless of the means of payment or distribution.
+24 (4) "Domiciled company" means a corporation incorporated in the state or a partnership, limited
+25 liability company, or other business entity subject to tax under Title 15, chapter 30 or 31:
+26 (a) domiciled and headquartered in the state for a minimum of 1 year for the purpose of performing
+27 qualified production activities or qualified postproduction activities; and
+28 (b) that maintains a minimum of 15 resident full-time equivalent jobs that pay wages above the
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 state average median income and for which Montana income tax is withheld.
+2 (5) "Game platform" means the electronic delivery system used to launch or play an interactive
+3 game.
+4 (6) "Game sequel" means an interactive game that builds on the theme of a previously released
+5 interactive game, is distinguished by a new title, and features objectives or characters that are recognizably
+6 different from those in the original game.
+7 (7) "Independent film production" means a state-certified production with a production budget
+8 approved by the department of commerce of $3 million or less.
+9 (8) (a) "Loan-out company" means a personal service company contracted with and retained by a
+10 production company to provide individual personnel who are not employees of the production company,
+11 including actors, directors, producers, writers, production designers, production managers, costume designers,
+12 directors of photography, editors, casting directors, first assistant directors, second unit directors, stunt
+13 coordinators, and similar personnel, for performance of services used directly in a qualified production activity.
+14 (b) The term does not include persons retained by a production company to provide tangible
+15 property or outside independent contractor services, such as catering, construction, trailers, equipment, and
+16 transportation.
+17 (9) "Multimarket commercial distribution" means paid commercial distribution that extends to
+18 markets outside the state.
+19 (10) (a) "Postproduction company" means a company that:
+20 (i) maintains a business location physically located in this state;
+21 (ii) is engaged in qualified postproduction activities;
+22 (iii) meets the requirements of 15-31-1005(4); and
+23 (iv) has been approved by the department of commerce to claim the credit provided for in 15-31-
+24 1009.
+25 (b) The term does not include any form of business owned, affiliated, or controlled, in whole or in
+26 part, by a company or person that is in default on a tax obligation of the state, a loan made by the state, or a
+27 loan guaranteed by the state.
+28 (11) "Prereleased interactive game" means a new game, the offering of an existing game on a new
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 game platform, or a game sequel that is in the developmental stages of production and that may be available to
+2 individuals for testing purposes but is not generally made available or distributed to consumers or to the general
+3 public.
+4 (12) (a) "Production company" means a company primarily engaged in qualified production activities
+5 that have been approved by the department of commerce.
+6 (b) The term does not include any form of business owned, affiliated, or controlled, in whole or in
+7 part, by a company or person that is in default on a tax obligation of the state, a loan made by the state, or a
+8 loan guaranteed by the state.
+9 (13) (a) "Production expenditure" means a preproduction or production expenditure incurred in
+10 Montana that is directly used for a qualified production activity including:
+11 (i) set construction and operation;
+12 (ii) wardrobes, makeup, accessories, and related services;
+13 (iii) costs associated with photography and sound synchronization expenditures, excluding license
+14 fees, incurred with Montana companies for sound recordings and musical compositions, lighting, or related
+15 services and materials;
+16 (iv) editing and related services;
+17 (v) rental of facilities and equipment;
+18 (vi) leasing of vehicles, whether to be photographed or to transport people, equipment, or
+19 materials;
+20 (vii) lodging costs, including hotel rooms and private housing rentals paid for by the production
+21 company;
+22 (viii) per diem and living allowance paid to staff, cast, and crew members;
+23 (ix) digital, film, or tape editing, film processing, transfers of film to tape or digital format, sound
+24 mixing, computer graphics services, special effects services, visual effects services, and animation services;
+25 (x) airfare, if purchased through a Montana travel agency or travel company;
+26 (xi) insurance costs and bonding, if purchased through a Montana insurance agency; and
+27 (xii) other direct costs of producing the project in accordance with generally accepted entertainment
+28 industry practices and generally accepted accounting principles.
+- 14 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 (b) The term does not include:
+2 (i) compensation, which qualifies for the credit provided for in 15-31-1007(3)(b)(i) through
+3 (3)(b)(v);
+4 (ii) production expenditures for footage shot outside the state;
+5 (iii) marketing;
+6 (iv) story rights;
+7 (v) distribution; or
+8 (vi) postproduction expenditures.
+9 (14) "Qualified Montana facility" means a media manufacturing facility of 10,000 or more square feet
+10 and measuring at least 25 feet from floor to truss that was constructed or renovated in the state on or after
+11 January 1, 2025, at a minimum capital expenditure of $10 million for the primary purpose of engaging in the
+12 development of qualified production or postproduction activities and for which the owner is subject to tax under
+13 Title 15, chapter 30 or 31.
+14 (15) "Qualified Montana promotion" means a promotion of this state approved by the department of
+15 commerce and consisting of:
+16 (a) a qualified movie production that includes a 5-second static or animated logo that promotes
+17 Montana in the end credits for the life of the project and that includes a link to the official state of Montana
+18 website on the project's website;
+19 (b) a qualified television production that includes an embedded 5-second Montana promotion
+20 during each broadcast worldwide for the life of the project and that includes a link to the official state of
+21 Montana website on the project's website;
+22 (c) a qualified music video that includes the Montana logo at the end of each video and within
+23 online promotions;
+24 (d) a qualified interactive game that includes a 15-second Montana advertisement in units sold and
+25 embedded in online promotions; or
+26 (e) a qualified television special or sports event for which the network provides complimentary
+27 placement of two 30-second spots per 30 minutes of qualifying television special or sports event programming
+28 promoting Montana destinations and provided by the department of commerce as provided for in 15-31-
+- 15 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 1004(7).
+2 (16) "Qualified postproduction activity" means an activity performed in this state on a qualified
+3 production employing traditional, emerging, and new workflow techniques used in postproduction for picture,
+4 sound, and music editing, rerecording and mixing, visual effects, graphic design, original scoring, animation,
+5 musical composition, and other activities performed after initial production and including activities performed on
+6 previously produced and edited content.
+7 (17) "Qualified postproduction wage" means wages incurred in this state directly in qualified
+8 postproduction activities for footage shot inside or outside this state.
+9 (18) (a) "Qualified production" means a production, for which a minimum of 60% of principal
+10 photography time was completed in the state or the base investment exceeded $5 million, that is a new film,
+11 video, or digital project including only feature films, series for theaters, television, or streaming, pilots, movies
+12 and scripted shows made for television or streaming, nonscripted television programs, documentaries, televised
+13 commercial advertisements, music videos, corporate videos, industrial films, production for website creation,
+14 television specials, sports events, video games, interactive entertainment, prereleased interactive games, and
+15 sound recording projects used in a feature film, series, pilot, or movie for television.
+16 (b) The term includes projects shot, recorded, or originally created in short or long form, animation,
+17 and music, fixed on a delivery system, including film, videotape, computer disc, laser disc, and any element of
+18 the digital domain, from which the program is viewed or reproduced and which is intended for multimarket
+19 commercial distribution via a theater, video on demand, digital or fiber optic distribution platforms, digital video
+20 recording, a digital platform designed for distribution of interactive games, licensing for exhibition by individual
+21 television stations, groups of stations, networks, advertiser-supported sites, cable television stations, streaming
+22 services, or public broadcasting stations.
+23 (c) The term does not include the coverage of news, local interest programming, instructional
+24 videos, commercials distributed only on the internet, infomercials, solicitation-based productions, feature films
+25 consisting primarily of stock footage not originally recorded in Montana, or projects containing obscenity as
+26 defined in 45-8-201(2).
+27 (19) (a) "Qualified production activity" means a production, for which a minimum of 60% of principal
+28 photography time was completed in the state or the base investment exceeded $5 million, that is a new film,
+- 16 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 video, or digital project in this state and approved by the department of commerce, including only feature films,
+2 series for theaters, television, or streaming, pilots, movies and scripted shows made for television or streaming,
+3 nonscripted television programs, documentaries, televised commercial advertisements, music videos, corporate
+4 videos, industrial films, production for website creation, television specials, sports events, video games,
+5 interactive entertainment, prereleased interactive games, and sound recording projects used in a feature film,
+6 series, pilot, or movie for television.
+7 (b) The term includes the production of projects filmed or recorded in this state, in whole or in part
+8 and in short or long form, animation and music, fixed on a delivery system, including film, videotape, computer
+9 disc, laser disc, and any element of the digital domain, from which the program is viewed or reproduced and
+10 which is intended for multimarket commercial distribution via a theater, video on demand, digital or fiber optic
+11 distribution platforms, digital video recording, a digital platform designed for distribution of interactive games,
+12 licensing for exhibition by individual television stations, groups of stations, networks, advertiser-supported sites,
+13 cable television stations, streaming services, or public broadcasting stations.
+14 (c) The term does not include the coverage of news, local interest programming, instructional
+15 videos, commercials distributed only on the internet, infomercials, solicitation-based productions, or feature
+16 films consisting primarily of stock footage not originally recorded in Montana, projects containing obscenity as
+17 defined in 45-8-201(2), or projects not shot, recorded, or originally created in Montana.
+18 (20) "Resident" has the meaning provided in 15-30-2101.
+19 (21) "State-certified production" means a production engaged in qualified production activities and
+20 certified by the department of commerce as provided in 15-31-1004.
+21 (22) "Underserved area" means a county in this state in which 14% or more people of all ages are in
+22 poverty as determined by the U.S. bureau of the census estimates for the most current year available."
+23
+24 Section 9. Section 15-62-208, MCA, is amended to read:
+25 "15-62-208. Tax on certain withdrawals of deductible contributions. (1) There is a recapture tax
+26 at a rate equal to the highest rate of tax provided in 15-30-2103(1) on the recapturable withdrawal of amounts
+27 that were deducted from income in calculating Montana individual income taxes.
+28 (2) For purposes of determining the portion of a recapturable withdrawal that reduced Montana
+- 17 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 individual income taxes, all withdrawals must be allocated between income and contributions in accordance
+2 with the principles applicable under section 529 of the Internal Revenue Code of 1986, 26 U.S.C. 529. The
+3 portion of a recapturable withdrawal that is allocated to contributions must be treated as derived first from
+4 contributions, if any, that did not reduce Montana individual income taxes, to the extent of those contributions,
+5 and then to contributions that reduced Montana individual income taxes. The portion of any other withdrawal
+6 that is allocated to contributions must be treated as first derived from contributions that reduced Montana
+7 individual income taxes, to the extent of the contributions, and then to contributions that did not reduce Montana
+8 individual income taxes.
+9 (3) (a) The recapture tax imposed by this section is payable by the owner of the account from
+10 which the withdrawal or contribution was made. The tax liability must be reported on the income tax return of
+11 the account owner and is payable with the income tax payment for the year of the withdrawal or at the time that
+12 an income tax payment would be due for the year of the withdrawal. The account owner is liable for the tax
+13 even if the account owner is not a Montana resident at the time of the withdrawal.
+14 (b) The department may require withholding on recapturable withdrawals from an account that was
+15 at one time owned by a Montana resident if the account owner is not a Montana resident at the time of the
+16 withdrawal. For the purposes of this subsection (3)(b), amounts rolled over from an account that was at one
+17 time owned by a Montana resident must be treated as if the account is owned by a resident of Montana.
+18 (4) For the purposes of this section, all contributions made to accounts by residents of Montana
+19 are presumed to have reduced the contributor's Montana individual income taxes unless the contributor can
+20 demonstrate that all or a portion of the contributions did not reduce Montana individual income taxes.
+21 (5) As used in this section, "recapturable withdrawal" means a withdrawal or distribution that is a
+22 nonqualified withdrawal or a withdrawal or distribution from an account that was opened after the date that is 1
+23 year prior to the date of the withdrawal or distribution.
+24 (6) The department shall use all means available for the administration and enforcement of income
+25 tax laws in the administration and enforcement of this section."
+26
+27 Section 10. Section 17-1-405, MCA, is amended to read:
+28 "17-1-405. Volatile revenue -- transfer to Montana growth and opportunity trust. (1) Except as
+- 18 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 provided in subsection (6), in the fiscal year beginning July 1, 2027, and in each subsequent fiscal year until
+2 June 30, 2035, by November 1, the state treasurer shall calculate the amount of volatile revenue from the
+3 general fund for that fiscal year. The state treasurer shall transfer 17.5% of the amount of volatile revenue by
+4 November 1 and 17.5% of the amount of volatile revenue by May 1 to the Montana growth and opportunity trust
+5 established in 17-1-401.
+6 (2) Except as provided in subsection (6), starting in the fiscal year beginning July 1, 2035, the state
+7 treasurer shall transfer 10% of the amount of volatile revenue by November 1 and 10% of the amount of volatile
+8 revenue by May 1 to the Montana growth and opportunity trust established in 17-1-401.
+9 (3) The amount of volatile revenue is an amount equal to:
+10 (a) the sum of capital gains volatile revenue and partnership volatile revenue; and
+11 (b) a portion of interest earnings from the treasury cash account in 17-6-202 as defined pursuant
+12 to subsection (4).
+13 (4) The amount of interest earnings from the treasury cash account in 17-6-202 defined as volatile
+14 revenue pursuant to subsection (3) is the difference between:
+15 (a) the estimate of interest earnings on the treasury cash account in 17-6-202 as provided in the
+16 most recent official revenue estimate provided for in 5-5-227; and
+17 (b) the lowest actual amount of interest earnings on the treasury cash account in 17-6-202 within
+18 the most recent 7 years of available data as certified to the legislative fiscal analyst and the budget director by
+19 the department of administration and adjusted for inflation pursuant to subsection (7).
+20 (5) For the purposes of this section, the following calculations apply:
+21 (a) "Capital gains increment" is the difference between:
+22 (i) the current calendar year's capital gains estimate as described in the most recent official
+23 revenue estimate provided for in 5-5-227; and
+24 (ii) the lowest reported capital gains income from any year within the most recent 7 years of
+25 available data, as published in the department of revenue's biennial report provided for in 15-1-205 and
+26 adjusted for inflation pursuant to subsection (7).
+27 (b) "Capital gains volatile revenue" is calculated by multiplying the capital gains increment by the
+28 rate of tax established in 15-30-2103(2)(a)(ii).
+- 19 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 (c) "Partnership increment" is the difference between:
+2 (i) the current calendar year's rents, royalty, and partnership estimate as described in the most
+3 recent official revenue estimate provided for in 5-5-227; and
+4 (ii) the lowest reported rents, royalty, and partnership income from any year within the most recent
+5 7 years of available data, as published in the department of revenue's biennial report provided for in 15-1-205
+6 and adjusted for inflation pursuant to subsection (7).
+7 (d) "Partnership volatile revenue" is calculated by multiplying the partnership increment by the rate
+8 of tax established in 15-30-2103(1)(a)(ii).
+9 (6) (a) By August 1 of each year, the department of administration shall certify to the legislative
+10 fiscal analyst and the budget director the unaudited, unassigned ending fund balances for the most recently
+11 completed fiscal year of:
+12 (i) the general fund; and
+13 (ii) the budget stabilization reserve fund provided for in 17-7-130.
+14 (b) If the sum of the ending fund balances for the general fund and budget stabilization reserve
+15 fund equal an amount less than 20% of all general revenue appropriations in the second year of the biennium,
+16 then the amount of the transfers in subsection (1) is reduced by 50% for the fiscal year.
+17 (7) For the purpose of adjusting for inflation, inflation is based on the consumer price index as
+18 defined in 20-9-326, and as published by the bureau of labor statistics of the United States department of labor
+19 for the most recently completed calendar year."
+20
+21 Section 11. Section 53-25-118, MCA, is amended to read:
+22 "53-25-118. Tax on certain withdrawals of deductible contributions. (1) There is a recapture tax
+23 at a rate equal to the highest rate of tax provided in 15-30-2103(1) on the recapturable withdrawal of amounts
+24 that were deducted from income in calculating Montana individual income taxes.
+25 (2) For purposes of determining the portion of a recapturable withdrawal that reduced Montana
+26 individual income taxes, all withdrawals must be allocated between income and contributions in accordance
+27 with the principles applicable under section 529A(c)(3) of the Internal Revenue Code, 26 U.S.C. 529A(c)(3).
+28 The portion of a recapturable withdrawal that is allocated to contributions must be treated as derived first from
+- 20 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 contributions, if any, that did not reduce Montana individual income taxes, to the extent of those contributions,
+2 and then to contributions that reduced Montana individual income taxes. The portion of any other withdrawal
+3 that is allocated to contributions must be treated as first derived from contributions that reduced Montana
+4 individual income taxes, to the extent of those contributions, and then to contributions that did not reduce
+5 Montana individual income taxes.
+6 (3) (a) The recapture tax imposed by this section is payable by the designated beneficiary of the
+7 account from which the withdrawal or contribution was made. The tax liability must be reported on the
+8 designated beneficiary's income tax return and is payable with the income tax payment for the year of the
+9 withdrawal or at the time that an income tax payment would be due for the year of the withdrawal. The
+10 designated beneficiary is liable for the tax even if the designated beneficiary is not a Montana resident at the
+11 time of the withdrawal.
+12 (b) The department of revenue may require withholding on recapturable withdrawals from an
+13 account that was at one time owned by a Montana resident if the designated beneficiary is not a Montana
+14 resident at the time of the withdrawal. For the purposes of this subsection (3)(b), amounts rolled over from an
+15 account that was at one time owned by a Montana resident must be treated as if the account is owned by a
+16 resident of Montana.
+17 (4) For the purposes of this section, all contributions made to accounts by residents of Montana
+18 who are eligible for the deduction allowed under 53-25-117 are presumed to have reduced the contributor's
+19 Montana individual income taxes in the amount of the contribution, up to the maximum allowed by law, unless
+20 the contributor can demonstrate that all or a portion of the contributions did not reduce Montana individual
+21 income taxes. Contributors who claim deductions for contributions shall report on their Montana income tax
+22 returns the amount of deductible contributions made to accounts for each designated beneficiary and the social
+23 security number of each designated beneficiary.
+24 (5) The department of revenue shall use all means available for the administration and
+25 enforcement of income tax laws in the administration and enforcement of this section.
+26 (6) As used in this section, "recapturable withdrawal" means a withdrawal or distribution that is a
+27 nonqualified withdrawal."
+28
+- 21 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0259.1
+1 NEW SECTION. Section 12. Effective date. [This act] is effective January 1, 2028.
+2
+3 NEW SECTION. Section 13. Applicability. [This act] applies to income tax years beginning after
+4 December 31, 2027.
+5 - END -
+- 22 - Authorized Print Version – ****

@@ -1,0 +1,130 @@
+Title: 
+Official Title: 
+Source: versions - LC0781.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0781.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROVIDING THAT A HEARING IS NOT REQUIRED BEFORE A
+5 DEFERRED OR SUSPENDED SENTENCE MAY BE REVOKED IF THE COURT AND THE PROSECUTOR
+6 CONSENT AND ONE OR MORE ALLEGATIONS IN THE PETITION TO REVOKE ARE UNCONTESTED;
+7 AND AMENDING SECTION 46-18-203, MCA.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 46-18-203, MCA, is amended to read:
+12 "46-18-203. Revocation of suspended or deferred sentence. (1) On the filing of a petition for
+13 revocation showing probable cause that the offender has violated any condition of a sentence, any condition of
+14 a deferred imposition of sentence, or any condition of supervision after release from imprisonment imposed
+15 pursuant to 45-5-503(4), 45-5-507(5), 45-5-601(3), 45-5-625(4), or 45-5-711, the judge may issue an order for a
+16 hearing on revocation. The order must require the offender to appear at a specified time and place for the
+17 hearing and be served by delivering a copy of the petition and order to the offender personally. The judge may
+18 also issue an arrest warrant directing any peace officer or a probation and parole officer to arrest the offender
+19 and bring the offender before the court.
+20 (2) The petition for a revocation must be filed with the sentencing court or with a court as provided
+21 in subsection (3) either before the period of suspension or deferral has begun or during the period of
+22 suspension or deferral but not after the period has expired. Expiration of the period of suspension or deferral
+23 after the petition is filed does not deprive the court of its jurisdiction to rule on the petition.
+24 (3) A county attorney in a county where the defendant is alleged to have committed a new felony
+25 offense may petition the sentencing court in a county where the defendant was sentenced to a suspended or
+26 deferred sentence in a prior felony conviction to transfer the matter to the county where the new felony is
+27 alleged to have been committed for revocation of the prior suspended or deferred sentence. The petition must
+28 be served on the county attorney in the original sentencing county, the sentencing judge in the sentencing
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0781.1
+1 jurisdiction of the prior felony conviction, any victims, and the defendant.
+2 (4) The provisions pertaining to bail, as set forth in Title 46, chapter 9, are applicable to persons
+3 arrested pursuant to this section.
+4 (5) Without unnecessary delay and no more than 60 days after arrest, the offender must be
+5 brought before the judge, and at least 10 days prior to the hearing the offender must be advised of:
+6 (a) the allegations of the petition;
+7 (b) the opportunity to appear and to present evidence in the offender's own behalf;
+8 (c) the opportunity to question adverse witnesses; and
+9 (d) the right to be represented by counsel at the revocation hearing pursuant to Title 46, chapter 8,
+10 part 1.
+11 (6) A hearing is required before a suspended or deferred sentence can be revoked or the terms or
+12 conditions of the sentence can be modified unless:
+13 (a) the offender admits the allegations and waives the right to a hearing; or
+14 (b) with the consent of the court and the prosecutor, an offender does not contest one or more of
+15 the allegations in the petition for revocation;
+16 (b) (c) the sentencing court, the probationer, or the county attorney in the sentencing jurisdiction has
+17 not objected to the removal of a condition of supervision pursuant to 46-23-1011 and the department of
+18 corrections notifies the victim of the change, using any available contact information at the time the other
+19 parties are notified; or
+20 (c) (d) the relief to be granted is favorable to the offender and the prosecutor, after having been given
+21 notice of the proposed relief and a reasonable opportunity to object, has not objected. An extension of the term
+22 of probation is not favorable to the offender for the purposes of this subsection (6)(c) (6)(d).
+23 (7) (a) At the hearing, the prosecution shall prove, by a preponderance of the evidence, that there
+24 has been a violation of:
+25 (i) the terms and conditions of the suspended or deferred sentence; or
+26 (ii) a condition of supervision after release from imprisonment imposed pursuant to 45-5-503(4),
+27 45-5-507(5), 45-5-601(3), 45-5-625(4), or 45-5-711.
+28 (b) However, when a failure to pay restitution is the basis for the petition, the offender may excuse
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0781.1
+1 the violation by showing sufficient evidence that the failure to pay restitution was not attributable to a failure on
+2 the offender's part to make a good faith effort to obtain sufficient means to make the restitution payments as
+3 ordered.
+4 (8) (a) If the judge finds that the offender has violated the terms and conditions of the suspended
+5 or deferred sentence by committing either a compliance violation or a noncompliance violation, or both, the
+6 judge may:
+7 (i) continue the suspended or deferred sentence without a change in conditions;
+8 (ii) continue the suspended sentence with modified or additional terms and conditions, which may
+9 include placement in:
+10 (A) a secure facility designated by the department for up to 9 months; or
+11 (B) a community corrections facility or program designated by the department for up to 9 months,
+12 including but not limited to placement in a prerelease center, sanction or hold bed, transitional living program,
+13 enhanced supervision program, relapse intervention bed, chemical dependency treatment, or 24/7 sobriety
+14 program;
+15 (iii) revoke the suspension of sentence and require the offender to serve either the sentence
+16 imposed or any sentence that could have been imposed that does not include a longer imprisonment or
+17 commitment term than the original sentence. A sentence imposed upon revocation must run consecutively to
+18 any other previously existing sentence unless the suspended or deferred sentence that is being revoked ran
+19 concurrently to the previously existing sentence.
+20 (iv) if the sentence was deferred, impose any sentence that might have been originally imposed.
+21 (b) If a suspended or deferred sentence is revoked, the judge shall:
+22 (i) consider any elapsed time, consult the records and recollection of the probation and parole
+23 officer, and allow all of the elapsed time served without any record or recollection of violations as a credit
+24 against the sentence. A district court, in its discretion, may deny elapsed time credit for a reasonable period of
+25 time related to a violation or multiple violations. A defendant is not entitled to elapsed time credit for time spent
+26 in a correctional institution as defined in 45-2-101. If the judge determines that elapsed time may not be
+27 credited, the judge shall state the reasons for the determination in the order.
+28 (ii) allow credit for each day of incarceration or home arrest prior to imposition of a revocation
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0781.1
+1 sentence that is directly related to the revocation proceedings pursuant to the limitations in 46-18-403(1)(b).
+2 (c) If the judge finds that the offender has not violated a term or condition of a suspended or
+3 deferred sentence, the judge is not prevented from setting, modifying, or adding conditions of probation as
+4 provided in 46-23-1011.
+5 (9) If the judge finds that the prosecution has not proved, by a preponderance of the evidence, that
+6 there has been a violation of the terms and conditions of the suspended or deferred sentence, the petition must
+7 be dismissed and the offender, if in custody, must be immediately released.
+8 (10) All sanction and placement decisions must be documented in the offender's file.
+9 (11) As used in this section:
+10 (a) "absconding" means when an offender deliberately makes the offender's whereabouts
+11 unknown to a probation and parole officer or fails to report for the purposes of avoiding supervision, and
+12 reasonable efforts by the probation and parole officer to locate the offender have been unsuccessful; and
+13 (b) "compliance violation" means a violation of the conditions of supervision that is not:
+14 (i) a new criminal offense;
+15 (ii) possession of a firearm in violation of a condition of probation;
+16 (iii) behavior by the offender or any person acting at the offender's direction that could be
+17 considered stalking, harassing, or threatening the victim of the offense or a member of the victim's immediate
+18 family or support network;
+19 (iv) absconding; or
+20 (v) failure to enroll in or complete a required sex offender treatment program or a treatment
+21 program designed to treat violent offenders.
+22 (12) The provisions of this section apply to any offender whose suspended or deferred sentence is
+23 subject to revocation regardless of the date of the offender's conviction and regardless of the terms and
+24 conditions of the offender's original sentence.
+25 (13) A filing fee of $120 must be filed with a petition for revocation when a transfer of jurisdiction is
+26 requested."
+27 - END -
+- 4 - Authorized Print Version – ****

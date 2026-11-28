@@ -1,0 +1,290 @@
+Title: 
+Official Title: 
+Source: versions - LC0632.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0632.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE DEPARTMENT OF LABOR AND INDUSTRY
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS RELATED TO PLUMBING AND
+6 THE BOARD OF PLUMBING; PROVIDING DEFINITIONS; REVISING EXEMPTIONS; REVISING
+7 QUALIFICATIONS FOR A JOURNEYMAN PLUMBER LICENSE; CLARIFYING QUALIFICATIONS FOR A
+8 MASTER PLUMBER LICENSE; REVISING PROVISIONS RELATED TO PRODUCING PROOF OF
+9 LICENSURE; REVISING PROVISIONS RELATED TO MEDICAL GAS PIPING ENDORSEMENTS;
+10 REPEALING REDUNDANT PROVISIONS; AMENDING SECTIONS 37-69-101, 37-69-102, 37-69-202, 37-69-
+11 301, 37-69-304, 37-69-305, 37-69-319, 37-69-320, 37-69-323, 37-69-401, 37-69-403, AND 50-60-506, MCA;
+12 AND REPEALING SECTIONS 37-69-103, 37-69-201, 37-69-203, 37-69-303, 37-69-306, 37-69-308, 37-69-310,
+13 37-69-311, AND 37-69-402, MCA.”
+14
+15 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+16
+17 Section 1. Section 37-69-101, MCA, is amended to read:
+18 "37-69-101. Definitions. Unless the context requires otherwise, in this chapter, the following
+19 definitions apply:
+20 (1) "Board" means the board of plumbers provided for in 2-15-1765.
+21 (2) "Department" means the department of labor and industry provided for in Title 2, chapter 15,
+22 part 17.
+23 (3) "Drainage system" means all the piping inside the walls of a building that conveys sewage or
+24 other liquid wastes outside the building to the building sewer but that does not extend more than 2 feet outside
+25 the building way.
+26 (4) "Field of plumbing" means the business, trade, or work having to do with the installation,
+27 removal, alteration, or repair of plumbing and drainage systems or parts of plumbing and drainage systems.
+28 (5) "Journeyman plumber" means a person who is authorized to make installation of all sanitary
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 plumbing and potable water supply piping and appliances connected to the plumbing and piping.
+2 (6) "Legally obtained, practical experience" means experience obtained in accordance with the
+3 laws and rules of the jurisdiction in which an applicant obtained the experience or within the applicable laws
+4 pertaining to the board.
+5 (6) (7) "Master plumber" means a person who is authorized by this chapter to plan, estimate, bid,
+6 contract for, and supervise plumbing work and who may do the work of a journeyman plumber.
+7 (7) (8) (a) "Plumbing system" means all potable water supply and distribution pipes, plumbing fixtures
+8 and traps, drainage and vent pipes, and building drains, including their respective joints and connections,
+9 devices, receptacles, and appurtenances within the property lines of any premises, up to 20 feet beyond the
+10 building foundation line, and includes potable water piping, water heaters, and vents for the premises.
+11 (b) The term does not include water services installed and maintained by water districts or water
+12 user associations in which water service is installed by any qualified person appointed or hired by the
+13 administrative authority of the water system.
+14 (8) (9) "Public sewer system" means any common sewer carrying liquid wastes from two or more
+15 dwellings or any other facility that serves the public.
+16 (9) (10) "Public water supply" means any community well, water hauler for cisterns, water bottling plant,
+17 water dispenser, or other water supply that serves 10 or more families or 25 or more persons on a regular and
+18 continuous basis."
+19
+20 Section 2. Section 37-69-102, MCA, is amended to read:
+21 "37-69-102. Permanent and temporary exceptions. (1) Licensure is not required in the following
+22 instances of plumbing installation:
+23 (a) when an owner of a single-family residence used exclusively for the owner's personal use
+24 installs all sanitary plumbing and potable water supply piping or when a mobile home dealer or a manufactured
+25 housing dealer connects a mobile home or a manufactured house to existing sanitary and potable water supply
+26 facilities as part of delivering and setting up a mobile home for a purchaser;
+27 (b) in any mine, mill, smelter, refinery, or railroad;
+28 (c) in a farm or ranch not connected to public water supply and sewage disposal systems. For the
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 purposes of this subsection (1)(c), a "farm or ranch" means the same as in 39-3-402.
+2 (d) in cities, towns, water districts, and water user associations extending, repairing, or replacing
+3 their own water and sewer mains;
+4 (e) installation of water conditioner services in private dwellings;
+5 (f) (e) minor work by employees or agents of an appliance dealer incidental to the installation of an
+6 appliance purchased from the dealer;
+7 (g) (f) installation of a water meter by a qualified person appointed by the administrative authority of
+8 the water system;
+9 (h) (g) in the case of a private water supply, installation of the pump, waterline, or pressure tank,
+10 regardless of whether the pump, waterline, or pressure tank is located inside or outside the structure being
+11 served;
+12 (i) (h) in the case of an apprentice, as that term is defined in 39-6-101, who is working under the
+13 supervision of a licensed plumber; and
+14 (j) (i) in the case of a student who is enrolled in a plumbing training program offered by an accredited
+15 college or university recognized by the board of regents if the student is undertaking class assignments in a
+16 classroom or a hands-on laboratory setting. This subsection (1)(j) (1)(i) does not authorize a student to engage
+17 in any plumbing work that will be incorporated or used in an occupied structure or connected to a plumbing
+18 system where work must be performed by a licensed plumber.
+19 (2) This chapter may not be construed to apply to or to affect plumbing installations in any mines,
+20 mills, smelters, refineries, public utilities, railroads, or plumbing installations on farms or ranches not connected
+21 to public water supply or sewage disposal systems.
+22 (3) If a licensed person is not available, the council or commission of a county, city, or town or the
+23 board of directors or managers of a water or sewer district or water utility may, by ordinance, rule, or resolution,
+24 authorize an unlicensed person to perform plumbing work on a temporary basis if:
+25 (a) the council, commission, or board of directors has provided reasonable notice by certified letter
+26 to the board; and
+27 (b) the board has approved the temporary authorization or has failed to respond to the certified
+28 letter required under subsection (3)(a) within 30 days of the letter's postmark.
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 (4) The council, commission, board of directors, or board shall withdraw the temporary
+2 authorization provided for in subsection (3) when a licensed person is reasonably available."
+3
+4 Section 3. Section 37-69-202, MCA, is amended to read:
+5 "37-69-202. Rulemaking power -- records. (1) The board may adopt rules necessary to carry out
+6 this chapter.
+7 (2) The board shall adopt rules for the transaction of its business, and the department shall keep a
+8 record of the board's official actions."
+9
+10 Section 4. Section 37-69-301, MCA, is amended to read:
+11 "37-69-301. License required. (1) Except as provided in 37-69-102, a person working at the field of
+12 plumbing in this state, either as a master plumber or as a journeyman plumber, shall first obtain a license as
+13 provided in Title 37, chapter 69, part 3.
+14 (2) A person who receives a license under the provisions of this chapter shall carry the license, or
+15 proof of licensure, at all times while working on a job site and performing work that requires a license.
+16 Acceptable proof of licensure must be determined by the board and made known by the department to each
+17 licensee when a license is issued.
+18 (3) In the case of a firm or corporation, the examination and issuance of a license to an individual
+19 of the firm or corporation or to a principal of the firm or corporation satisfies the requirements of this chapter for
+20 master plumbers but not for journeyman plumbers. An individual, firm, or corporation may not do the work of a
+21 master plumber unless licensed under this chapter."
+22
+23 Section 5. Section 37-69-304, MCA, is amended to read:
+24 "37-69-304. Qualifications of applicants for journeyman plumber's license -- restriction on
+25 authority. (1) The following requirements must be met by applicants for a journeyman plumber's license:
+26 (a) a specific record of 5 4 years of legally obtained, practical experience in the field of plumbing.
+27 This experience requirement may be fulfilled by:
+28 (i) working 5 years in a major phase of the plumbing business, verified by time or pay records; or
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 (ii) (i) completing an approved apprenticeship program meeting the standards set by the department
+2 or the United States department of labor, bureau of apprenticeship. Credit toward this experience requirement
+3 may be given for time spent attending an accredited trade or other school specializing in training of value in the
+4 field of plumbing and approved by the board. of at least 8,000 hours under Title 39, chapter 6, or a substantially
+5 equivalent program; or
+6 (ii) at least 4 years and 8,000 hours of documented, legally obtained, practical experience in the
+7 installation, removal, alteration, or repair of plumbing or drainage systems, verified by time records, pay
+8 records, employer attestations, permit records, project records, apprenticeship records, or other documentation
+9 required by rule; and
+10 (b) satisfactory completion of a written examination prescribed by the board and conducted by the
+11 department, subject to 37-1-101(4), testing the applicant's knowledge of techniques and methods employed in
+12 the field of plumbing and, if required by the board, a practical demonstration establishing competence in the
+13 special skills required in the field of plumbing.
+14 (2) The board may by rule determine the allowable amount of related instruction, accredited trade
+15 school, or lawful apprenticeship experience that was not part of a completed apprenticeship and the allowable
+16 amount of out-of-state experience obtained in compliance with the laws of the jurisdiction where the work was
+17 performed.
+18 (2) (3) A licensed journeyman plumber may perform work only in the employment of a licensed master
+19 plumber unless otherwise permitted by rule of the board. Performing work in the employment of a licensed
+20 master plumber means the licensed master plumber shall observe the journeyman plumber's work at different
+21 times over the course of employment and for different levels of plumbing work."
+22
+23 Section 6. Section 37-69-305, MCA, is amended to read:
+24 "37-69-305. Qualifications of applicants for master plumber's license -- restriction on authority.
+25 (1) The following requirements must be met by an applicant for a master plumber's license:
+26 (a) evidence of 4 years and at least 6,000 hours of experience as a licensed journeyman plumber,
+27 or an equivalent as defined in rule, in the field of plumbing, verified by time or pay records of actual plumbing
+28 experience; and
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 (b) evidence of 3 years of experience, which may run concurrently with the requirement in
+2 subsection (1)(a):
+3 (i) working with a licensed master plumber; or
+4 (ii) in a supervisory capacity in the field of plumbing; and
+5 (c) (b) satisfactory completion of an examination prescribed by the board for master plumbers testing
+6 the applicant's knowledge of the field of plumbing and demonstrating skill and ability in the field of plumbing.
+7 (2) For purposes of subsection (1), 1 year of experience is 1,500 hours or more of work in a
+8 continuous 12-month period.
+9 (3) (2) A master plumber may not allow the master plumber's license to be used by any person or firm,
+10 corporation, or business other than the master plumber's own for the purpose of obtaining permits or for doing
+11 plumbing work under the license."
+12
+13 Section 7. Section 37-69-319, MCA, is amended to read:
+14 "37-69-319. Proof of license -- citation and fine. (1) An employee of a private or public employment
+15 agency or labor union, a A building code compliance inspector in compliance with 50-60-302, an employee of
+16 the department, a person who is professionally responsible for a the job site, or a plumber licensed under Title
+17 37, chapter 69 this chapter who is working on the same job site, has the right to ask a person working at a job
+18 site doing work that requires a plumber's license to provide proof of licensure. If the person performing the work
+19 is unable to furnish proof of licensure, the requesting person may report that fact to the board or the
+20 department.
+21 (2) An employee of the department may issue a citation to and collect a fine, as provided in 37-69-
+22 310, from a person at a job site where the person is performing plumbing work if the person fails to display a
+23 plumber's license or proof of licensure at the request of the department inspector."
+24
+25 Section 8. Section 37-69-320, MCA, is amended to read:
+26 "37-69-320. License and endorsement registration discipline. (1) The In addition to the provisions
+27 under 37-1-316, the board may revoke, suspend, restrict, censure, or apply any other disciplinary treatment
+28 contemplated by 37-1-136 to any occupational licensee or endorsee registrant under this chapter for any one or
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 more of the following causes:
+2 (a) performance of plumbing work in the field of plumbing that is below the standards established
+3 by the Uniform Plumbing Code;
+4 (b) inadequate supervision that causes or allows plumbing work in the field of plumbing that is
+5 below the standards established by the Uniform Plumbing Code; or
+6 (c) material deceit in procuring, attempting to procure, or aiding and abetting the procurement of
+7 an occupational license or endorsement to practice in the field of plumbing;
+8 (d) unfitness to provide services in the field of plumbing by reason of negligence or addiction to the
+9 use of habit-forming drugs;
+10 (e) physical or mental incompetence that impairs the licensee's or endorsee's ability to deliver
+11 adequate service in the field of plumbing;
+12 (f) (c) willful or repeated violation of this chapter or rules adopted under this chapter or willful or
+13 repeated violation of Title 50, chapter 60, part 5, or rules adopted under that part; or
+14 (g) unprofessional practice-related conduct as defined by rules adopted by the board.
+15 (2) Any licensee or endorsee registrant disciplinary action under the jurisdiction of the board must
+16 be conducted as a contested case under the provisions of the Montana Administrative Procedure Act."
+17
+18 Section 9. Section 37-69-323, MCA, is amended to read:
+19 "37-69-323. Restrictions on and responsibility for employees of master plumber. (1) A licensed
+20 master plumber may employ only apprentice plumbers registered with the state department of labor and
+21 industry and only journeyman plumbers who are licensed by the state of Montana. A master plumber is
+22 responsible for ensuring that all work performed by the journeyman plumber or apprentice employed by the
+23 licensed master plumber is in compliance complies with the state plumbing code.
+24 (2) The A licensed master plumber may be charged with unprofessional conduct under 37-1-316
+25 and held liable for false swearing, as provided in 45-7-202, if the licensed master plumber provides false
+26 information to the department related to the experience or skill of a journeyman plumber or apprentice."
+27
+28 Section 10. Section 37-69-401, MCA, is amended to read:
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 "37-69-401. Medical gas piping installation endorsement -- registration. (1) A medical gas piping
+2 installation endorsement entitles the holder to install pipe used solely for transporting gases used for medical
+3 purposes. An individual may not install pipe used solely to transport gases used for medical purposes unless
+4 the individual holds a valid medical gas piping installation registration.
+5 (2) To be eligible for endorsement under this section, a person must meet all requirements for
+6 endorsements established by the board by rule.
+7 (3) (2) A person with a valid medical gas piping installation endorsement from another state may
+8 install medical gas piping in this state.
+9 (4) (3) The board shall by rule establish the requirements for obtaining a medical gas piping
+10 installation endorsement registration.
+11 (4) A violation of this section is punishable pursuant to 37-1-109."
+12
+13 Section 11. Section 37-69-403, MCA, is amended to read:
+14 "37-69-403. Proof of endorsement registration. (1) A state or local government plumbing code
+15 compliance inspector shall, as part of any inspection, request proof of medical gas piping installation
+16 endorsement registration from any person who is required to hold an endorsement a registration under 37-69-
+17 402 37-69-401 or who, in the inspector's judgment, appears to be involved with onsite medical gas piping
+18 activity. The inspector shall report any instance of endorsement a registration violation to the inspector's
+19 employing agency, and the employing agency shall report the violation to the board.
+20 (2) An employee of a private or public employment agency or labor union, a A person who is
+21 professionally responsible for a the job site, or a person who holds a medical gas piping installation
+22 endorsement registration under Title 37, chapter 69, this chapter has the right to ask a person doing work on
+23 the job site that requires an endorsement a registration to provide proof of endorsement registration. If the
+24 person performing the work is unable to furnish proof of endorsement registration, the requesting person may
+25 report that fact to the board or the department."
+26
+27 Section 12. Section 50-60-506, MCA, is amended to read:
+28 "50-60-506. Exceptions to permit requirement. (1) A permit is not required for any minor
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 replacement or repair work, the performance of which does not have a significant potential for creating a
+2 condition hazardous to public health and safety.
+3 (2) A permit is not required where the installation is exempt under the provisions of 37-69-102 or
+4 50-60-503.
+5 (3) A state permit is not required whenever the installation occurs in an area governed by a county,
+6 city, or town and where there is in effect a county, city, or town building code that covers plumbing installations
+7 and that provides inspection procedures.
+8 (4) (a) This part does not prohibit the owner of residential property from making an installation for
+9 all sanitary plumbing and potable water supply piping not directly connected to a public water or sewer system
+10 without a permit if the owner personally does the work.
+11 (b) An owner of residential property under subsection (4)(a) shall obtain a permit from the
+12 department if the installation for sanitary plumbing and potable water supply piping is directly connected to a
+13 public water or sewer system.
+14 (5) The provisions of this part do not apply to regularly employed maintenance personnel doing
+15 maintenance work on the business premises of their employer unless the work is subject to the permit
+16 provisions of this part."
+17
+18 NEW SECTION. Section 13. Repealer. The following sections of the Montana Code Annotated are
+19 repealed:
+20 37-69-103. No penalty for hiring unlicensed plumber.
+21 37-69-201. Presiding officer.
+22 37-69-203. Compensation of board members -- expenses.
+23 37-69-303. Application -- contents -- requirements.
+24 37-69-306. Examination -- issuance of license.
+25 37-69-308. Deposit of fees and fines.
+26 37-69-310. Citation and fine for failure to display license.
+27 37-69-311. License of retirement status.
+28 37-69-402. Requirements for installation of medical gas piping.
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0632.1
+1 - END -
+- 10 - Authorized Print Version – ****

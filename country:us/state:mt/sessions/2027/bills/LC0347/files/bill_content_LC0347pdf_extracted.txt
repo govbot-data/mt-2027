@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - LC0347.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0347.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT INCREASING THE CAP ON PUBLIC WATER SUPPLY
+5 CONNECTION FEES; AMENDING SECTION 75-6-108, MCA; AND PROVIDING AN EFFECTIVE DATE.”
+6
+7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+8
+9 Section 1. Section 75-6-108, MCA, is amended to read:
+10 "75-6-108. Department to prescribe fees -- opportunity for appeal. (1) The department shall by
+11 rule prescribe fees to be assessed annually on owners of public water supply systems to recover department
+12 costs in providing services under this part. The annual fee for a public water supply system is no more than
+13 $2.25 for each service connection to the public water supply system for the biennium beginning July 1, 1991,
+14 and ending June 30, 1993, and thereafter is no more than $2 $6 for each service connection to the public water
+15 supply system, although the minimum fee for any system is $100 $200, except that the fee for a transient
+16 noncommunity water system is $50 $100.
+17 (2) Public water supply systems in a municipality may raise the rates to recover costs associated
+18 with the fees prescribed in this section without the public hearing required in 69-7-111.
+19 (3) The department shall by rule prescribe fees assessed on persons who submit plans and
+20 specifications or development plans for construction, alteration, or extension of a public water supply system or
+21 public sewage system. The fees must be commensurate with the cost to the department of reviewing the plans
+22 and specifications.
+23 (4) Fees collected pursuant to subsection (1) must be deposited in the public drinking water
+24 special revenue fund established in 75-6-115.
+25 (5) Fees collected pursuant to subsection (3) must be deposited in the plan review special revenue
+26 account established in 75-6-132.
+27 (6) (a) The department shall notify the owner of a public water supply system in writing of the
+28 amount of the fee to be assessed and the basis for the assessment. The owner may appeal the fee
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0347.1
+1 assessment in writing to the board within 20 days after receipt of the written notice.
+2 (b) An appeal must be based on the allegation that the fee is erroneous or excessive. An appeal
+3 may not be based only on the fee schedule adopted by the department.
+4 (c) If any part of the fee assessment is not appealed, it must be paid to the department on receipt
+5 of the notice provided for in subsection (6)(a)."
+6
+7 NEW SECTION. Section 2. Effective date. [This act] is effective July 1, 2027.
+8 - END -
+- 2 - Authorized Print Version – ****

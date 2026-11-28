@@ -39,5 +39,7 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/state:mt"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2026-11-28T06:56:07.311401Z"
+  }
 }

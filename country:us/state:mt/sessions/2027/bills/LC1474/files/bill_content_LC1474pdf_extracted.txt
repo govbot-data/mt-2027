@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - LC1474.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1474.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROVIDING LIMITED LIABILITY FOR AGRICULTURAL
+5 VEHICLES OPERATED ON A HIGHWAY; PROVIDING A DEFINITION; AND PROVIDING AN APPLICABILITY
+6 DATE.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 NEW SECTION. Section 1. Limited liability -- agricultural vehicles on highway -- definition. (1)
+11 The owner, lessee, or operator of an agricultural vehicle operated on a highway is not liable in tort action for
+12 damages suffered as a result of an act or omission of the owner, lessee, or operator in excess of $750,000 for
+13 each claim and $1.5 million for each occurrence.
+14 (2) An insurer is not liable for excess damages unless the insurer agrees by written endorsement
+15 to provide coverage to the owner, lessee, or operator of an agricultural vehicle involved in amounts in excess of
+16 a limitation stated in this section, in which case the insurer may not claim the benefits of the limitation
+17 specifically waived.
+18 (3) As used in this section, "agricultural vehicle" means:
+19 (a) a farm tractor as defined in 61-9-102;
+20 (b) an implement of husbandry as defined in 61-1-101;
+21 (c) a self-propelled farm equipment unit;
+22 (d) a combination of a farm tractor and a towed unit of farm equipment or implement of husbandry;
+23 or
+24 (e) a vehicle used for hauling hay, straw, or both.
+25
+26 NEW SECTION. Section 2. Codification instruction. [Section 1] is intended to be codified as an
+27 integral part of Title 27, chapter 1, part 7, and the provisions of Title 27, chapter 1, part 7, apply to [section 1].
+28
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1474.1
+1 NEW SECTION. Section 3. Applicability. [This act] applies to causes of action that occur on or after
+2 [the effective date of this act].
+3 - END -
+- 2 - Authorized Print Version – ****
