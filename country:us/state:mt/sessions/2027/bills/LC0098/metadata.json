@@ -58,6 +58,16 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:35Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Final Drafter Review",
+      "date": "2026-11-28T15:49:44+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T15:17:05Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -94,7 +104,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:35Z",
+    "logs_latest_update": "2026-11-29T15:17:05Z",
     "text_extraction_latest_update": "2026-11-28T06:47:12.128889Z"
   }
 }
