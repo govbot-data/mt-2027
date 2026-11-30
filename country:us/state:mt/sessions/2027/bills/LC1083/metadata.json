@@ -1,13 +1,16 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1083",
-  "title": "Generally revise immigration laws",
+  "title": "Provide penalties for transporting illegal aliens",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Federal Government"
+    "Courts",
+    "Crimes",
+    "Federal Government",
+    "Motor Vehicles"
   ],
   "abstracts": [],
   "other_titles": [],

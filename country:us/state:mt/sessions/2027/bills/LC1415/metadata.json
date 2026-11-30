@@ -78,6 +78,36 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Assembly",
+      "date": "2026-11-30T00:54:52+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-30T18:36:48Z"
+      }
+    },
+    {
+      "description": "(LC) Draft Ready for Delivery",
+      "date": "2026-11-30T16:05:21+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-30T18:36:48Z"
+      }
+    },
+    {
+      "description": "(LC) Draft Delivered to Requester",
+      "date": "2026-11-30T18:09:09+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-30T18:36:48Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -113,7 +143,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-11-30T18:36:48Z",
     "text_extraction_latest_update": "2026-11-28T06:57:22.053789Z"
   }
 }

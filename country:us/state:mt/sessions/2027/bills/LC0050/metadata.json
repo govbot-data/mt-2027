@@ -1,12 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0050",
-  "title": "Revise property tax exemption for certain residential property",
+  "title": "Revise intangible land value property exemption",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Revenue, Local",
+    "Revenue, State",
     "Taxation",
     "Taxation--Property"
   ],
@@ -37,6 +39,16 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
       }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-11-30T15:33:23+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-30T18:36:48Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -61,7 +73,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-11-30T18:36:48Z",
     "text_extraction_latest_update": "2026-11-29T20:14:58.936467Z"
   }
 }
