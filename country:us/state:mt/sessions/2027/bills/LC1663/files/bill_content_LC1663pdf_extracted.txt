@@ -1,0 +1,83 @@
+Title: 
+Official Title: 
+Source: versions - LC1663.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1663.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATING TO PUBLIC CONTRACTS AND
+5 PREVAILING WAGES; REVISING LAWS RELATING TO FINANCING OF CONTRACTS IN EXCESS OF
+6 $25,000; AND AMENDING SECTION 18-2-403, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 18-2-403, MCA, is amended to read:
+11 "18-2-403. Preference of Montana labor in public works -- wages -- tax-exempt project -- federal
+12 exception. (1) In every public works contract, there must be inserted in the bid specification and the public
+13 works contract a provision requiring the contractor to give preference to the employment of bona fide Montana
+14 residents in the performance of the work.
+15 (2) All public works contracts for construction services under subsection (1), except those for
+16 heavy and highway construction, that are conducted at the project location or under special circumstances must
+17 contain a provision requiring the contractor to pay:
+18 (a) the travel allowance that is in effect and applicable to the district in which the work is being
+19 performed; and
+20 (b) the standard prevailing rate of wages, including fringe benefits, that is in effect and applicable
+21 to the district in which the work is being performed.
+22 (3) In every public works contract for heavy and highway construction, there must be inserted a
+23 provision to require the contractor to pay the standard prevailing wage rates established statewide for heavy
+24 and highway construction services conducted at the project location or under special circumstances.
+25 (4) Except as provided in subsection (5), all public works contracts for nonconstruction services
+26 under subsection (1) must contain a provision requiring the contractor to pay:
+27 (a) the travel allowance that is in effect and applicable to the district in which the work is being
+28 performed; and
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1663.1
+1 (b) the standard prevailing rate of wages, including fringe benefits, that is in effect and applicable
+2 to the district in which the work is being performed.
+3 (5) An employer who, as a nonprofit organization providing individuals with vocational
+4 rehabilitation, performs a public works contract for nonconstruction services and who employs an individual
+5 whose earning capacity is impaired by a mental, emotional, or physical disability may pay the individual wages
+6 that are less than the standard prevailing wage if the employer complies with the provisions of section 214(c) of
+7 the Fair Labor Standards Act of 1938, 29 U.S.C. 214 and 29 CFR, part 525, and the wages paid are equal to or
+8 above the minimum wage required in 39-3-409.
+9 (6) Transportation of goods, supplies, materials, and manufactured or fabricated items to or from
+10 the project location is not subject to payment of the standard prevailing rate of wages.
+11 (7) (a) A contract, other than a public works contract, let for a project costing more than $25,000
+12 and:
+13 (i) must be financed in whole or in part:
+14 (A) from the proceeds of bonds issued under Title 17, chapter 5, part 15, or Title 90, chapter 5 or
+15 7;, or
+16 (B) through any other form of financial assistance, subsidy, or economic development incentive
+17 provided directly or indirectly by the state, a county, municipality, school district, political subdivision, public
+18 authority, or other government entity, including but not limited to grants, loans, loan guarantees, tax credits, tax
+19 exemptions, tax abatements, tax increment financing, tax-exempt bonds, conduit bonds, or transfers of publicly
+20 owned land for less than fair market value;
+21 (ii) must contain a provision requiring the contractor to pay the standard prevailing wage rate in
+22 effect and applicable to the district in which the work is being performed unless the contractor performing the
+23 work has entered into a collective bargaining agreement covering the work to be performed.; and
+24 (iii) must be classified in accordance with applicable administrative rules and exclusions.
+25 (b) The requirements of subsection (7)(a)(i)(B) apply to all covered construction work performed on
+26 the project, regardless of the amount or proportion of project costs financed through public financial assistance,
+27 subsidies, or economic development incentives.
+28 (c) The requirements of this subsection (7) apply to contractors and subcontractors at every tier
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1663.1
+1 performing covered construction work on the project.
+2 (8) A public works contract may not be let to any person, firm, association, or corporation refusing
+3 to execute an agreement with the provisions described in subsections (1) through (7) in it, provided that in
+4 public works contracts involving the expenditure of federal-aid funds, this part may not be enforced in a manner
+5 as to conflict with or be contrary to the federal statutes prescribing a labor preference to honorably discharged
+6 veterans of the armed forces and prohibiting as unlawful any other preference or discrimination among citizens
+7 of the United States.
+8 (9) Failure to include the provisions required by 18-2-422 in a public works contract relieves the
+9 contractor from the contractor's obligation to pay the standard prevailing wage rate and places the obligation on
+10 the public contracting agency."
+11 - END -
+- 3 - Authorized Print Version – ****
