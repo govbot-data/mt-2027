@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1603",
-  "title": "Revise term limits",
+  "title": "Constitutional amendment to revise legislative term limits",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Constitutional Amendment Proposals",
     "Legislature"
   ],
   "abstracts": [],

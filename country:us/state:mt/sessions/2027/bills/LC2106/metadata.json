@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2106",
-  "title": "Generally revised law enforcement service regulations for towns",
+  "title": "Revise law enforcement service regulations for towns",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
     "Cities and Towns",
+    "Counties",
     "Law Enforcement"
   ],
   "abstracts": [],

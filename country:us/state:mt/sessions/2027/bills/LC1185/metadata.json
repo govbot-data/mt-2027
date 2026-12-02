@@ -1,14 +1,18 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1185",
-  "title": "Revise laws related to automatic license plate readers",
+  "title": "Generally revise laws related to automatic license plate readers",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Documents",
+    "Local Government",
     "Motor Vehicles",
-    "Privacy"
+    "Privacy",
+    "Rule Making",
+    "State Government"
   ],
   "abstracts": [],
   "other_titles": [],

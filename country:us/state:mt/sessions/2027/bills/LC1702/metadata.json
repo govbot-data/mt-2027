@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1702",
-  "title": "Increase rental car tax for transportation funding",
+  "title": "Increase rental vehicle tax for local transportation funding",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Local Finance",
     "Revenue, State",
     "Taxation",
     "Taxation--Sales",
