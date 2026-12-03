@@ -1,0 +1,176 @@
+Title: 
+Official Title: 
+Source: versions - LC0241.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0241.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING UNIFORM COMMERCIAL CODE LAWS;
+5 REVISING APPLICABLE JURISDICTIONAL LAWS; REVISING WHEN LAWS OF THE STATE APPLY TO
+6 CERTAIN TRANSACTIONS; REVISING LAWS RELATED TO PRIORITY AMONG SECURITY INTERESTS
+7 AND ENTITLEMENT HOLDERS; AND AMENDING SECTIONS 30-8-120, 30-8-503, 30-8-511, AND 30-9A-
+8 305, MCA.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 Section 1. Section 30-8-120, MCA, is amended to read:
+13 "30-8-120. Applicability -- choice of law. (1) The local law of the issuer's jurisdiction, as specified in
+14 subsection (4), governs:
+15 (a) the validity of a security;
+16 (b) the rights and duties of the issuer with respect to registration of transfer;
+17 (c) the effectiveness of registration of transfer by the issuer;
+18 (d) whether the issuer owes any duties to an adverse claimant to a security; and
+19 (e) whether an adverse claim can be asserted against a person to whom transfer of a certificated
+20 or uncertificated security is registered or a person who obtains control of an uncertificated security.
+21 (2) The local law of this state the securities intermediary's jurisdiction, as specified in subsection
+22 (5), governs:
+23 (a) acquisition of a security entitlement from the securities intermediary;
+24 (b) the rights and duties of the securities intermediary and entitlement holder arising out of a
+25 security entitlement;
+26 (c) whether the securities intermediary owes any duties to an adverse claimant to a security
+27 entitlement; and
+28 (d) whether an adverse claim can be asserted against a person who acquires a security
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0241.1
+1 entitlement from the securities intermediary or a person who purchases a security entitlement or interest therein
+2 from an entitlement holder.
+3 (3) The local law of the jurisdiction in which a security certificate is located at the time of delivery
+4 governs whether an adverse claim can be asserted against a person to whom the security certificate is
+5 delivered.
+6 (4) "Issuer's jurisdiction" means the jurisdiction under which the issuer of the security is organized
+7 or, if permitted by the law of that jurisdiction, the law of another jurisdiction specified by the issuer. An issuer
+8 organized under the law of this state may specify the law of another jurisdiction as the law governing the
+9 matters specified in subsections (1)(b) through (1)(e).
+10 (5) The following rules determine a "securities intermediary's jurisdiction" for purposes of this
+11 section:
+12 (a) If an agreement between the securities intermediary and its entitlement holder governing the
+13 securities account expressly provides that a particular jurisdiction is the security intermediary's jurisdiction for
+14 the purposes of this part, this chapter, chapters 1 through 9A, and 12A of this title, that jurisdiction is the
+15 securities intermediary's jurisdiction.
+16 (b) If subsection (5)(a) does not apply and an agreement between the securities intermediary and
+17 its entitlement holder expressly provides that the agreement is governed by the law of a particular jurisdiction,
+18 that jurisdiction is the securities intermediary's jurisdiction.
+19 (c) If neither subsection (5)(a) nor (5)(b) applies and an agreement between the securities
+20 intermediary and its entitlement holder governing the securities account expressly provides that the securities
+21 account is maintained at an office in a particular jurisdiction, that jurisdiction is the securities intermediary's
+22 jurisdiction.
+23 (d) If subsection (5)(a), (5)(b), or (5)(c) does not apply, the securities intermediary's jurisdiction is
+24 the jurisdiction in which the office identified in an account statement as the office serving the entitlement
+25 holder's account is located.
+26 (e) If subsection (5)(a), (5)(b), (5)(c), or (5)(d) does not apply, the securities intermediary's
+27 jurisdiction is the jurisdiction in which the chief executive office of the securities intermediary is located.
+28 (6) A securities intermediary's jurisdiction is not determined by the physical location of certificates
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0241.1
+1 representing financial assets, or by the jurisdiction in which is organized the issuer of the financial asset with
+2 respect to which an entitlement holder has a security entitlement, or by the location of facilities for data
+3 processing or other recordkeeping concerning the account.
+4 (7) (5) The local law of the issuer's jurisdiction or the securities intermediary's jurisdiction governs a
+5 matter or transaction specified in subsection (1) or (2) even if the matter or transaction does not bear any
+6 relation to the jurisdiction."
+7
+8 Section 2. Section 30-8-503, MCA, is amended to read:
+9 "30-8-503. Property interest of entitlement holder in financial asset held by securities
+10 intermediary. (1) To the extent necessary for a securities intermediary to satisfy all security entitlements with
+11 respect to a particular financial asset, all interests in that financial asset held by the securities intermediary are
+12 held by the securities intermediary for the entitlement holders, are not property of the securities intermediary,
+13 and are not subject to claims of creditors of the securities intermediary, except as otherwise provided in 30-8-
+14 511.
+15 (2) An entitlement holder's property interest with respect to a particular financial asset under
+16 subsection (1) is a pro rata property interest in all interests in that financial asset held by the securities
+17 intermediary, without regard to the time the entitlement holder acquired the security entitlement or the time the
+18 securities intermediary acquired the interest in that financial asset.
+19 (3) An entitlement holder's property interest with respect to a particular financial asset under
+20 subsection (1) may be enforced against the securities intermediary only by exercise of the entitlement holder's
+21 rights under 30-8-505 through 30-8-508.
+22 (4) An entitlement holder's property interest with respect to a particular financial asset under
+23 subsection (1) may be enforced against a purchaser of the financial asset or interest therein only if:
+24 (a) insolvency proceedings have been initiated by or against the securities intermediary;
+25 (b) the securities intermediary does not have sufficient interests in the financial asset to satisfy the
+26 security entitlements of all of its entitlement holders to that financial asset;
+27 (c) the securities intermediary violated its obligations under 30-8-504 by transferring the financial
+28 asset or interest therein to the purchaser; and
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0241.1
+1 (d) the purchaser is not protected under subsection (6).
+2 (5) The trustee or other liquidator, acting on behalf of all entitlement holders having security
+3 entitlements with respect to a particular financial asset, may recover the financial asset, or interest therein, from
+4 the purchaser. If the trustee or other liquidator elects not to pursue that right, an entitlement holder whose
+5 security entitlement remains unsatisfied has the right to recover its interest in the financial asset from the
+6 purchaser.
+7 (6) An action based on the entitlement holder's property interest with respect to a particular
+8 financial asset under subsection (1), whether framed in conversion, replevin, constructive trust, equitable lien,
+9 or other theory, may not be asserted against any purchaser of a financial asset or interest therein who gives
+10 value, obtains control, and does not act in collusion with the securities intermediary in violating the securities
+11 intermediary's obligations under 30-8-504."
+12
+13 Section 3. Section 30-8-511, MCA, is amended to read:
+14 "30-8-511. Priority among security interests and entitlement holders. (1) Except as otherwise
+15 provided in subsections (2) and (3), if If a securities intermediary does not have sufficient interests in a
+16 particular financial asset to satisfy both its obligations to entitlement holders who have security entitlements to
+17 that financial asset and its obligation to a creditor of the securities intermediary who has a security interest in
+18 that financial asset, the claims of entitlement holders, other than the creditor, have priority over the claim of the
+19 creditor.
+20 (2) A claim of a creditor of a securities intermediary who has a security interest in a financial asset
+21 held by a securities intermediary has priority over claims of the securities intermediary's entitlement holders
+22 who have security entitlements with respect to that financial asset if the creditor has control over the financial
+23 asset.
+24 (3) If a clearing corporation does not have sufficient financial assets to satisfy both its obligations
+25 to entitlement holders who have security entitlements with respect to a financial asset and its obligation to a
+26 creditor of the clearing corporation who has a security interest in that financial asset, the claim of the creditor
+27 has priority over the claims of entitlement holders."
+28
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0241.1
+1 Section 4. Section 30-9A-305, MCA, is amended to read:
+2 "30-9A-305. Law governing perfection and priority of security interests in investment property.
+3 (1) Except as otherwise provided in subsection (3), the following rules apply:
+4 (a) While a security certificate is located in a jurisdiction, the local law of that jurisdiction governs
+5 perfection, the effect of perfection or nonperfection, and the priority of a security interest in the certificated
+6 security represented thereby.
+7 (b) The local law of the issuer's jurisdiction as specified in 30-8-120(4) governs perfection, the
+8 effect of perfection or nonperfection, and the priority of a security interest in an uncertificated security.
+9 (c) The local law of this state the securities intermediary's jurisdiction as specified in 30-8-120 (5)
+10 governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in a security
+11 entitlement or securities account.
+12 (d) The local law of the commodity intermediary's jurisdiction governs perfection, the effect of
+13 perfection or nonperfection, and the priority of a security interest in a commodity contract or commodity
+14 account.
+15 (e) Subsections (1)(b), (1)(c), and (1)(d) apply even if the transaction does not bear any relation to
+16 the jurisdiction.
+17 (2) The following rules determine a commodity intermediary's jurisdiction for purposes of this part:
+18 (a) If an agreement between the commodity intermediary and commodity customer governing the
+19 commodity account expressly provides that a particular jurisdiction is the commodity intermediary's jurisdiction
+20 for purposes of chapters 1 through 9A or this part, that jurisdiction is the commodity intermediary's jurisdiction.
+21 (b) If subsection (2)(a) does not apply and an agreement between the commodity intermediary and
+22 commodity customer governing the commodity account expressly provides that the agreement is governed by
+23 the law of a particular jurisdiction, that jurisdiction is the commodity intermediary's jurisdiction.
+24 (c) If subsection (2)(a) or (2)(b) does not apply and an agreement between the commodity
+25 intermediary and commodity customer governing the commodity account expressly provides that the
+26 commodity account is maintained at an office in a particular jurisdiction, that jurisdiction is the commodity
+27 intermediary's jurisdiction.
+28 (d) If none of the preceding subsections applies, the commodity intermediary's jurisdiction is the
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0241.1
+1 jurisdiction in which the office identified in an account statement as the office serving the commodity customer's
+2 account is located.
+3 (e) If none of the preceding subsections applies, the commodity intermediary's jurisdiction is the
+4 jurisdiction in which the chief executive office of the commodity intermediary is located.
+5 (3) The local law of the jurisdiction in which the debtor is located governs:
+6 (a) perfection of a security interest in investment property by filing;
+7 (b) automatic perfection of a security interest in investment property granted by a broker or
+8 securities intermediary; and
+9 (c) automatic perfection of a security interest in a commodity contract or commodity account
+10 granted by a commodity intermediary."
+11 - END -
+- 6 - Authorized Print Version – ****
