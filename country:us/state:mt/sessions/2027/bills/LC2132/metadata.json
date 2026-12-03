@@ -1,13 +1,16 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2132",
-  "title": "Generally revise tax laws",
+  "title": "Revise tax laws for property tax mitigation",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Taxation"
+    "Revenue, State",
+    "Taxation",
+    "Taxation--Property",
+    "Taxation--Sales"
   ],
   "abstracts": [],
   "other_titles": [],
