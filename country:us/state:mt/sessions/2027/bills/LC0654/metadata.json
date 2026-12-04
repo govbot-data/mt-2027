@@ -9,6 +9,7 @@
   "subject": [
     "Buildings and Building Regulations",
     "Fires and Fire Protection",
+    "Revenue, State",
     "Rule Making"
   ],
   "abstracts": [],
@@ -27,6 +28,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-03T19:23:54+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T14:32:46Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-03T23:23:19+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T14:32:46Z"
       }
     }
   ],
@@ -52,7 +73,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-04T14:32:46Z",
     "text_extraction_latest_update": "2026-12-03T14:52:34.446382Z"
   }
 }
