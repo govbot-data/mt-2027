@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - LC1707.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1707.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REQUIRING THE FISH AND WILDLIFE COMMISSION TO
+5 PROVIDE WRITTEN EXPLANATIONS FOR CERTAIN DECISIONS; ESTABLISHING REQUIREMENTS FOR
+6 REQUESTING AND PROVIDING EXPLANATIONS; GRANTING RULEMAKING AUTHORITY TO THE
+7 COMMISSION; AND AMENDING SECTION 87-1-302, MCA.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 87-1-302, MCA, is amended to read:
+12 "87-1-302. Commission meetings -- written explanation -- rulemaking. (1) The members of the
+13 commission shall hold quarterly or other meetings for the transaction of business at times and places it
+14 considers necessary and proper. The meetings must be called by the presiding officer or by a majority of the
+15 commission and must be held at the time and place specified in the call for the meeting. A majority of the
+16 members of the commission constitute a quorum for the transaction of any business that may come before it.
+17 The commission shall keep a record of all the business transacted by it. The presiding officer and secretary
+18 shall sign all orders, minutes, or documents for the commission.
+19 (2) After voting to approve or reject a motion at a commission meeting, the commission shall
+20 prepare a written explanation of the basis for its decision if:
+21 (a) the commission determines, at the meeting at which the decision was made, that a written
+22 explanation is warranted due to substantial public interest or controversy;
+23 (b) at least 25 people submit individual written requests or a collective written request for an
+24 explanation within 10 days after the decision; or
+25 (c) at least two members of the commission request an explanation within 10 days after the
+26 decision.
+27 (3) The commission shall make the written explanation publicly available within 30 days after
+28 determining that an explanation is warranted or after receiving a qualifying request.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1707.1
+1 (4) The explanation must state the basis for the decision and address, as applicable:
+2 (a) relevant facts considered by the commission;
+3 (b) specific public testimony and public comments considered by the commission;
+4 (c) state or federal statutes or regulations pertinent to the decision;
+5 (d) the basis for accepting or rejecting department recommendations; and
+6 (e) policy considerations, including but not limited to past practices, input from other state agencies
+7 and the governor's office, funding issues, and legislative considerations.
+8 (5) A member of the commission who disagrees with the commission's decision on a motion may
+9 submit a written statement explaining the member's position within 10 days after the decision. The commission
+10 shall make the statement publicly available within 30 days after the decision.
+11 (6) The commission shall adopt rules to implement this section, including establishing procedures
+12 for preparing, reviewing, approving, and making publicly available the written explanations required under this
+13 section."
+14 - END -
+- 2 - Authorized Print Version – ****
