@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1238",
-  "title": "Prohibit employment of illegal aliens",
+  "title": "Prohibit employment of aliens not lawfully authorized to accept employment",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Labor and Employment"
+    "Labor and Employment",
+    "Rule Making"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -25,6 +26,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-04T23:42:45+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T15:28:38Z"
       }
     }
   ],
@@ -50,7 +61,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-05T15:28:38Z",
     "text_extraction_latest_update": "2026-12-04T20:35:31.284475Z"
   }
 }

@@ -8,6 +8,7 @@
   ],
   "subject": [
     "Administrative Rules",
+    "Rule Making",
     "Water"
   ],
   "abstracts": [],
@@ -26,6 +27,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:35Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-04T22:18:20+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T15:28:39Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-05T00:06:54+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T15:28:39Z"
       }
     }
   ],
@@ -51,7 +72,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:35Z",
+    "logs_latest_update": "2026-12-05T15:28:39Z",
     "text_extraction_latest_update": "2026-12-04T20:35:30.344000Z"
   }
 }

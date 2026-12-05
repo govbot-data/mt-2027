@@ -7,8 +7,11 @@
     "bill"
   ],
   "subject": [
+    "Administrative Rules",
     "Insurance",
-    "Property"
+    "Property",
+    "Revenue, State",
+    "Rule Making"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -26,6 +29,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-04T19:25:09+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T15:28:38Z"
+      }
+    },
+    {
+      "description": "(LC) Drafter Assigned",
+      "date": "2026-12-04T21:16:04+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T15:28:38Z"
       }
     }
   ],
@@ -51,7 +74,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-05T15:28:38Z",
     "text_extraction_latest_update": "2026-12-04T20:35:30.465732Z"
   }
 }

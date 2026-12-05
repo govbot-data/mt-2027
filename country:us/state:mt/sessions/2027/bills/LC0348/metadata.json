@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0348",
-  "title": "Generally revise water laws",
+  "title": "Allow change in water right for instream flow",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Fish",
     "Water"
   ],
   "abstracts": [],
@@ -46,6 +47,16 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-04T22:16:58+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T15:28:38Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -70,7 +81,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-05T15:28:38Z",
     "text_extraction_latest_update": "2026-12-04T20:35:31.123655Z"
   }
 }
