@@ -1,0 +1,1392 @@
+Title: 
+Official Title: 
+Source: versions - LC0643.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0643
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE DEPARTMENT OF LABOR AND INDUSTRY
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS RELATED TO MORTICIANS AND
+6 MORTUARIES; PROVIDING FOR ENDORSEMENTS FOR ALKALINE HYDROLYSIS, NATURAL ORGANIC
+7 REDUCTION, AND REDUCTION FACILITIES; PROVIDING DEFINITIONS; REVISING DEFINITIONS;
+8 ESTABLISHING ENDORSEMENTS, AUTHORIZATION, FACILITY REQUIREMENTS, HOLDING,
+9 PROCESSING, PACKAGING, DISPOSITION, AND RECORDKEEPING PROCEDURES FOR ALKALINE
+10 HYDROLYSIS, NATURAL ORGANIC REDUCTION, AND REDUCTION FACILITIES; REVISING
+11 RULEMAKING AUTHORITY; REMOVING OUTDATED TERMS; ELIMINATING THE CREMATORY
+12 TECHNICIAN LICENSE; AMENDING SECTIONS 7-4-2915, 10-2-111, 10-2-501, 19-17-503, 33-7-210, 33-17-
+13 211, 33-18-301, 33-20-1501, 35-20-209, 35-20-214, 35-21-802, 35-21-811, 35-21-840, 37-19-101, 37-19-202,
+14 37-19-302, 37-19-304, 37-19-308, 37-19-402, 37-19-403, 37-19-702, 37-19-703, 37-19-705, 37-19-707, 37-19-
+15 708, 37-19-803, 37-19-807, 37-19-822, 37-19-823, 37-19-827, 45-8-116, 46-4-103, 46-4-122, 46-18-243, 50-
+16 15-101, 50-15-405, 53-3-116, 53-6-169, AND 61-8-384, MCA; AND REPEALING SECTIONS 37-19-201, 37-
+17 19-303, 37-19-307 AND 37-19-315, MCA.”
+18
+19 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+20
+21 NEW SECTION. Section 1. Purpose. The legislature finds that because the practice of alkaline
+22 hydrolysis and natural organic reduction affect the lives of the people of this state and because some
+23 Montanans may exercise their right to choose alkaline hydrolysis or natural organic reduction for themselves or
+24 a loved one, it is the purpose of this part to:
+25 (1) provide standards for the licensing, endorsement, and regulation of reduction facilities to
+26 protect the public health, safety, and welfare; and
+27 (2) ensure the qualified and professional practice of reduction facility operation.
+28
+- 1 - LC 643
+
+70th Legislature 2027 LC 0643
+1 NEW SECTION. Section 2. Alkaline hydrolysis -- natural organic reduction -- reduction facility -
+2 - endorsement required. (1) It is unlawful for any individual or entity to operate a reduction facility or to
+3 perform alkaline hydrolysis or natural organic reduction without a valid endorsement by the board.
+4 (2) A mortician licensed under 37-19-302 or a mortuary licensed under 37-19-402 may apply for an
+5 endorsement for:
+6 (a) reduction facility operator for:
+7 (i) alkaline hydrolysis; or
+8 (ii) natural organic reduction;
+9 (b) reduction facility.
+10 (3) To obtain an endorsement under subsection (2)(a), an applicant shall submit a completed
+11 application and provide proof of training as determined by the board by rule.
+12 (4) To obtain an endorsement under subsection (2)(b), an applicant shall submit a completed
+13 application that includes:
+14 (a) the name of the reduction facility;
+15 (b) the location of the reduction facility and its mailing address;
+16 (c) a description of the reduction facility, including a description of the type of structure and
+17 equipment to be used in the reduction facility; and
+18 (d) any further information the board requires as determined by rule.
+19 (5) (a) The provisions of Title 37, chapter 19, part 3 apply to a mortician with a reduction facility
+20 operator endorsement.
+21 (b) The provisions of Title 37, chapter 19, part 4 apply to a mortuary with a reduction facility
+22 endorsement.
+23
+24 NEW SECTION. Section 3. Reduction facility requirements. (1) A hydrolysis facility shall:
+25 (a) only use a purpose-built vessel as a reduction chamber that meets the generally accepted
+26 standards of the death care profession;
+27 (b) employ an endorsed reduction facility operator for alkaline hydrolysis; and
+28 (c) comply with all other applicable local, state, and federal laws and regulations, including waste
+- 2 - LC 643
+
+70th Legislature 2027 LC 0643
+1 management provisions under Title 75, chapters 5, 6, and 10.
+2 (3) A natural organic reduction facility shall:
+3 (a) use only a contained reduction vessel that is designed to promote aerobic reduction and
+4 minimizes odors and vectors;
+5 (b) employ an endorsed reduction facility operator for natural organic reduction;
+6 (c) comply with all other applicable local, state, and federal laws and regulations, including waste
+7 management provisions under Title 75, chapters 5, 6, and 10; and
+8 (d) reach a minimum temperature of 131 degrees Fahrenheit for 72 consecutive hours during the
+9 reduction process.
+10
+11 NEW SECTION. Section 4. Reduction authorization required -- receipt and identification of
+12 human remains -- limitation of liability. (1) Except as otherwise provided in this chapter, a reduction facility
+13 may not perform alkaline hydrolysis or natural organic reduction on human remains until it has received a
+14 reduction authorization from the board.
+15 (2) (a) A reduction facility may not take custody of unidentified human remains. Before accepting
+16 human remains, the reduction facility shall verify that identification is attached to the closed container or the
+17 human remains.
+18 (b) A reduction facility operator may unwrap human remains prior to reduction for the sole purpose
+19 of verifying identification. If any action beyond identification is required, that action must be performed by a
+20 mortician.
+21 (3) The reduction facility shall assign an identification number to the human remains and that
+22 number must be inscribed on a metal disc or metal tag.
+23 (4) The metal identification disc or tag must include the name of the facility and accompany the
+24 human remains through each phase of reduction, processing, and packaging.
+25 (5) A person signing a reduction authorization form shall warrant the truthfulness of any facts set
+26 forth in the form, including the identity of the deceased whose remains are to be reduced and the signer’s
+27 authority to order reduction.
+28 (6) A mortician or mortician intern who properly reduces human remains, refuses to accept a body
+- 3 - LC 643
+
+70th Legislature 2027 LC 0643
+1 or perform reduction, or refuses to release reduced human remains due to an unresolved dispute is presumed
+2 to have acted properly and without negligence if the actions were performed in accordance with Title 37,
+3 chapter 19.
+4
+5 NEW SECTION. Section 5. Holding human remains for alkaline hydrolysis or natural organic
+6 reduction. (1) A hydrolysis facility or natural organic reduction facility may not accept or hold human remains
+7 unless the human remains are in a closed container that is resistant to leakage or spillage of bodily fluids.
+8 (2) The holding facility shall comply with the requirements defined in 37-19-101 for a holding
+9 facility.
+10 (3) If human remains are delivered to a hydrolysis facility or natural organic reduction facility in a
+11 closed container that is not suitable for placement in the reduction vessel, the transfer of the remains to the
+12 vessel must be performed by a properly licensed mortician or mortician intern.
+13 (4) When a closed container is delivered and shows evidence of bodily fluid leakage, it must be
+14 returned to the contracting mortuary or transferred to a new closed container by a mortician or mortician intern.
+15 (5) Human remains that are not embalmed must be held only within a mechanically or
+16 commercially acceptable refrigerated facility of adequate capacity, with a maximum temperature of 48 degrees
+17 Fahrenheit, and otherwise follow the rules set by the board for the handling of human remains.
+18 (6) If the hydrolysis facility or natural organic reduction facility requires the removal of implanted
+19 devices, the devices must be removed by a mortician or mortician intern prior to delivery of the human remains
+20 to the facility.
+21
+22 NEW SECTION. Section 6. Reduction of human remains. (1) Reduction may not take place without
+23 a reduction authorization as provided in [section 4].
+24 (2) Human remains may not be reduced within 24 hours after the time of death.
+25 (3) Immediately prior to being placed inside the reduction chamber, the identification of the human
+26 remains must be verified by the reduction facility operator. Appropriate identification of the human remains must
+27 be placed near the reduction chamber in such a way as to identify the human remains being reduced. The
+28 metal identification disc or metal tag must be placed on the reduction chamber with the human remains.
+- 4 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (4) Simultaneous reduction of more than one human remains within the same reduction chamber
+2 is not permitted unless written authorization is obtained from the authorizing agent. This written authorization
+3 exempts the reduction facility from all liability for commingling the products of the reduction process.
+4 (5) Simultaneous reduction of more than one human remains within the same reduction chamber
+5 may be performed without the written authorization required in subsection (4) if:
+6 (a) equipment, techniques, and other devices are employed that keep the human remains
+7 separate and distinct before and during the reduction process; and
+8 (b) recoverable human remains after reduction are kept separate and distinct after the reduction
+9 process.
+10 (6) Reduction facilities endorsed by the board may not be used for any other purpose than the
+11 reduction of human remains.
+12
+13 NEW SECTION. Section 7. Processing human remains after reduction. (1) Upon completion of
+14 the reduction process, the end products must be removed from the reduction chamber, except for residue.
+15 (2) The end products must be placed within an individual container or tray in such a way that will
+16 prevent commingling with other human remains after reduction.
+17 (3) Identification must be attached to the container or tray.
+18 (4) All human remains after reduction must undergo processing to comply with applicable legal
+19 requirements.
+20 (5) Processing of human remains after reduction may not be required if human remains are placed
+21 in a cemetery, mausoleum, or columbarium or if religious or cultural beliefs oppose the practice.
+22 (6) All body prostheses, bridgework, or similar items removed from the human remains after
+23 reduction during processing must be disposed of by the reduction facility, as directed by the authorizing agent.
+24 (7) If the reduction facility recycles metals or implants found during processing, the authorizing
+25 agent must be advised in writing prior to reduction.
+26
+27 NEW SECTION. Section 8. Packaging and storage of human remains after reduction. (1) Human
+28 remains after reduction must be packaged in a sealable container or containers ordered or supplied by the
+- 5 - LC 643
+
+70th Legislature 2027 LC 0643
+1 authorizing agent or the reduction facility.
+2 (2) The packaged human remains must be identified. The identification metal disc or metal tag
+3 must stay with the human remains.
+4 (3) If the entire human remains will not fit in the designated container, the remainder of the human
+5 remains must be returned to the authorizing agent in additional containers, clearly identified as being part of
+6 and together with the designated container. Upon written consent of the authorizing agent, excess human
+7 remains may be disposed of in any legal manner.
+8
+9 NEW SECTION. Section 9. Disposition of reduced remains. (1) The person arranging reduction
+10 shall require the authorizing agent to provide a signed statement that specifies the ultimate disposition of the
+11 reduced remains, if known.
+12 (2) The authorizing agent is responsible for specifying the disposition of the reduced remains. If,
+13 after a period of 90 days from the date of reduction, the authorizing agent has not specified the ultimate
+14 disposition or claimed the reduced remains, the reduction facility or person in possession of the reduced
+15 remains is responsible for disposition of the reduced remains and may then dispose of the reduced remains in
+16 any manner permitted by law. A record of the disposition must be made and kept by the reduction facility
+17 operator. This subsection applies to all reduced remains in the possession of a reduction facility or other party.
+18 (3) Except with the express written consent of the authorizing agent, a person may not:
+19 (a) place reduced remains of more than one person in the same closed container; or
+20 (b) dispose of or scatter reduced remains in a manner or in a location that commingles the reduced
+21 remains with those of another person. The provisions of this subsection (3) do not apply to the scattering of
+22 reduced remains from individual containers over public waterways or by air or to the scattering of reduced
+23 remains in an area located in a dedicated cemetery and used exclusively for that purpose.
+24 (4) Reduced remains must be delivered to the individual specified by the authorizing agent on the
+25 reduction authorization form.
+26 (5) A representative of the reduction facility and the individual receiving the reduced remains shall
+27 sign a receipt indicating the name of the deceased and the date, time, and place of the delivery. The reduction
+28 facility shall retain a copy of the receipt, and the original must be given to the authorizing agent. After this
+- 6 - LC 643
+
+70th Legislature 2027 LC 0643
+1 delivery, the reduced remains may be transported in this state without a permit and disposed of in accordance
+2 with this chapter.
+3
+4 NEW SECTION. Section 10. Recordkeeping requirements. (1) A reduction facility shall keep a
+5 permanent record of all reductions performed and the disposition or release of the human remains after alkaline
+6 hydrolysis or natural organic reduction. The record must include the following information:
+7 (a) name of deceased;
+8 (b) date of death;
+9 (c) place of death;
+10 (d) date of delivery of human remains to the reduction facility;
+11 (e) name of authorizing agent;
+12 (f) relationship of authorizing agent;
+13 (g) name of entity that contracts with the reduction facility;
+14 (h) starting date of reduction process;
+15 (i) name of reduction facility operator;
+16 (j) name of person performing packaging;
+17 (k) date of packaging human remains after reduction;
+18 (l) date of release of the reduced human remains and the name of the person the human remains
+19 were released to; and
+20 (m) any other information the board considers relevant.
+21 (2) In addition to the recordkeeping requirements listed in subsection (1), a natural organic
+22 reduction facility shall also keep a permanent record for each natural organic reduction process of:
+23 (a) the ending date of the reduction process; and
+24 (b) the daily temperature data for the reduction process, including records showing that the
+25 minimum temperature of 131 degrees Fahrenheit was reached for 72 consecutive hours, as required by
+26 [section 3(3)(d)].
+27
+28 Section 11. Section 7-4-2915, MCA, is amended to read:
+- 7 - LC 643
+
+70th Legislature 2027 LC 0643
+1 "7-4-2915. Custody and disposition of bodies held pending investigation. (1) In the course of an
+2 inquiry authorized under the provisions of 46-4-122, the coroner may take custody of a dead human body and
+3 cause it to be removed from the site of death to a facility designated by the coroner.
+4 (2) A dead human body in the custody of a county coroner must be held until the coroner, after
+5 consultation with appropriate law enforcement officials and the county attorney, establishes that it is not
+6 necessary to hold the body to determine the reasonable and true cause of death or that the body is no longer
+7 necessary to assist any local investigations.
+8 (3) If the identity of a dead human body is unknown or if those entitled to custody of a body do not
+9 claim it, the coroner shall take custody of the body even if the circumstances of the death do not otherwise
+10 require an inquiry by the coroner.
+11 (4) A dead human body in the custody of the coroner may be released by the coroner to the
+12 custody of a person who is entitled to custody or to a funeral home mortuary.
+13 (5) The coroner shall release to a funeral home mortuary a dead human body that is not
+14 designated to be released to a specific funeral home mortuary by the deceased prior to death, by the
+15 deceased's next of kin, or by a friend of the deceased who will take financial responsibility for the disposition of
+16 the body. The coroner shall rotate the release of bodies to funeral homes mortuaries in a manner that is fair and
+17 equitable. The coroner may not release a body to a funeral home mortuary if the funeral home mortuary has
+18 requested in writing by December 1 of the preceding year that it does not wish to participate in the release of
+19 bodies under this section."
+20
+21 Section 12. Section 10-2-111, MCA, is amended to read:
+22 "10-2-111. Disposal of unclaimed veterans' remains -- limits on liability of mortuaries and
+23 veterans' service organizations -- notice -- definitions. (1) A mortuary is not liable for simple negligence in
+24 the final disposition of the human remains or cremated remains of a veteran to a veterans' service organization
+25 for the purposes of interment by that organization if the mortuary complies with the provisions of this section.
+26 (2) Except as provided in subsection (4)(b), the immunity provided in subsection (1) applies if a
+27 mortuary, alone or in conjunction with a veterans' service organization, seeks to provide notice to the next of kin
+28 of the deceased veteran:
+- 8 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (a) by written notice by mail to the next of kin of the veteran for whom the address of the next of kin
+2 is known or can reasonably be ascertained by the mortuary giving the notice; or
+3 (b) if the address of the next of kin is not known or cannot reasonably be ascertained, by
+4 publication once each week for 3 successive weeks in a newspaper of general circulation:
+5 (i) in the county of the veteran's residence; or
+6 (ii) if the residence of the veteran is unknown, in the county in which the veteran died; or
+7 (iii) if the county in which the veteran died is unknown, in the county in which the mortuary giving
+8 notice is located.
+9 (3) The notice required by subsection (2) must include a statement to the effect that the remains of
+10 the veteran must be claimed by the veteran's next of kin within 6 months of the date of the first notice under
+11 subsection (2) and that, if the remains are not claimed within that time, the remains may be given to a veterans'
+12 service organization for interment.
+13 (4) (a) A mortuary shall hold the unclaimed remains of a veteran for at least 6 months unless a
+14 nonprofit organization for veterans or a state or federal agency verifies in a writing provided to the mortuary that
+15 there are no surviving family members to claim the remains.
+16 (b) If a nonprofit organization for veterans or a state or federal agency verifies in a writing provided
+17 to the mortuary that there are no surviving family members to claim the remains of a veteran, the mortuary is
+18 not required to provide notice under subsection (2) and the mortuary is immediately covered by the protections
+19 in subsection (1).
+20 (c) After retaining the unclaimed remains of a veteran for at least 6 months or after verification by a
+21 nonprofit organization for veterans or a state or federal agency that there are no surviving family members to
+22 claim the remains, the mortuary may release the remains to a veterans' service organization for interment.
+23 (5) A veterans' service organization receiving human remains or cremated or reduced remains of a
+24 veteran from a mortuary for the purposes of interment is not liable for simple negligence in the custody or
+25 interment of the remains if the veterans' service organization inters and does not scatter the remains and does
+26 not know and has no reason to know that the mortuary has not complied with the notice requirements of
+27 subsection (2)(a) or (2)(b), as applicable.
+28 (6) By accepting the remains of a veteran for interment, a veterans' service organization does not
+- 9 - LC 643
+
+70th Legislature 2027 LC 0643
+1 agree to pay storage or other charges applied by the mortuary for the keeping or preservation of the remains.
+2 (7) A veterans' service organization accepting remains pursuant to this section shall take all
+3 reasonable steps to inter the remains in a veterans' cemetery. However, the organization is not liable for any
+4 additional expense for interment in a veterans' cemetery and interment in a veterans' cemetery is not a
+5 condition for immunity under this section.
+6 (8) (a) As used in this section, the following definitions apply:
+7 (i) "Mortuary" includes a mortuary as defined in 37-19-101, a funeral home, a mortician, or an
+8 employee of a mortuary, a funeral home, or a mortician.
+9 (ii) "Veterans' service organization" means an association or other entity organized for the benefit
+10 of veterans that has been recognized or chartered by the United States congress, including the disabled
+11 American veterans, veterans of foreign wars, the American legion, the legion of honor, and the Vietnam
+12 veterans of America. The term includes a member or employee of any of those associations or entities.
+13 (b) Terms not defined in this subsection (8) have the meaning provided in 37-19-101."
+14
+15 Section 13. Section 10-2-501, MCA, is amended to read:
+16 "10-2-501. Interment allowance for veterans -- payment by county of residence -- veterans'
+17 interment supervisor -- definitions. (1) The board of commissioners of each county in this state shall
+18 designate a person in the county, preferably a veteran, as veterans' interment supervisor.
+19 (2) The veterans' interment supervisor shall cause to be decently interred the body or cremated or
+20 reduced remains of any veteran who was a resident of the state of Montana at the time of death. In performing
+21 this duty, the veterans' interment supervisor shall ensure that the desires of the veteran's personal
+22 representative or heirs are not violated. The veterans' interment supervisor may not receive any compensation
+23 for duties performed in compliance with this part.
+24 (3) The interment may not be made in a burial ground or cemetery or in a portion of a burial ground
+25 or cemetery used exclusively for the interment of pauper dead.
+26 (4) A sum not to exceed $500 to defer interment expenses must be paid by the veteran's county of
+27 residence.
+28 (5) The interment benefits are not available in the case of a veteran whose personal representative
+- 10 - LC 643
+
+70th Legislature 2027 LC 0643
+1 or heirs waive the benefits.
+2 (6) Whenever interment is of a resident of a Montana veterans' home, a sum not to exceed $500 to
+3 defer interment expenses must be paid by the veteran's county of residence.
+4 (7) If a veteran dies while temporarily absent from the state or county of residence, the provisions
+5 of this section apply and the interment expenses not exceeding the amount specified in this section must be
+6 paid in the same manner as provided in this section.
+7 (8) When a veteran dies at an institution of the state of Montana, other than a Montana veterans'
+8 home, at a federal institution, or at a private facility and interment for any cause is not made in the veteran's
+9 county of residence, the officers of the institution or facility shall provide the proper interment prescribed in this
+10 section. The reimbursement for the expense of each interment may not exceed $500. The expense must be
+11 paid by the veteran's county of residence.
+12 (9) An interment may not be covered by any special or standing contract under which the cost of
+13 interment is reduced below the maximum amount fixed in this section, to the disparagement of proper
+14 interment.
+15 (10) The veterans' interment supervisor shall, upon request of the deceased veteran's personal
+16 representative or heirs, assist in applying to the proper authority for a suitable headstone, as provided by act of
+17 congress, and in placing the headstone on the veteran's grave. The reimbursement costs for the shipping and
+18 raising of the headstone may not exceed an amount equal to the actual cost paid, up to $100, and must be paid
+19 by the veteran's county of residence at the time of death. The expense must be audited and paid as provided in
+20 this section for interment expenses.
+21 (11) As used in this part, the following definitions apply:
+22 (a) "Interment" has the meaning provided in 37-19-101.
+23 (b) "Residence" is determined as provided in 13-1-112. If the intent of the veteran regarding
+24 residence cannot be determined under 13-1-112, the costs of interment must be paid by the veteran's county of
+25 residence at the time of admittance into a Montana veterans' home, a state or federal institution, or a private
+26 facility."
+27
+28 Section 14. Section 19-17-503, MCA, is amended to read:
+- 11 - LC 643
+
+70th Legislature 2027 LC 0643
+1 "19-17-503. Funeral expenses. (1) A person claiming the funeral expenses under this section shall
+2 submit a claim form, the death certificate, and either a copy of the bill from the funeral director mortician or a
+3 receipt for payment of the funeral expenses. The claim must be submitted on a form provided by the board, in
+4 accordance with the board's rules, and must be verified by the claimant. The claim must be filed with the board
+5 within 12 months from the member's date of death.
+6 (2) The claim must contain:
+7 (a) the name, social security number, and address of the member; and
+8 (b) an affidavit from the chief or designated official of the fire company stating that the member
+9 was, at the time of death, a member of the fire company and that the death occurred in the line of duty as
+10 described in 19-17-105.
+11 (3) When a claim under this section is received and approved by the board, payment of
+12 reasonable expenses or $1,500, whichever is less, to help defray the funeral expense of the member whose
+13 death occurred in the line of duty, as described in 19-17-105, must be made directly to the appropriate provider
+14 of the funeral services or, if a receipt is provided for the full payment of funeral expenses, to the claimant."
+15
+16 Section 15. Section 33-7-210, MCA, is amended to read:
+17 "33-7-210. Institutions. (1) A society may create, maintain, and operate, or may establish
+18 organizations to operate, not-for-profit institutions to further the purposes permitted by 33-7-109(1)(b). The
+19 institutions may furnish services free or at a reasonable charge. Any real or personal property owned, held, or
+20 leased by the society for these purposes must be reported in every annual statement but may not be allowed as
+21 an admitted asset of the society.
+22 (2) A society may not own or operate funeral homes or undertaking establishments a mortuary as
+23 defined in 37-19-101."
+24
+25 Section 16. Section 33-17-211, MCA, is amended to read:
+26 "33-17-211. General qualifications -- application for license. (1) An individual applying for a
+27 license shall apply in a form approved by the commissioner and declare under penalty of refusal, suspension,
+28 or revocation of the license that statements made in the application are true, correct, and complete to the best
+- 12 - LC 643
+
+70th Legislature 2027 LC 0643
+1 of the individual's knowledge and belief. Before approving the application, the commissioner shall verify that the
+2 individual:
+3 (a) is 18 years of age or older;
+4 (b) has not committed an act that is a ground for refusal, suspension, or revocation as set forth in
+5 33-17-1001;
+6 (c) has paid the license fees stated in 33-2-708;
+7 (d) has successfully passed the examinations for each kind of insurance for which the individual
+8 has applied within 12 months of application;
+9 (e) is a resident of this state or of another state that grants similar privileges to residents of this
+10 state. Licenses issued based upon Montana state residency terminate if the licensee relocates to another state.
+11 (f) is competent, trustworthy, and of good reputation;
+12 (g) has experience or training or otherwise is qualified in the kind or kinds of insurance for which
+13 the applicant applies to be licensed and is reasonably familiar with the provisions of this code that govern the
+14 applicant's operations as an insurance producer;
+15 (h) if applying for a license as to life or disability insurance, except as permitted by 33-20-
+16 1501(1)(c)(ii):
+17 (i) is not a funeral director, undertaker, or mortician operating in this or any other state;
+18 (ii) is not an officer, employee, or representative of a funeral director, undertaker, or mortician
+19 operating in this or any other state; or
+20 (iii) does not hold an interest in or benefit from a business of a funeral director, undertaker, or
+21 mortician operating in this or any other state; and
+22 (i) has completed a background examination pursuant to 33-17-220.
+23 (2) A resident or nonresident business entity acting as an insurance producer is required to obtain
+24 an insurance producer's license. Application must be made in a form approved by the commissioner. To
+25 approve the application, the commissioner shall verify that:
+26 (a) the business entity has paid the appropriate fee; and
+27 (b) the business entity has designated an individual licensed insurance producer who is
+28 responsible for the business entity's compliance with the insurance laws of this state.
+- 13 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (3) A person acting as an insurance producer shall obtain a license. A person shall apply for a
+2 license in a form approved by the commissioner. Before approving the application, the commissioner shall
+3 verify that:
+4 (a) the person meets the requirements listed in subsection (1);
+5 (b) the person has paid the licensing fees stated in 33-2-708 for each individual licensed in
+6 conjunction with the person's license. A licensed person shall promptly notify the commissioner of each change
+7 relating to an individual listed in the license.
+8 (c) the person has designated a licensed officer to be responsible for the person's compliance with
+9 the insurance laws and rules of this state;
+10 (d) each member, employee, officer, director, or stockholder of a business entity who is acting as
+11 an insurance producer in this state has obtained a license;
+12 (e) (i) with respect to a business entity, the transaction of insurance business is within the
+13 purposes stated in the partnership agreement, the articles of incorporation, or other organizational documents;
+14 and
+15 (ii) with respect to a corporation, the secretary of state has issued a certificate of existence or
+16 registration under 35-14-128 or filed articles of incorporation under 35-14-203.
+17 (4) (a) The commissioner may license as a resident insurance producer an association of licensed
+18 Montana insurance producers, whether or not incorporated, formed and existing substantially for purposes
+19 other than insurance.
+20 (b) The license must be used solely for the purpose of enabling the association to place, as a
+21 resident insurance producer, insurance of the properties, interests, and risks of the state of Montana and of
+22 other public agencies, bodies, and institutions and to receive the customary commission for the placement.
+23 (c) The president and secretary of the association shall apply for the license in the name of the
+24 association, and the commissioner shall issue the license to the association in the association's name alone.
+25 (d) The fee for the license is the same as that required by 33-2-708(1)(a).
+26 (e) The commissioner may, after a hearing with notice to the association, revoke the license if the
+27 commissioner finds that continuation of the license is not in the public interest or that a ground listed in 33-17-
+28 1001 exists.
+- 14 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (5) An insurance producer using an assumed business name shall register the name with the
+2 commissioner before using the name."
+3
+4 Section 17. Section 33-18-301, MCA, is amended to read:
+5 "33-18-301. Prohibited relations with mortuaries. (1) A life insurer and its board of directors,
+6 officers, employees, or representatives that sell any life insurance, other than funeral insurance as defined in
+7 33-20-1501(1)(c)(ii), may not own, manage, supervise, operate, or maintain any mortuary, funeral, or
+8 undertaking establishment in Montana.
+9 (2) (a) A life insurer may not contract or agree with any funeral director, mortician, or undertaker
+10 mortician that the funeral director, mortician, or undertaker mortician shall conduct the funeral or be named
+11 beneficiary of any person insured by the insurer.
+12 (b) A life insurer may not sell, solicit, or negotiate life insurance, except stand-alone funeral
+13 insurance as provided in 33-20-1501, through a funeral director, mortician, undertaker, mortician or any
+14 employee of a mortuary or undertaker.
+15 (c) A life insurer that sells, solicits, or negotiates funeral insurance, as defined in 33-20-
+16 1501(1)(c)(ii), through a funeral director, mortician, undertaker, mortician or any employee of a mortuary or
+17 undertaker shall comply with the provisions of 33-20-1501 and 33-20-1502.
+18 (3) A funeral insurance policy or certificate and any solicitation material for the policy must comply
+19 with 33-20-1501.
+20 (4) An attempt by the insurer or its representative to require the insured to designate a specific
+21 beneficiary, including but not limited to a funeral director, mortician, mortuary, or undertaker, mortician or
+22 mortuary, constitutes a violation of this section punishable as a misdemeanor pursuant to subsection (5).
+23 (5) A funeral director, mortician, or undertaker mortician or any employee of a mortuary or
+24 undertaker who seeks to sell, solicit, or negotiate funeral insurance shall comply with this code, including the
+25 requirements of Title 33, chapter 17, and Title 33, chapter 20, part 15.
+26 (6) Each violation of this section constitutes a misdemeanor punishable by a fine of not more than
+27 $1,000 or by imprisonment for not more than 6 months, or both."
+28
+- 15 - LC 643
+
+70th Legislature 2027 LC 0643
+1 Section 18. Section 33-20-1501, MCA, is amended to read:
+2 "33-20-1501. Funeral insurance. (1) (a) "Funeral insurance" means an insurance policy or certificate
+3 that requires a one-time payment or the payment of premiums to provide for the costs of a funeral and burial for
+4 the policyholder or a named individual.
+5 (b) Funeral insurance is a type of life insurance provided for in 33-1-208 and regulated under Title
+6 33, chapter 20. The terms "burial insurance" and "preneed funeral insurance" have the same meaning as
+7 funeral insurance.
+8 (c) Funeral insurance may be:
+9 (i) included in a life insurance policy. This form of funeral insurance may not be sold by or through
+10 a person licensed under Title 37, chapter 19, regardless of whether a person licensed under Title 37, chapter
+11 19, also has an insurance producer's license in this state.
+12 (ii) a limited policy or certificate with a guaranteed death benefit that may be sold by:
+13 (A) a licensed insurance producer; or
+14 (B) a person licensed under Title 37, chapter 19, parts 3 and 4, if that person also is licensed as a
+15 life insurance producer in this state.
+16 (d) Unless otherwise provided by Title 33, chapter 20, the initial policy or certificate limit under
+17 subsection (1)(c)(ii) is up to $25,000.
+18 (2) Funeral insurance for the purposes of Title 33 is not a fixed amount prepaid into a trust or
+19 escrow fund, called a prearranged funeral plan, as described in 37-19-827, or a preneed arrangement, as
+20 defined in 37-19-101, and regulated under Title 37, chapter 19.
+21 (3) A funeral insurance policy and any solicitation material for the policy must clearly indicate that:
+22 (a) the policy is a life insurance product;
+23 (b) the applicant may designate the beneficiary, including but not limited to a funeral director,
+24 mortician, mortuary, or undertaker, mortician or mortuary, if the applicant has an insurable interest in the life of
+25 the insured; and
+26 (c) subject to the provisions of 33-20-1502 and this section, the beneficiary may use the proceeds
+27 for any purpose.
+28 (4) The funeral insurance policy must state that the insurance company shall, as a condition of
+- 16 - LC 643
+
+70th Legislature 2027 LC 0643
+1 paying the benefits of the insurance policy, require from the funeral director, mortician, mortuary, or undertaker
+2 mortician or mortuary:
+3 (a) a certified copy of the certificate of death of the insured or other evidence of death satisfactory
+4 to the insurance company; and
+5 (b) a certificate of completion signed by the funeral director, mortician, or undertaker mortician
+6 stating that the funeral director, mortician, undertaker, mortician or mortuary has delivered all the goods and
+7 performed all the services contracted for, by, or on behalf of the insured.
+8 (5) (a) Notwithstanding the provisions of 33-15-414, the funeral insurance policy must contain an
+9 assignability clause that allows the policy or certificate to be assigned or otherwise transferred to another
+10 funeral director, mortician, mortuary, or undertaker mortician or mortuary licensed to do business in this state in
+11 conjunction with the assumption of the contractual obligation to provide the funeral goods or services to the
+12 extent permitted by state or federal law for the purpose of the insured's eligibility for supplemental security
+13 income benefits, medicaid, or other public assistance benefits.
+14 (b) The assignability clause may not be used by a funeral director, mortician, mortuary, or
+15 undertaker mortician or mortuary to pledge, assign, transfer, borrow from, or otherwise encumber an insurance
+16 policy assigned to it for purposes of purchasing funeral goods or services prior to delivering all of the goods and
+17 performing all of the services contracted for, by, or on behalf of the insured.
+18 (6) After the death of a person who at any time received medicaid benefits, a funeral director,
+19 mortician, mortuary, undertaker, mortician, mortuary, or other person, including but not limited to the decedent's
+20 spouse, heir, devisee, or personal representative, who is the beneficiary of funeral insurance in excess of
+21 $5,000 in value designated to pay for the final disposition of the medicaid recipient's remains and for related
+22 expenses shall, after paying for the final disposition and related expenses, pay all remaining funds to the
+23 department of public health and human services within 30 days following the receipt of the funeral insurance
+24 death benefit. The funds must be paid to the department regardless of any provision in a written contract,
+25 insurance policy, or other agreement entered into on or after January 1, 2008, directing a different disposition of
+26 the funds. Funds paid to the department under this section are not considered to be property of the deceased
+27 medicaid recipient's estate, and the provisions of 53-6-167 do not apply to recovery of the funds by the
+28 department."
+- 17 - LC 643
+
+70th Legislature 2027 LC 0643
+1
+2 Section 19. Section 35-20-209, MCA, is amended to read:
+3 "35-20-209. Duties of secretary -- record of interments. The secretary shall perform all the duties
+4 of a secretary of a corporation and shall, in addition, keep a record of interments in which the secretary shall
+5 enter as correctly and carefully as may be the name, age, sex, as defined in 1-1-209, place of birth, and cause
+6 of death with date of burial of every person interred in the cemetery. The secretary shall procure these facts
+7 from friends or relatives of the deceased or the undertaker mortician that gives the order for interment at that
+8 time or, if the deceased is a pauper, a stranger, or criminal, from the coroner, physician, or other public officer
+9 directing the burial of the deceased."
+10
+11 Section 20. Section 35-20-214, MCA, is amended to read:
+12 "35-20-214. Use of proceeds from sale of lots. The proceeds arising from the sale of lots in a
+13 cemetery shall be applied to the payment of any debts incurred by the cemetery association in:
+14 (1) the purchase of cemetery grounds and property;
+15 (2) fencing, improving, and embellishing the grounds and avenues leading thereto;
+16 (3) the erection, conduct, repair, or preservation of any structure to be used as a crematory or
+17 reduction facility or the creation, maintenance, and operation of a department for the interment of the dead and
+18 in defraying the necessary expenses in the management and care of them and for no other purposes."
+19
+20 Section 21. Section 35-21-802, MCA, is amended to read:
+21 "35-21-802. Definitions. For the purposes of this part, the following definitions apply:
+22 (1) "Columbarium" means a structure, room, or other space in a permanent building or outdoor
+23 structure containing niches for permanent inurnment of cremated reduced human remains in a place used or
+24 intended to be used and dedicated for interment purposes.
+25 (2) "Cremated remains" means all human remains recovered after the completion of cremation,
+26 including pulverization, that leaves only bone fragments that have been reduced to unidentifiable dimensions.
+27 (3) "Crypt" or "vault" means a space in a mausoleum of sufficient size used or intended to be used
+28 to entomb uncremated unreduced human remains.
+- 18 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (4) "Directors" means the board of directors, board of trustees, or other governing body of a
+2 mausoleum-columbarium authority.
+3 (5) "Entombment" means the placement of human remains in a crypt or vault.
+4 (6) "Human remains" or "remains" means the body of a deceased person and includes the body in
+5 any stage of decomposition or the remains after the process of cremation, alkaline hydrolysis, or natural organic
+6 reduction.
+7 (7) "Interment" means the disposition of human remains by cremation and inurnment or
+8 entombment in a place used or intended to be used and dedicated for interment purposes.
+9 (8) "Interment space" means any space in a crypt, vault, or niche of sufficient size for the
+10 entombment or inurnment of the remains of one human being.
+11 (9) "Inurnment" means placing cremated or reduced human remains in an urn or other permanent
+12 container and placing it in a niche.
+13 (10) "Mausoleum" means a permanent building or outdoor structure suitable for the entombment of
+14 human remains in crypts or vaults in a place used or intended to be used and dedicated for interment purposes.
+15 (11) "Mausoleum-columbarium" means a building or structure containing both a mausoleum and a
+16 columbarium.
+17 (12) "Mausoleum-columbarium authority" means any corporation, not for profit, owning, controlling,
+18 or operating lands, buildings, or structures used or intended to be used and dedicated for interment purposes
+19 by entombment or inurnment but does not refer to any corporation, for profit or not for profit, or any association,
+20 corporation sole, or other person owning or controlling cemetery lands or property, including mausoleums or
+21 columbariums where interment is also made by ground burial.
+22 (13) "Niche" means a space in a columbarium or urn garden used or intended to be used for
+23 inurnment of cremated or reduced human remains.
+24 (14) "Plot" or "interment plot" means space in a mausoleum or columbarium used or intended to be
+25 used for the interment entombment of human remains. The terms include one or more than one adjoining
+26 crypts or vaults or one or more than one adjoining niches.
+27 (15) "Plot owner" or "owner" means a person who is on record as owner of an interment in the office
+28 of a mausoleum-columbarium authority.
+- 19 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (16) "Reduction" or "reduced" has the same meaning as provided in 37-19-101."
+2
+3 Section 22. Section 35-21-811, MCA, is amended to read:
+4 "35-21-811. Limitations on actions -- exemptions from liability. An action may not lie against any
+5 mausoleum-columbarium authority relating to the remains of a person that have been left in its possession for a
+6 period of 2 years unless a written contract has been entered into with the mausoleum-columbarium authority for
+7 care of the remains or unless permanent interment has been made. This section may not be construed as an
+8 extension of the existing statute prescribing the period within which an action based upon a tort must be
+9 commenced. A licensed mortician or funeral director is not liable in damages for any cremated reduced human
+10 remains after the remains have been deposited with a mausoleum-columbarium authority in Montana."
+11
+12 Section 23. Section 35-21-840, MCA, is amended to read:
+13 "35-21-840. Records. (1) A record must be kept of the ownership of all plots in the mausoleum and
+14 columbarium that have been conveyed by the mausoleum-columbarium authority and of all transfers of plots.
+15 The transfer of any plot or any right of interment is not complete or effective until recorded on the books of the
+16 mausoleum-columbarium authority.
+17 (2) The mausoleum-columbarium authority in charge of any mausoleum or columbarium in which
+18 interments entombments are made shall keep a record of all remains, including cremated or reduced human
+19 remains, interred on the premises under its charge, in each case stating the name of each deceased person,
+20 date of interment, and name and address of the funeral director licensed mortician.
+21 (3) The records required under this section must be open to inspection during the customary office
+22 hours of the mausoleum-columbarium authority."
+23
+24 Section 24. Section 37-19-101, MCA, is amended to read:
+25 "37-19-101. Definitions. Unless the context requires otherwise, in this chapter, the following
+26 definitions apply:
+27 (1) "Alkaline hydrolysis", "hydrolysis", or "hydrolyze" means the reduction of human remains to
+28 bone fragments and essential elements in an endorsed hydrolysis facility using heat, pressure, water, and base
+- 20 - LC 643
+
+70th Legislature 2027 LC 0643
+1 chemical agents.
+2 (1) (2) "Arrangements" includes:
+3 (a) choosing the form of disposition, planning the details of funeral service, including time of
+4 service, type of service, and, if requested, acquiring the services of clergy;
+5 (b) obtaining the necessary information for filing death certificates;
+6 (c) comparing or discussing prices, including merchandise prices and financial arrangements; and
+7 (d) providing for onsite direction and coordination of participants and onsite direction, coordination,
+8 and facilitation at funeral, graveside, or memorial services or rites.
+9 (2) (3) "At-need arrangements" means arrangements made by an authorized person on behalf of a
+10 deceased.
+11 (3) (4) "Authorizing agent" means a person legally entitled to order the final disposition of human
+12 remains, including burial, cremation, alkaline hydrolysis, natural organic reduction, entombment, donation to
+13 medical science, or other means. The order of preference for an authorizing agent is subject to the priority of
+14 rights of disposition established in 37-19-904.
+15 (4) (5) "Board" means the board of funeral service provided for in 2-15-1743.
+16 (5) (6) "Branch establishment" means a separate facility that may or may not have a suitable visitation
+17 room or preparation room and that is owned by, a subsidiary of, or otherwise financially connected to or
+18 controlled by a licensed mortuary.
+19 (6) (7) "Cemetery" means any land or structure in this state dedicated to and used or intended to be
+20 used for interment of cremated remains or human remains. It may be any one or a combination of a burial park
+21 for earth interments, a mausoleum for crypt or niche interments, or a columbarium.
+22 (7) (8) "Cemetery company" means an individual, partnership, corporation, or association that:
+23 (a) owns or controls cemetery lands or property and conducts the business of a cemetery; or
+24 (b) applies to the board to own or control cemetery lands or property and conduct the business of
+25 a cemetery.
+26 (8) (9) "Closed container" means a rigid container in which cremated reduced human remains can be
+27 placed and enclosed in a manner that prevents leakage or spillage of cremated reduced human remains or
+28 entrance of foreign material.
+- 21 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (9) (10) "Columbarium" means a room or space in a building or structure used or intended to be used
+2 for the interment of cremated human remains.
+3 (11) "Commingling" means the mixing of more than one deceased person's human remains after
+4 cremation, alkaline hydrolysis, or natural organic reduction.
+5 (10) (12) "Cremated remains" means all human remains recovered after the completion of the
+6 cremation, including pulverization that leaves only bone fragments reduced to unidentifiable dimensions.
+7 (11) (13) "Cremation" means the technical process, using heat, that reduces human remains to
+8 bone fragments. The reduction takes place through heat and evaporation reduction of human remains to bone
+9 fragments in a crematory by means of incineration.
+10 (12) (14) "Cremation chamber" means the enclosed space within which the cremation process
+11 takes place. Cremation chambers of crematoriums licensed by this chapter must be used exclusively for the
+12 cremation of human remains.
+13 (13) (15) "Cremation container" means the container in which the human remains are placed in
+14 the cremation chamber for a cremation. A cremation container must meet substantially all of the following
+15 standards:
+16 (a) be composed of readily combustible materials suitable for cremation;
+17 (b) be able to be closed in order to provide a complete covering for the human remains;
+18 (c) be resistant to leakage and spillage;
+19 (d) be rigid enough for handling with ease; and
+20 (e) be able to provide protection for the health, safety, and integrity of crematory personnel.
+21 (14) (16) "Crematory" means the building or portion of a building that houses the cremation
+22 chamber and the holding facility.
+23 (15) (17) "Crematory operator" means the person in charge of the licensed crematory facility.
+24 (16) "Crematory technician" means an employee of a crematory facility who is trained to perform
+25 cremations and is licensed by the board.
+26 (17) (18) "Crypt" means a chamber of sufficient size to inter the remains of a deceased person.
+27 (18) (19) "Department" means the department of labor and industry provided for in Title 2,
+28 chapter 15, part 17.
+- 22 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (19) (20) "Embalming" means the preservation and disinfection of a dead human body by
+2 application of chemicals externally, internally, or both.
+3 (21) "Final disposition" means the disposition of human remains by inurnment, entombment, burial,
+4 alkaline hydrolysis, cremation, natural organic reduction, or removal from the state.:
+5 (a) obtaining burial or removal permits or assuming other duties incidental to the practice of
+6 embalming;
+7 (b) disinfecting and preserving or attempting to preserve dead human bodies in their entirety or in
+8 parts by the use of chemical substances, fluids, or gases ordinarily intended for that use by introducing the
+9 chemical substances, fluids, or gases into the body by vascular or hypodermic injection or by direct introduction
+10 into the organs or cavities; and
+11 (c) restorative art.
+12 (20) "Funeral directing" includes:
+13 (a) supervising funerals;
+14 (b) the making of preneed or at-need contractual arrangements for funerals;
+15 (c) preparing dead bodies for burial, other than by embalming;
+16 (d) maintaining a mortuary for the preparation, disposition, or care of dead human bodies; and
+17 (e) representing to the public that one is a funeral director.
+18 (21) (22) "Holding facility" means an area within or adjacent to the crematory reduction facility
+19 designated for the retention of human remains prior to cremation reduction that must:
+20 (a) comply with any applicable public health law;
+21 (b) preserve the dignity of the human remains;
+22 (c) recognize the health, safety, and integrity of the crematory reduction facility operator and
+23 crematory reduction facility personnel; and
+24 (d) be secure from access by anyone other than authorized personnel.
+25 (22) (23) "Human remains" or "remains" means the body of a deceased person or part of a body
+26 or limb that has been removed from a living person, including the body, part of a body, or limb in any stage of
+27 decomposition, or remains after the process of cremation, alkaline hydrolysis, or natural organic reduction.
+28 (24) "Hydrolysis facility" means a structure, room, or other space in a building or structure
+- 23 - LC 643
+
+70th Legislature 2027 LC 0643
+1 containing one or more hydrolysis vessels that are used for alkaline hydrolysis.
+2 (23) (25) "Interment" means any lawful final disposition of cremated remains or human remains.
+3 (24) (26) (a) "Intern" means a person who has met the educational and testing requirements for
+4 a license to practice mortuary science in Montana, has been licensed by the board as an intern, and is engaged
+5 in the practice of mortuary science under the supervision of a licensed mortician.
+6 (b) For the purposes of this subsection (24) (26), "supervision" means the extent of oversight that a
+7 mortician believes an intern requires based on the training, experience, judgment, and professional
+8 development of the intern.
+9 (25) (27) "Lot" or "grave space" means a space in a cemetery used or intended to be used for
+10 interment.
+11 (26) (28) "Mausoleum" means a community-type room or space in a building or structure used or
+12 intended to be used for the interment of human remains in crypts or niches.
+13 (27) (29) "Mortician" means a person licensed under this chapter to practice mortuary science.
+14 The term also refers to professions previously referred to as "funeral director", "undertaker", and "funeral
+15 service practitioner".
+16 (28) (30) (a) "Mortuary" means a place of business licensed by the board, located in a building
+17 or portion of a building having a specific street address or location, containing but not limited to a suitable room
+18 for viewing or visitation and a preparation room, and devoted exclusively to activities that are related to the
+19 preparation and arrangements for funerals, transportation, burial, or other disposition of dead human bodies.
+20 (b) The term includes conducting activities from the place of business referred to in subsection
+21 (28)(a) (30)(a) that are incidental, convenient, or related to the preparation of funeral or memorial services or
+22 rites or the transportation, burial, cremation reduction, or other final disposition of dead human bodies in any
+23 area where those activities may be conducted.
+24 (29) (31) "Mortuary science" means the profession or practice of funeral directing and
+25 embalming funeral service, including all methods of final disposition recognized in this state.
+26 (32) "Natural organic reduction" means the contained, accelerated conversion of human remains to
+27 soil.
+28 (33) "Natural organic reduction facility" means a structure, room, or other space in a building or real
+- 24 - LC 643
+
+70th Legislature 2027 LC 0643
+1 property where natural organic reduction of a human body occurs.
+2 (30) (34) "Niche" means a space in a columbarium or mausoleum used or intended to be used
+3 for the interment of the cremated remains or human remains of one or more deceased persons.
+4 (31) (35) "Perpetual care and maintenance" means continual and proper maintenance of
+5 cemetery buildings, grounds, and lots or grave spaces.
+6 (32) (36) "Preneed arrangements" means arrangements made with a licensed mortician by a
+7 person on the person's own behalf or by an authorized individual on the person's behalf prior to the death of the
+8 person.
+9 (37) "Processing" means the removal of foreign objects from human remains after cremation,
+10 alkaline hydrolysis, or natural organic reduction and may include pulverization.
+11 (38) "Pulverization" means the reduction of identifiable bone fragments to unidentifiable dimensions
+12 by manual or mechanical means during or after cremation, alkaline hydrolysis, or natural organic reduction.
+13 (39) "Reduced human remains" means human remains after the reduction process.
+14 (40) "Reduction" or "reduced" means an accelerated conversion of human remains into bone
+15 fragments, essential elements, or soil by alkaline hydrolysis, cremation, or natural organic reduction.
+16 (41) "Reduction chamber" means the enclosed space in a crematory, alkaline hydrolysis vessel, or
+17 natural organic reduction facility in which the reduction process takes place.
+18 (42) "Reduction facility" means a crematory, hydrolysis facility, or natural organic reduction facility
+19 that is solely devoted to the reduction of human remains.
+20 (43) "Reduction facility operator" means the individual endorsed by the board who operates a
+21 crematory, alkaline hydrolysis equipment, or a natural organic reduction facility.
+22 (44) "Residue" means the products that may unavoidably remain in the reduction chamber after
+23 manual cleaning techniques are performed.
+24 (33) (45) "Temporary container" means a receptacle for cremated reduced human remains that
+25 is usually made of cardboard, plastic film, or similar material designed to hold the cremated reduced human
+26 remains until an urn or other permanent container is acquired.
+27 (34) (46) "Urn" means a receptacle designed to permanently encase the cremated reduced
+28 human remains.
+- 25 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (47) "Vessel" means a chamber or container designed for the purpose of encasing, holding, or
+2 securing human remains during the process of alkaline hydrolysis or natural organic reduction."
+3
+4 Section 25. Section 37-19-202, MCA, is amended to read:
+5 "37-19-202. Meetings -- rulemaking power. (1) The board shall hold meetings as may be necessary
+6 in accordance with 37-1-124.
+7 (2) The board may adopt and enforce rules to carry out and enforce the purposes provisions of this
+8 chapter, including but not limited to rules:
+9 (a) pertaining to the requirements for supervision and for mortuary and branch establishments in
+10 accordance with 37-19-308;
+11 (b) requiring mortuaries to disclose in writing to all customers a complete, itemized list of all funeral
+12 costs and complete information regarding the need for embalming;
+13 (c) prescribing reasonable standards for operating mortuaries, including minimum requirements for
+14 drainage, ventilation, and instruments;
+15 (d) governing the cremation of human remains, the transportation of human remains, sanitation,
+16 equipment, fire protection, building construction, and recordkeeping in accordance with 37-19-703;
+17 (e) for endorsements under [section 2(2)], which must address the scope of practice, competency
+18 requirements, and educational or training requirements; and
+19 (f) for recordkeeping requirements in accordance with [section 10]."
+20
+21 Section 26. Section 37-19-302, MCA, is amended to read:
+22 "37-19-302. License required for practice of mortuary science -- qualifications of applicants. (1)
+23 The practice of mortuary science is limited to:
+24 (a) licensed morticians;
+25 (b) licensed interns; and
+26 (c) students exempted under 37-19-308.
+27 (2) A person 18 years of age or older wishing to practice mortuary science in this state shall apply
+28 to the board on the form and in the manner prescribed by the board.
+- 26 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (3) To qualify for a mortician's license, a person must:
+2 (a) be of good moral character;
+3 (b) (a) have graduated from an accredited college or university with an associate degree in mortuary
+4 science;
+5 (c) (b) pass an examination prescribed by the board and pay the application fee set by the board by
+6 rule; and
+7 (d) (c) serve a 1-year internship under the supervision of a licensed mortician in a licensed mortuary.
+8 (4) A person who fails the examination required in subsection (3)(c) (3)(b) may retake the
+9 examination under conditions prescribed by rule of the board."
+10
+11 Section 27. Section 37-19-304, MCA, is amended to read:
+12 "37-19-304. Issuance of intern's license -- license fee -- issuance of mortician's license on
+13 completion of internship. An applicant currently enrolled in or having already graduated from a program
+14 qualifying under 37-19-302(3)(b) (3)(a) shall, upon payment of a license fee prescribed by the board, be
+15 granted an intern mortician's license to practice mortuary science under the supervision of a licensed mortician
+16 in a licensed mortuary in Montana."
+17
+18 Section 28. Section 37-19-308, MCA, is amended to read:
+19 "37-19-308. Student exemption -- rulemaking. (1) A student currently enrolled in an accredited or
+20 approved funeral service or mortuary science degree program may engage in the practice of mortuary science
+21 without a license under this chapter if practicing:
+22 (a) (1) as part of a required student clinical practicum associated with the educational program; and
+23 (b) (2) under the supervision of a licensed mortician who operates from a licensed mortuary or branch
+24 establishment.
+25 (2) The board may adopt rules pertaining to the requirements for supervision and for mortuary and
+26 branch establishments. The rules must be limited to implementing only the purposes outlined in subsection (1)."
+27
+28 Section 29. Section 37-19-402, MCA, is amended to read:
+- 27 - LC 643
+
+70th Legislature 2027 LC 0643
+1 "37-19-402. Operator's license requirements -- facility inspections -- transfer of license to new
+2 facility. (1) The operation of a mortuary is prohibited by anyone not holding a mortician's license.
+3 (2) A license to operate a new mortuary facility in Montana may be issued only if the proposed
+4 mortuary facility meets standards for operating mortuaries adopted by the board.
+5 (3) (a) An applicant for a license to operate a new mortuary shall send to the department a written
+6 and verified application on a form prescribed by the board. The application must be accompanied by an initial
+7 inspection fee.
+8 (b) The department shall inspect the proposed new mortuary and report its findings to the board.
+9 (4) The board shall grant a license if the department determines that the proposed new facility
+10 meets the standards adopted by the board and will be operated by a person who has been issued a mortician's
+11 license.
+12 (5) A mortuary license may be transferred from one facility to another only when the proprietor of a
+13 licensed facility terminates services at the licensed facility and commences services at a new facility. The new
+14 facility must be inspected and must meet standards for operating mortuaries.
+15 (6) A mortuary may be inspected by members of the board or their representatives during business
+16 hours."
+17
+18 Section 30. Section 37-19-403, MCA, is amended to read:
+19 "37-19-403. Power of board to set facility standards -- inspection Inspection -- fees. (1) The
+20 board may adopt rules prescribing reasonable standards for operating mortuaries, including minimum
+21 requirements for drainage, ventilation, and instruments. The board may inspect the premises of a mortuary
+22 establishment to determine if rules are complied with. Inspections are at the discretion of the board and may be
+23 without notice. An initial inspection is mandatory.
+24 (2) The board may charge the operator an inspection fee, including an initial inspection fee, to be
+25 set at the discretion of the board. Fees must be commensurate with costs."
+26
+27 Section 31. Section 37-19-702, MCA, is amended to read:
+28 "37-19-702. Licenses required -- display of licenses -- renewal -- penalty for late renewal. (1) A
+- 28 - LC 643
+
+70th Legislature 2027 LC 0643
+1 person doing business in this state or a cemetery, mortuary, corporation, partnership, joint venture, voluntary
+2 organization, or other entity that erects, maintains, or provides the necessary appliances and facilities for the
+3 cremation of human remains and that conducts cremations must be licensed by the board. The license must be
+4 displayed in a conspicuous place in the crematory facility.
+5 (2) A crematory license expires on the date set by department rule and may be renewed upon
+6 payment of a fee set by the board. The fee must include the cost of annual inspection. If a crematory facility is
+7 attached to a licensed mortuary, only one inspection fee may be charged for inspection of both a mortuary
+8 facility under 37-19-403 and a crematory facility.
+9 (3) A person in charge of a licensed crematory facility must be licensed as a crematory operator by
+10 the board. A person employed by a licensed crematory facility must be licensed as a crematory technician by
+11 the board. The license must be displayed in a conspicuous place in the crematory facility.
+12 (4) Crematory operator and crematory technician licenses expire on the date set by department
+13 rule and may be renewed upon payment of a fee set by the board. On-the-job training must be provided to a
+14 crematory technician at the time of employment."
+15
+16 Section 32. Section 37-19-703, MCA, is amended to read:
+17 "37-19-703. Application -- power of board to set standards -- inspection -- fees. (1) Application
+18 for a crematory, or crematory operator, or crematory technician license must be on forms prescribed by the
+19 board and must include the name of the applicant, name of the crematory facility, location of the crematory
+20 facility and its mailing address, and any further information the board requires. To be eligible for licensure:
+21 (a) as a crematory facility, an application must include a description of the type of structure and
+22 equipment to be used in the operation of the crematory facility;
+23 (b) as a crematory operator, an applicant must be at least 18 years of age, and must be a high
+24 school graduate or have an equivalent degree, and must be of good moral character.
+25 (2) The application must be accompanied by an application fee and an initial inspection fee set by
+26 the board.
+27 (3) The board must be notified of any change of ownership of a crematory within 30 days of the
+28 change.
+- 29 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (4) A license to operate a crematory in Montana may be issued only on inspection of the crematory
+2 facility and on a finding of compliance with standards for operation set by the board.
+3 (5) A crematory facility may be inspected by a board member or the board's designated
+4 representative during business hours.
+5 (6) The board shall adopt rules governing the cremation of human remains, the transportation of
+6 human remains, sanitation, equipment, fire protection, building construction, and recordkeeping.
+7 (7) (5) A crematory facility shall comply with all local building codes, environmental standards, and
+8 applicable state and local regulations.
+9 (8) A new crematory facility shall pay an initial inspection fee, set by the board, that must
+10 accompany the application."
+11
+12 Section 33. Section 37-19-705, MCA, is amended to read:
+13 "37-19-705. Cremation procedures -- cremation containers. (1) Human remains may not be
+14 cremated except in a licensed crematory.
+15 (2) A crematory may only receive human remains by a licensed mortician or mortuary.
+16 (2) (3) Human remains may not be cremated within 24 hours after the time of death.
+17 (3) (4) A body may not be cremated with a pacemaker or other potentially hazardous implant, as
+18 defined by the board, including any toxic or explosive-type sealed implants, in place. The authorizing agent is
+19 responsible for disclosing the existence of any pacemakers or other hazardous implants.
+20 (4) (5) A crematory shall hold human remains, prior to their cremation, under the following conditions:
+21 (a) In the event the crematory is unable to perform cremation upon receipt of the human remains, it
+22 shall place the human remains in a holding facility.
+23 (b) If the human remains are not embalmed, they may not be held longer than 48 hours after the
+24 time of death outside of a refrigerated facility.
+25 (5) (6) Human remains delivered to a crematory may not be removed from the cremation container,
+26 and the cremation container must be cremated with the human remains.
+27 (6) (7) Unauthorized persons may not be permitted in the retort area while any human remains are
+28 awaiting cremation, being cremated, or being removed from the cremation chamber.
+- 30 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (7) (8) The unauthorized, simultaneous cremation of human remains of more than one person within
+2 the same cremation chamber is prohibited unless the crematory has received express written authorization
+3 from all appropriate authorizing agents for the human remains to be cremated simultaneously. A written
+4 authorization exempts the crematory from liability for commingling of the product of the cremation process
+5 provided the authorization is complied with.
+6 (8) (9) The identification of the human remains, as indicated on the cremation container, must be
+7 verified by the crematory operator or crematory technician immediately prior to the cremation container being
+8 placed within the cremation chamber. The identification must be removed from the cremation container and be
+9 placed near the cremation chamber control panel where it must remain until the cremation process is complete.
+10 (9) (10) Upon completion of the cremation process, all recoverable residue must be removed from the
+11 cremation chamber. All residue of the cremation process must be separated from material other than bone
+12 fragments, which must be processed so as to reduce the bone fragments to unidentifiable particles.
+13 (10) (11) Cremated remains, with proper identification, must be packed and placed in a
+14 temporary container or urn ordered by the authorizing agent.
+15 (11) (12) If the cremated remains will not fit within the dimensions of the temporary container or
+16 urn, the remainder of the cremated remains must be returned to the authorizing agent in a separate container.
+17 (12) (13) If the cremated remains are to be shipped, the temporary container or designated
+18 receptacle ordered by the authorizing agent must be packed securely in a suitable, sturdy, pressure resistant,
+19 and properly sealed container.
+20 (13) (14) Cremated remains may be shipped only by a method that has an internal tracing
+21 system available and that provides a receipt signed by the person accepting delivery."
+22
+23 Section 34. Section 37-19-707, MCA, is amended to read:
+24 "37-19-707. Limitation of liability. (1) A person signing a cremation authorization form shall warrant
+25 the truthfulness of any facts set forth in the form, including the identity of the deceased whose remains are to be
+26 cremated and the signer's authority to order cremation.
+27 (2) A crematory, or crematory operator, or crematory technician who properly cremates human
+28 remains, refuses to accept a body or perform a cremation, or refuses to release cremated remains due to an
+- 31 - LC 643
+
+70th Legislature 2027 LC 0643
+1 unresolved dispute is presumed to have acted properly and without negligence if the actions were performed in
+2 accordance with Title 37, chapter 19."
+3
+4 Section 35. Section 37-19-708, MCA, is amended to read:
+5 "37-19-708. Preneed cremation reduction authorizations. (1) Preneed cremation reduction
+6 authorizations may be made with a cemetery, funeral establishment mortuary, crematory, or any other party.
+7 Preneed authorizations must specify the ultimate disposition of the cremated reduced remains, be signed by
+8 the authorizing agent, and meet other requirements established by board rule.
+9 (2) A mortician, mortician intern, crematory operator, or reduction facility operator or crematory
+10 technician shall comply with the terms of the preneed authorization in releasing or disposing of the cremated
+11 reduced remains at the time of death.
+12 (3) Upon payment for cremation reduction and disposition, a mortuary, mortician, mortician intern,
+13 crematory,, crematory operator, or reduction facility operator, or crematory technician in possession of a
+14 cremation reduction authorization form and the deceased's human remains is not liable for the actual cremation
+15 reduction and the disposition of the cremated reduced remains if the terms of the preneed authorization have
+16 been complied with."
+17
+18 Section 36. Section 37-19-803, MCA, is amended to read:
+19 "37-19-803. Application of this part -- exceptions. (1) This part applies to:
+20 (a) all cemeteries, natural organic facilities, and burial grounds located in the state of Montana
+21 unless the cemetery is owned and operated by:
+22 (i) a church or similar religious organization;
+23 (ii) a municipality or county government;
+24 (iii) a family, as a private family burial ground where lots are not offered for sale; or
+25 (iv) a community nonprofit association in which persons other than the bookkeeper and
+26 maintenance crew are not entitled to receive any pecuniary profit; and
+27 (b) trust funds established for:
+28 (i) cemetery perpetual care and maintenance funds; and
+- 32 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (ii) contracted prearranged funeral or related services under a preneed contract, including natural
+2 organic reduction services.
+3 (2) This part does not apply to contracts for prearranged funeral or related services funded through
+4 insurance."
+5
+6 Section 37. Section 37-19-807, MCA, is amended to read:
+7 "37-19-807. Powers and duties of board -- rulemaking. (1) In administering this part, the board may
+8 conduct reasonable periodic, special, or other examinations of a cemetery or cemetery company, mortuary,
+9 branch establishment, natural organic reduction facility, or crematory.
+10 (2) The examination may include but is not limited to:
+11 (a) an inspection of the physical condition or appearance of the cemetery;
+12 (b) an audit of the financial condition of the cemetery company, mortuary, branch establishment,
+13 natural organic reduction facility, or crematory and any trust funds maintained by those entities; and
+14 (c) any other examinations the board considers necessary or appropriate in the public interest,
+15 including inspections in response to public complaints.
+16 (3) The examinations must be made by members or representatives of the board and may include
+17 a certified or registered public accountant or any other person designated by the board. The cost of the
+18 examination may be charged to the cemetery company, mortuary, branch establishment, or crematory.
+19 (4) The board may issue or amend permits to operate a cemetery in accordance with the
+20 provisions of this part.
+21 (5) The board may require a cemetery company, a mortuary, a branch establishment, a natural
+22 organic reduction facility, or a crematory to observe minimum accounting principles and practices and to keep
+23 books and records in accordance with the principles and practices for a period that the board may by rule
+24 prescribe.
+25 (6) The board may require a cemetery company to provide additional contributions to the perpetual
+26 care and maintenance fund of the cemetery as provided in this part, including but not limited to contributions not
+27 to exceed $1,000 whenever a cemetery company fails to properly care for, maintain, or preserve a cemetery.
+28 (7) The board may adopt rules to enforce the provisions of this part."
+- 33 - LC 643
+
+70th Legislature 2027 LC 0643
+1
+2 Section 38. Section 37-19-822, MCA, is amended to read:
+3 "37-19-822. Cemetery and natural organic reduction facility perpetual care and maintenance
+4 fund. (1) A perpetual care and maintenance fund established pursuant to the provisions of this part for the
+5 purpose of administration, care, and maintenance of a cemetery or natural organic reduction facility, including
+6 lots, grave spaces, crypts, niches, burial rights, or other land or buildings, is a trust fund.
+7 (2) The net income from the fund must be used by the owners, managers, or officers and directors
+8 of a cemetery company or natural organic reduction facility exclusively for the care and maintenance of the
+9 cemetery or natural organic reduction facility and may not be used for any other purpose.
+10 (3) The principal of a perpetual care and maintenance fund must in all cases remain intact and
+11 inviolate and must be administered with the same care, skill, prudence, and diligence, under the circumstances
+12 then prevailing, that a prudent person would use to accomplish the purpose of the trust as required by this
+13 section and reflected in the trust document.
+14 (4) Each cemetery company or natural organic reduction facility shall maintain at a minimum the
+15 following:
+16 (a) a general ledger and general journal or comparable books of entry showing all receipts,
+17 disbursements, assets, liabilities, and income of the perpetual care and maintenance fund;
+18 (b) documents supporting and verifying each asset of the fund; and
+19 (c) a trust agreement.
+20 (5) The board may require a cemetery company or natural organic reduction facility to provide an
+21 accounting or audit of its perpetual care and maintenance fund.
+22 (6) Each cemetery company or natural organic reduction facility shall deposit not less than 15% of
+23 the gross proceeds of each sale of a lot, grave space, crypt, niche, or burial right, as determined by the board,
+24 into the perpetual care and maintenance fund.
+25 (7) In establishing a perpetual care and maintenance fund, a cemetery company or natural organic
+26 reduction facility may from time to time adopt plans for the general care and maintenance of its cemetery or
+27 natural organic reduction facility.
+28 (8) A perpetual care and maintenance fund may receive, take, and hold any real or personal
+- 34 - LC 643
+
+70th Legislature 2027 LC 0643
+1 property that is bequeathed, devised, granted, given, or otherwise contributed to it."
+2
+3 Section 39. Section 37-19-823, MCA, is amended to read:
+4 "37-19-823. Records required. (1) A cemetery company or natural organic reduction facility shall
+5 make and keep accounts and records confirming that the cemetery company or natural organic reduction
+6 facility has made the required contributions to its perpetual care and maintenance fund. The burden is on the
+7 cemetery company or natural organic reduction facility to maintain the accounts and records.
+8 (2) All sales contracts and deeds, unless otherwise authorized by the board, issued by a cemetery
+9 company or natural organic reduction facility must be numbered prior to their execution by the cemetery
+10 company or natural organic reduction facility and must contain those items the board prescribes by rule.
+11 (3) A mortuary, branch establishment, or crematory shall make and keep accounts and records
+12 confirming that the money paid pursuant to a contract for a prearranged funeral or related service has been put
+13 in trust for the purposes for which the money was paid."
+14
+15 Section 40. Section 37-19-827, MCA, is amended to read:
+16 "37-19-827. Contract for prearranged funeral plan or related services -- trust requirement --
+17 interest -- exception. (1) Prearranged funeral or related services may be presented, negotiated, and sold to
+18 the public only by a licensed mortician.
+19 (2) Except as provided in subsection (5), all money paid pursuant to a contract for a prearranged
+20 funeral or related services must be held in trust for the purposes for which the money was furnished until the
+21 obligations of a mortuary, a branch establishment, a crematory, a cemetery firm, a natural organic reduction
+22 facility, or a mausoleum-columbarium corporation have been:
+23 (a) fulfilled according to the terms of the contract; or
+24 (b) terminated, by mutual consent of the parties, and the money is refunded to the proper party.
+25 (3) Any interest accrued by money in a trust must be held in the trust and is subject to the terms of
+26 the trust agreement and the rules of the board.
+27 (4) The board may require a mortuary, a branch establishment, or a crematory to provide an
+28 accounting or audit of the funds held in trust.
+- 35 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (5) Money paid for the purchase of a lot, grave space, mausoleum, crypt, niche, or burial right or
+2 part of a lot or grave space is not subject to the trust requirements of this section if title passes to the purchaser
+3 at the time that the payment is made."
+4
+5 Section 41. Section 45-8-116, MCA, is amended to read:
+6 "45-8-116. Funeral picketing -- penalties. (1) A person commits the offense of funeral picketing if
+7 the person knowingly engages in picketing within 1,500 feet of any property boundary entrance to or exit from a
+8 funeral site during the period from 1 hour before the scheduled commencement of the funeral services until 1
+9 hour after the actual completion of the funeral services.
+10 (2) A person convicted of funeral picketing shall be fined an amount not less than $250 and not
+11 more than $1,000 or be imprisoned in the county jail for a term not to exceed 12 months, or both.
+12 (3) This section does not affect any proceeding against a person for violation of any other
+13 provision of law. A district court may enjoin conduct proscribed by this section.
+14 (4) In addition to, and not in lieu of, the penalties provided for in subsection (2), a district court may
+15 in a civil action award damages, including punitive damages, attorney fees, and other appropriate relief, to a
+16 person who suffers injury as a result of activity that may be a violation of this section.
+17 (5) As used in this section, the following definitions apply:
+18 (a) "Funeral" or "funeral services" means the ceremonies, rituals, and memorial services held in
+19 connection with the memorial of a deceased person or in connection with the burial, cremation, or other
+20 disposition of a human body, including the assembly and dispersal of the persons attending the funeral.
+21 (b) "Funeral site" means a church, synagogue, mosque, funeral home, mortuary, cemetery,
+22 gravesite, mausoleum, or other public or private place where a funeral is conducted.
+23 (c) "Picketing" means the making of any noise or diversion that can reasonably be expected to
+24 disturb a funeral by:
+25 (i) standing, sitting, or repeated walking, riding, driving, or other similar action by a person
+26 displaying or carrying a banner, placard, flag, sign, or similar device that is not a part of the funeral services;
+27 (ii) engaging, with or without the use of a sound amplification device, in loud oration, speech,
+28 singing, chanting, whistling, or yelling that is not part of the funeral services;
+- 36 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (iii) distributing any handbill, pamphlet, leaflet, or other written or printed material other than written
+2 material that is distributed as part of the funeral services; or
+3 (iv) obstructing or preventing the intended uses of a public street, public sidewalk, or other public
+4 space."
+5
+6 Section 42. Section 46-4-103, MCA, is amended to read:
+7 "46-4-103. Postmortem examination -- when conducted, scope. (1) If in the opinion of the coroner
+8 a postmortem examination is advisable, the coroner shall order one performed on any dead human body for
+9 which the death requires an inquiry and shall retain a medical examiner or associate medical examiner to
+10 perform it. Performance of postmortem examinations is within the discretion of the coroner except that the
+11 county attorney or attorney general may require one. Consent of the family or next of kin of the deceased is not
+12 required for a postmortem examination that is ordered by the coroner, county attorney, or attorney general. In
+13 ordering a postmortem examination, the coroner, county attorney, or attorney general shall order the body to be
+14 exhumed if it has been interred.
+15 (2) The right to conduct a postmortem examination includes the right to retain specimens the
+16 medical examiner performing the postmortem examination considers necessary.
+17 (3) The department of justice shall pay any expenses incurred whenever a postmortem
+18 examination or investigation is initiated at the request of the state medical examiner or attorney general. The
+19 county shall pay any expenses incurred whenever a postmortem examination, investigation, or inquiry is
+20 initiated at the request of the county attorney or county coroner.
+21 (4) If a county does not provide a morgue or other facility for postmortem examination, the county
+22 coroner may order the use of a funeral home mortuary or an appropriate hospital facility for the examination.
+23 (5) Postmortem examinations performed under this section on a decedent whose death is under
+24 investigation and who has made an anatomical gift or on whose behalf an anatomical gift has been made must
+25 be performed in accordance with 72-17-217 and 72-17-218.
+26 (6) (a) A postmortem examination must be performed by the state medical examiner or a deputy
+27 state medical examiner whenever the death occurred:
+28 (i) while the decedent was incarcerated in a prison or confined to a correctional or detention
+- 37 - LC 643
+
+70th Legislature 2027 LC 0643
+1 facility owned or operated by the state or a political subdivision of the state; or
+2 (ii) while the decedent was being pursued, apprehended, or taken into custody by, or while in the
+3 custody of, any law enforcement agency or peace officer.
+4 (b) If a death under subsection (6)(a) occurred while the decedent was under medical care, a state
+5 or deputy state medical examiner must be consulted and the need for further examination determined on a
+6 case-by-case basis.
+7 (7) The department of justice shall pay any expenses related to postmortem examinations
+8 performed under subsection (6)."
+9
+10 Section 43. Section 46-4-122, MCA, is amended to read:
+11 "46-4-122. Human deaths requiring inquiry by coroner -- rulemaking. (1) The coroner shall
+12 inquire into and determine the cause and manner of death and all circumstances surrounding a human death:
+13 (a) that was caused or is suspected to have been caused:
+14 (i) in any degree by an injury, either recent or remote in origin;
+15 (ii) by the deceased or any other person that was the result of an act or omission, including but not
+16 limited to:
+17 (A) a criminal or suspected criminal act;
+18 (B) a medically suspicious death, unusual death, or death of unknown circumstances, including
+19 any fetal death; or
+20 (C) an accidental death; or
+21 (iii) by an agent, disease, or medical condition that poses a threat to public health;
+22 (b) whenever the death occurred:
+23 (i) while the deceased was incarcerated in a prison or confined to a correctional or detention
+24 facility owned and operated by the state or a political subdivision of the state;
+25 (ii) while the deceased was being pursued, apprehended, or taken into custody by, or while in the
+26 custody of, any law enforcement agency or a peace officer;
+27 (iii) during or as a result of the deceased's employment;
+28 (iv) less than 24 hours after the deceased was admitted to a medical facility or if the deceased was
+- 38 - LC 643
+
+70th Legislature 2027 LC 0643
+1 dead upon arrival at a medical facility; or
+2 (v) in a manner that was unattended or unwitnessed and the deceased was not attended by a
+3 physician at any time in the 30-day period prior to death;
+4 (c) if the dead human body is to be cremated, reduced, or shipped into the state and lacks proper
+5 medical certification or burial or transmit permits; or
+6 (d) that occurred under suspicious circumstances.
+7 (2) In the case of a fetal death inquiry, the department of justice shall adopt rules governing the
+8 respectful transportation to and delivery of the fetus to the location where the autopsy will be performed. The
+9 rules must require that a fetus be transported in a crush-proof container that is labeled with the words "fragile--
+10 human remains inside"."
+11
+12 Section 44. Section 46-18-243, MCA, is amended to read:
+13 "46-18-243. Definitions. For purposes of 46-18-241 through 46-18-249, the following definitions
+14 apply:
+15 (1) "Pecuniary loss" means:
+16 (a) all special damages, but not general damages, substantiated by evidence in the record, that a
+17 person could recover against the offender in a civil action arising out of the facts or events constituting the
+18 offender's criminal activities, including without limitation out-of-pocket losses, such as medical expenses, loss of
+19 income, expenses reasonably incurred in obtaining ordinary and necessary services that the victim would have
+20 performed if not injured, expenses reasonably incurred in attending court proceedings related to the
+21 commission of the offense, and reasonable expenses related to funeral and burial or crematory or reduction
+22 services;
+23 (b) the full replacement cost of property taken, destroyed, harmed, or otherwise devalued as a
+24 result of the offender's criminal conduct;
+25 (c) future medical expenses that the victim can reasonably be expected to incur as a result of the
+26 offender's criminal conduct, including the cost of psychological counseling, therapy, and treatment; and
+27 (d) reasonable out-of-pocket expenses incurred by the victim in filing charges or in cooperating in
+28 the investigation and prosecution of the offense.
+- 39 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (2) (a) "Victim" means:
+2 (i) a person who suffers loss of property, bodily injury, or death as a result of:
+3 (A) the commission of an offense;
+4 (B) the good faith effort to prevent the commission of an offense; or
+5 (C) the good faith effort to apprehend a person reasonably suspected of committing an offense;
+6 (ii) the estate of a deceased or incapacitated victim or a member of the immediate family of a
+7 homicide victim;
+8 (iii) a governmental entity that:
+9 (A) suffers loss of property as a result of the commission of an offense in this state;
+10 (B) incurs costs or losses during the commission or investigation of an escape, as defined in 45-7-
+11 306, or during the apprehension or attempted apprehension of the escapee; or
+12 (C) incurs costs or losses as result of extraditing an offender from an out-of-state jurisdiction to
+13 Montana;
+14 (iv) an insurer or surety with a right of subrogation to the extent it has reimbursed the victim of the
+15 offense for pecuniary loss;
+16 (v) the crime victims compensation and assistance program established under Title 53, chapter 9,
+17 part 1, to the extent that it has reimbursed a victim for pecuniary loss; and
+18 (vi) any person or entity whom the offender has voluntarily agreed to reimburse as part of a
+19 voluntary plea bargain.
+20 (b) Victim does not include a person who is accountable for the crime or accountable for a crime
+21 arising from the same transaction."
+22
+23 Section 45. Section 50-15-101, MCA, is amended to read:
+24 "50-15-101. Definitions. Unless the context requires otherwise, in parts 1 through 4 the following
+25 definitions apply:
+26 (1) "Advanced practice registered nurse" means an individual who has been certified as an
+27 advanced practice registered nurse as provided in 37-8-202.
+28 (2) "Authorized representative" means a person:
+- 40 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (a) designated by an individual, in a notarized written document, to have access to the individual's
+2 vital records;
+3 (b) who has a general power of attorney for an individual; or
+4 (c) appointed by a court to manage the personal or financial affairs of an individual.
+5 (3) "Dead body" means a human body or parts of a human body from which it reasonably may be
+6 concluded that death occurred.
+7 (4) "Department" means the department of public health and human services provided for in 2-15-
+8 2201.
+9 (5) "Dissolution of marriage" means a marriage terminated pursuant to Title 40, chapter 4, part 1.
+10 (6) "Father" has the meaning provided in 1-1-209.
+11 (7) "Fetal death" means death of the fetus prior to the complete expulsion or extraction from its
+12 mother as a product of conception, notwithstanding the duration of pregnancy. The death is indicated by the
+13 fact that after expulsion or extraction, the fetus does not breathe or show any other evidence of life, such as
+14 beating of the heart, pulsation of the umbilical cord, or definite movement of voluntary muscles. Heartbeats are
+15 distinguished from transient cardiac contractions. Respirations are distinguished from fleeting respiratory efforts
+16 or gasps.
+17 (8) "Final disposition" means the burial, interment, cremation, reduction, removal from the state, or
+18 other authorized disposition of a dead body or fetus.
+19 (9) "Invalid marriage" means a marriage decreed by a district court to be invalid for the reasons
+20 contained in 40-1-402.
+21 (10) "Live birth" means the complete expulsion or extraction from the mother as a product of
+22 conception, notwithstanding the duration of pregnancy. The birth is indicated by the fact that after expulsion or
+23 extraction, the child breathes or shows any other evidence of life, such as beating of the heart, pulsation of the
+24 umbilical cord, or definite movement of voluntary muscles. Heartbeats are distinguished from transient cardiac
+25 contractions. Respirations are distinguished from fleeting respiratory efforts or gasps.
+26 (11) "Local registrar" means a person appointed by the department to act as its agent in
+27 administering this chapter in the area set forth in the letter of appointment.
+28 (12) "Mother" has the meaning provided in 1-1-209.
+- 41 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (13) "Nonviable birth" means an unintentional, spontaneous fetal demise occurring after a heartbeat
+2 is detected but prior to the 20th week of gestation of a pregnancy that has been verified by a health care
+3 provider.
+4 (14) "Person in charge of disposition of a dead body" means a person who places or causes a the
+5 dead body or, the ashes after cremation, or the reduced human remains to be placed in a grave, vault, urn, or
+6 other receptacle or otherwise disposes of the body or fetus and who is a funeral director mortician, an
+7 employee acting for a funeral director mortician, or a person who first assumes custody of a dead body or fetus.
+8 (15) "Physician" means a person legally authorized to practice medicine in this state.
+9 (16) "Registration" means the process by which vital records are completed, filed, and incorporated
+10 into the official records of the department.
+11 (17) "Research" means a systematic investigation designed primarily to develop or contribute to
+12 generalizable knowledge.
+13 (18) "Sex" has the meaning provided in 1-1-209.
+14 (19) (a) "Stillbirth" means a fetal death occurring after a minimum of 20 weeks of gestation.
+15 (b) The term does not include an abortion, as defined in 50-20-104.
+16 (20) "System of vital statistics" means the registration, collection, preservation, amendment, and
+17 certification of vital records. The term includes the collection of reports required by this chapter and related
+18 activities, including the tabulation, analysis, publication, and dissemination of vital statistics.
+19 (21) "Vital records" means certificates or reports of birth, death, fetal death, marriage, and
+20 dissolution of marriage and related reports.
+21 (22) "Vital statistics" means the data derived from certificates or reports of birth, death, fetal death,
+22 induced termination of pregnancy, marriage, and dissolution of marriage and related reports."
+23
+24 Section 46. Section 50-15-405, MCA, is amended to read:
+25 "50-15-405. Authorization for removal of body from place of death. (1) Except as provided in
+26 subsection (2), a dead body may be removed from the place of death only upon the written authorization or oral
+27 authorization, which must be reduced to writing within 24 hours, of the physician in attendance at death or the
+28 physician's designee, the advanced practice registered nurse in attendance at death, the coroner having
+- 42 - LC 643
+
+70th Legislature 2027 LC 0643
+1 jurisdiction, or a mortician licensed under 37-19-302.
+2 (2) If the death requires inquiry under 46-4-122, the written authorization may only be granted by
+3 the coroner having jurisdiction or the coroner's designee or by the state medical examiner if the coroner fails to
+4 act. However, when the only reason for inquiry under 46-4-122 is that the body is to be cremated or reduced,
+5 the coroner may grant oral authorization for cremation or reduction of the body, which. The oral authorization
+6 must be reduced to writing by the coroner as specified under subsection (1) by the coroner.
+7 (3) The written authorization to move a dead body or, when applicable, to cremate or reduce a
+8 dead body must be made in quadruplicate on a form provided by the department. The person in charge of
+9 disposition of the dead body, the coroner having jurisdiction, and the local registrar must each be provided with
+10 and retain a copy of the authorization. A fourth copy may accompany the body to final disposition, as
+11 necessary.
+12 (4) A written authorization issued under this section permits removal, transportation, and final
+13 disposition of a dead body."
+14
+15 Section 47. Section 53-3-116, MCA, is amended to read:
+16 "53-3-116. Indigent assistance -- optional county program. (1) A county may provide a program of
+17 indigent assistance that it determines necessary. The program may include assistance for food, clothing,
+18 shelter, transportation, and medical assistance for individuals not eligible for state or federal programs providing
+19 similar assistance. A county may provide for the burial, entombment, or cremation of indigents. The indigent
+20 assistance program of the county includes:
+21 (a) job search, job training, work-for-assistance, and employment programs; and
+22 (b) health care, preventive care, and wellness programs as determined by the county
+23 commissioners.
+24 (2) A county may establish the criteria for determining eligibility for assistance, including but not
+25 limited to residency requirements, limits on income and resources, and the amount, scope, and duration of
+26 assistance.
+27 (3) A county may deny assistance for a reasonable period if a person has voluntarily left
+28 employment without good cause or is discharged due to misconduct.
+- 43 - LC 643
+
+70th Legislature 2027 LC 0643
+1 (4) The program may be funded with money derived from a county mill levy as authorized by law.
+2 (5) A person is indigent for purposes of this subsection if the value of all income and resources
+3 available to pay for that person's burial, entombment, or cremation at the time of death is less than the
+4 negotiated amount due the funeral home mortuary or mortician for an indigent burial. Available income and
+5 resources may be determined by the county.
+6 (6) A county may not deduct amounts that may be recovered from resources of a deceased
+7 indigent from a contract amount due a funeral home mortuary or mortician for burial services provided under 7-
+8 4-2915 or this section. A funeral home mortuary or a mortician that recovers an amount in excess of a contract
+9 amount paid under this subsection shall reimburse the county for the amount recovered up to the amount of the
+10 contract."
+11
+12 Section 48. Section 53-6-169, MCA, is amended to read:
+13 "53-6-169. Payment of excess burial funds or assets to department. (1) After the death of a
+14 person who at any time received medicaid benefits, a mortician, funeral director, or other person, including but
+15 not limited to the decedent's spouse, heir, devisee, or personal representative, who holds funds or other
+16 property in excess of $5,000 in value that was specifically designated and set aside for paying for the
+17 disposition of the decedent's remains and for related expenses shall, after paying for the disposition and related
+18 expenses, pay all remaining funds to the department within 30 days following the burial, cremation, or other
+19 final disposition of the decedent's remains. The funds must be paid to the department regardless of any
+20 provision in a written contract, trust, or other agreement entered into on or after July 1, 1995, directing a
+21 different disposition of the funds. Funds paid to the department under this section are not considered to be
+22 property of the decedent's estate, and 53-6-167 does not apply to recovery of the funds by the department.
+23 (2) The department shall apply any funds received under this section proportionately to the federal
+24 and state shares of recoverable medical assistance and shall pay any remaining amount to a person entitled by
+25 law to the funds."
+26
+27 Section 49. Section 61-8-384, MCA, is amended to read:
+28 "61-8-384. Liability. The operator of a vehicle in a funeral procession, including a funeral lead vehicle
+- 44 - LC 643
+
+70th Legislature 2027 LC 0643
+1 or a funeral escort vehicle, is not negligent if the person operates the vehicle in accordance with the
+2 requirements of 61-8-379 through 61-8-384. When no negligence exists on the part of the operator of a vehicle
+3 in a funeral procession, none may be imputed to the funeral director or mortician organizing the procession, to
+4 the agent of the funeral director or mortician, or to a member of a local law enforcement agency acting as the
+5 agent, with or without compensation, of the funeral director or mortician."
+6
+7 NEW SECTION. Section 50. Repealer. The following sections of the Montana Code Annotated are
+8 repealed:
+9 37-19-201. Organization -- compensation and expenses of members.
+10 37-19-303. Mortician's license --renewals -- fees.
+11 37-19-307. Deposit of money received.
+12 37-19-315. Funeral costs -- rules on disclosure.
+13
+14 NEW SECTION. Section 51. Codification instruction. [Sections 1 through 10] are intended to be
+15 codified as a new part in Title 37, chapter 19, and the provisions of Title 37, chapter 19, apply to [sections 1
+16 through 10].
+17 - END -
+- 45 - LC 643
