@@ -1,0 +1,180 @@
+Title: 
+Official Title: 
+Source: versions - LC0378.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0378.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE WATER POLICY INTERIM COMMITTEE
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT CLARIFYING THE CRITERIA REQUIRED FOR CERTAIN
+6 TRACTS OF RECORD TO BE ELIGIBLE FOR A WATER RIGHT PERMIT EXCEPTION; AMENDING
+7 SECTION 85-2-306, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+8
+9 WHEREAS, from October 2014 to February 2024, the Department of Natural Resources and
+10 Conservation coordinated with the Department of Environmental Quality through a memorandum of
+11 understanding on issuing subdivision review letters that included whether a proposed subdivision had a water
+12 right or was entitled under section 85-2-306, MCA, to appropriate water under an exemption to the permitting
+13 process; and
+14 WHEREAS, on February 14, 2024, Montana's First Judicial District Court issued an order in Upper
+15 Missouri Waterkeeper v. Broadwater Co., Cause No. BDV-2022-038, ruling that the Department of Natural
+16 Resources and Conservation erred in determining that each phase of a four-phase subdivision development
+17 was entitled to a separate combined appropriation of 10 acre-feet per year under section 85-2-306, MCA; and
+18 WHEREAS, after the First Judicial District Court decision in Upper Missouri Waterkeeper v. Broadwater
+19 County in February 2024, the Department of Natural Resources and Conservation and the Department of
+20 Environmental Quality terminated the memorandum of understanding on issuing subdivision review letters; and
+21 WHEREAS, tracts of record in the development process between October 2014 and February 2024
+22 may be impacted due to actions taken in response to the Upper Missouri Waterkeeper v. Broadwater County
+23 decision.
+24 THEREFORE, the Legislature of the State of Montana intends to allow owners of tracts of record who
+25 received a letter from the Department of Natural Resources and Conservation between October 2014 and
+26 February 2024 indicating that they were entitled to appropriate water through an exemption from the permitting
+27 process under section 85-2-306, MCA, who received a certificate of subdivision approval from the Department
+28 of Environmental Quality, and who file a notice of completion by January 1, 2032, to receive the certificate of
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0378.1
+1 water right as contemplated in the letter from the Department of Natural Resources and Conservation.
+2
+3 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+4
+5 Section 1. Section 85-2-306, MCA, is amended to read:
+6 "85-2-306. Exceptions to permit requirements. (1) (a) Except as provided in subsection (1)(b),
+7 ground water may be appropriated only by a person who has a possessory interest in the property where the
+8 water is to be put to beneficial use and exclusive property rights in the ground water development works.
+9 (b) If another person has rights in the ground water development works, water may be
+10 appropriated with the written consent of the person with those property rights or, if the ground water
+11 development works are on national forest system lands, with any prior written special use authorization required
+12 by federal law to occupy, use, or traverse national forest system lands for the purpose of diversion,
+13 impoundment, storage, transportation, withdrawal, use, or distribution of water under the certificate.
+14 (c) If the person does not have a possessory interest in the real property from which the ground
+15 water may be appropriated, the person shall provide to the owner of the real property written notification of the
+16 works and the person's intent to appropriate ground water from the works. The written notification must be
+17 provided to the landowner at least 30 days prior to constructing any associated works or, if no new or expanded
+18 works are proposed, 30 days prior to appropriating the water. The written notification under this subsection is a
+19 notice requirement only and does not create an easement in or over the real property where the ground water
+20 development works are located.
+21 (2) Inside the boundaries of a controlled ground water area, ground water may be appropriated
+22 only:
+23 (a) according to a permit received pursuant to 85-2-508; or
+24 (b) according to the requirements of a rule promulgated pursuant to 85-2-506.
+25 (3) (a) Outside the boundaries of a controlled ground water area, a permit is not required before
+26 appropriating ground water by means of a well or developed spring:
+27 (i) when the appropriation is made by a local governmental fire agency organized under Title 7,
+28 chapter 33, and the appropriation is used only for emergency fire protection, emergency fire training, and
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0378.1
+1 emergency fire-related operations, which may include enclosed storage;
+2 (ii) when a maximum appropriation of 350 gallons a minute or less is used in nonconsumptive
+3 geothermal heating or cooling exchange applications, all of the water extracted is returned without delay to the
+4 same source aquifer, and the distance between the extraction well and both the nearest existing well and the
+5 hydraulically connected surface waters is more than twice the distance between the extraction well and the
+6 injection well;
+7 (iii) when the appropriation is outside a stream depletion zone, is 35 gallons a minute or less, and
+8 does not exceed 10 acre-feet a year, except that a combined appropriation from the same source by two or
+9 more wells or developed springs exceeding 10 acre-feet, regardless of the flow rate, requires a permit; or
+10 (iv) when the appropriation is within a stream depletion zone, is 20 gallons a minute or less, and
+11 does not exceed 2 acre-feet a year, except that a combined appropriation from the same source by two or more
+12 wells or developed springs exceeding this limitation requires a permit.
+13 (b) (i) Before appropriating groundwater by means of a well or developed spring pursuant to
+14 subsection (3)(a)(iii) or (3)(a)(iv), a person shall file with the department, on a form provided by the department,
+15 a correct and complete notice of intent to appropriate groundwater.
+16 (ii) The department shall notify the person of any defects in the notice of intent to appropriate
+17 groundwater within 10 business days.
+18 (iii) A notice of intent to appropriate groundwater that is not corrected and completed within 60
+19 days of a notice of defects is terminated.
+20 (iv) Within 10 business days of determining that a notice of intent to appropriate groundwater is
+21 correct and complete, the department shall review the notice for compliance with subsection (3)(a) and shall
+22 authorize or deny the notice of intent to appropriate groundwater. If the department denies the notice of intent to
+23 appropriate groundwater, the department shall include the reasons for the denial.
+24 (v) Unless extended by the department, an appropriation under subsection (3) must be completed
+25 within 5 years from the date the notice of intent to appropriate groundwater is authorized. One extension may
+26 be granted by the department for up to 5 additional years. The request for an extension must be filed on a form
+27 provided by the department and must demonstrate that progress has been made toward putting the water to
+28 beneficial use.
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0378.1
+1 (c) (i) Within 60 days of completion of the well or developed spring and appropriation of the ground
+2 water for beneficial use, the appropriator shall file a notice of completion with the department on a form
+3 provided by the department through its offices.
+4 (ii) Water use by a public water supply system subject to Title 75, chapter 6, part 1, is considered
+5 perfected and the appropriation of water for beneficial use complete when construction of the public water
+6 supply system is finished, at which time a notice of completion may be filed and must include a copy of the
+7 approval of the public water supply system by the department of environmental quality. All water use by a public
+8 water supply system pursuant to subsection (3)(a)(iii) or (3)(a)(iv) must be measured using a totalizing metering
+9 device, and measurements must be reported annually on a form prescribed by the department. Noncompliance
+10 with metering and reporting requirements may result in a fine determined by the department.
+11 (iii) On receipt of the notice of completion, the department shall review the notice and may, before
+12 issuing a certificate of water right, return a defective notice for correction or completion, together with the
+13 reasons for returning it. A correct and complete notice of completion for an appropriation under subsection
+14 (3)(a)(iii) or (3)(a)(iv) must establish that the appropriation was completed in substantial accordance with the
+15 notice of intent to appropriate groundwater authorized by the department under subsection (3)(b). A notice does
+16 not lose priority of filing because of defects if the notice is corrected, completed, and refiled with the department
+17 within 60 days of notification of defects.
+18 (iv) If a notice is not corrected and completed within the time allowed, the department authorization
+19 expires and a new notice of intent to appropriate groundwater is required to use water under subsection
+20 (3)(a)(iii) or (3)(a)(iv).
+21 (d) A certificate of water right may not be issued until a correct and complete notice has been filed
+22 with the department, including proof of landowner notification or a written federal special use authorization as
+23 necessary under subsection (1). The original of the certificate must be sent to the appropriator and a duplicate
+24 must be maintained in the department's centralized database. The date of filing of the notice of completion is
+25 the date of priority of the right.
+26 (4) A tract of record as defined in 76-3-103 created after October 17, 2014, qualifies for the
+27 exemption allowed in subsection (2), (3)(a)(iii), or (3)(a)(iv) if:
+28 (a) before February 14, 2024, the tract of record received a letter from the department that was not
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0378.1
+1 rescinded stating that the water supply is either exempt from water rights permitting requirements or has a
+2 water right, as defined in 85-2-102. The appropriation may not exceed the volume identified and must be for the
+3 purpose of use allowed to the tract of record as provided in the letter.
+4 (b) when required under Title 76, chapter 4, the tract of record has received a certificate of
+5 subdivision approval from the department of environmental quality; and
+6 (c) the appropriator files a notice of intent before January 1, 2032.
+7 (4) (5) An appropriator of ground water by means of a well or developed spring first put to beneficial
+8 use between January 1, 1962, and July 1, 1973, who did not file a notice of completion, as required by laws in
+9 force prior to April 14, 1981, with the county clerk and recorder shall file a notice of completion, as provided in
+10 subsection (3), with the department to perfect the water right. The filing of a claim pursuant to 85-2-221 is
+11 sufficient notice of completion under this subsection. The priority date of the appropriation is the date of the
+12 filing of a notice, as provided in subsection (3), or the date of the filing of the claim of existing water right.
+13 (5) (6) An appropriation under subsection (4) (5) is an existing right, and a permit is not required.
+14 However, the department shall acknowledge the receipt of a correct and complete filing of a notice of
+15 completion, except that for an appropriation of 35 gallons a minute or less, not to exceed 10 acre-feet a year,
+16 the department shall issue a certificate of water right. If a certificate is issued under this section, a certificate
+17 need not be issued under the adjudication proceedings provided for in 85-2-236.
+18 (6) (7) A permit is not required before constructing an impoundment or pit and appropriating water for
+19 use by livestock if:
+20 (a) the maximum capacity of the impoundment or pit is less than 15 acre-feet;
+21 (b) the appropriation is less than 30 acre-feet a year;
+22 (c) the appropriation is from an ephemeral stream, an intermittent stream, or another source other
+23 than a perennial flowing stream; and
+24 (d) the impoundment or pit is to be constructed on and will be accessible to a parcel of land that is
+25 owned or under the control of the applicant and that is 40 acres or larger.
+26 (7) (8) (a) Within 60 days after constructing an impoundment or pit, the appropriator shall apply for a
+27 permit as prescribed by this part. Subject to subsection (7) (b) (8)(b), upon receipt of a correct and complete
+28 application for a stock water provisional permit, the department shall automatically issue a provisional permit. If
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0378.1
+1 the department determines after a hearing that the rights of other appropriators have been or will be adversely
+2 affected, it may revoke the permit or require the permittee to modify the impoundment or pit and may then make
+3 the permit subject to terms, conditions, restrictions, or limitations that it considers necessary to protect the rights
+4 of other appropriators.
+5 (b) If the impoundment or pit is on national forest system lands, an application is not correct and
+6 complete under this section until the applicant has submitted proof of any written special use authorization
+7 required by federal law to occupy, use, or traverse national forest system lands for the purpose of diversion,
+8 impoundment, storage, transportation, withdrawal, use, or distribution of water under the permit.
+9 (8) (9) A person may also appropriate water without applying for or prior to receiving a permit under
+10 rules adopted by the department under 85-2-113.
+11 (9) (10) Pursuant to 85-20-1902, the provisions of this section do not apply within the exterior
+12 boundaries of the Flathead Indian reservation."
+13
+14 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+15 - END -
+- 6 - Authorized Print Version – ****

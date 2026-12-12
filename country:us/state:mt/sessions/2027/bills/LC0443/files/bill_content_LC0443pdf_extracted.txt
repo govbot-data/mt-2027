@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - LC0443.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0443.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE DEPARTMENT OF ENVIRONMENTAL QUALITY
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING THE PROCEDURE FOR CHALLENGING APPROVAL
+6 DECISIONS UNDER LAWS GOVERNING SANITATION IN PUBLIC WATER SUPPLY AND SEWAGE
+7 SYSTEMS AND SUBDIVISIONS; PROVIDING THAT CHALLENGES MUST BE BROUGHT WITHIN 30 DAYS
+8 OF THE ISSUANCE OF A FINAL DECISION OF APPROVAL; PROVIDING A DEFINITION; AMENDING
+9 SECTIONS 75-6-111 AND 76-4-126, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE AND AN
+10 APPLICABILITY DATE.”
+11
+12 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+13
+14 Section 1. Section 75-6-111, MCA, is amended to read:
+15 "75-6-111. Appeal from rule or standard -- challenge of final decision to approve -- injunction to
+16 require compliance. (1) A person aggrieved by a rule, standard, or order adopted or issued pursuant to this
+17 part may appeal to the district court, except as otherwise provided in 75-6-109. While the appeal is pending, the
+18 rule, standard, or order is in force.
+19 (2) The department may seek an injunction from the appropriate district court to require
+20 compliance with this part or a rule or order issued as authorized by this part. The court may award the
+21 department costs and expenses incurred in investigating and abating the violation. The department may also
+22 initiate an action to collect a criminal penalty as provided in 75-6-113 or a civil penalty as provided in 75-6-114.
+23 (3) (a) A challenge to the district court of the department's approval of facilities subject to the
+24 provisions of this part:
+25 (i) may only be brought against a final decision to approve; and
+26 (ii) must be brought within 30 days after the date of issuance of the final decision to approve.
+27 (b) Attorney fees or costs may not be awarded to the prevailing party in an action challenging a
+28 final decision to approve.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0443.1
+1 (c) (i) For the purposes of this subsection (3), "final decision to approve" means the department's
+2 decision to approve necessary maps, plans, and specifications and authorize a person to commence or
+3 continue the construction, alteration, extension, or operation of a system of water supply or water distribution
+4 that is intended to be used as a public water supply system or a system that is intended to be used as a public
+5 sewage system.
+6 (ii) The term does not include a decision made by the department while its review of maps, plans,
+7 or specifications submitted is ongoing or any other interim or interlocutory decision made that does not
+8 authorize any action or conduct by an applicant."
+9
+10 Section 2. Section 76-4-126, MCA, is amended to read:
+11 "76-4-126. Right to hearing -- challenge of final decision to approve. (1) Upon a denial of
+12 approval of subdivision plans and specifications relating to environmental health facilities, the person who is
+13 aggrieved by the denial may request a hearing before the board. A hearing request must be filed, in writing,
+14 within 30 days after receipt of the notice of denial and must state the reason for the request. The contested
+15 case provisions of the Montana Administrative Procedure Act, Title 2, chapter 4, part 6, apply to a hearing held
+16 under this section.
+17 (2) If the grounds for a denial of approval under this part include noncompliance with local laws or
+18 regulations other than those adopting, pursuant to 50-2-116, state minimum standards for the control and
+19 disposal of sewage, the board shall upon receipt of a hearing request refer the local compliance issues to the
+20 appropriate local authority. After opportunity for a hearing, the local authority shall issue a determination
+21 regarding the local compliance issues, and the board shall incorporate the determination of the local authority in
+22 the board's final decision.
+23 (3) (a) A person aggrieved by the department's approval of subdivision plans and specifications
+24 issued pursuant to this part may challenge the decision in the district court. The challenge:
+25 (i) may only be brought against a final decision to approve; and
+26 (ii) must be brought within 30 days after the date of issuance of the final decision to approve.
+27 (b) Attorney fees or costs may not be awarded to the prevailing party in an action challenging a
+28 final decision to approve.
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0443.1
+1 (c) (i) For the purposes of this subsection (3), "final decision to approve" means the department's
+2 decision to approve an application and issue a certificate of subdivision approval pursuant to 76-4-114 or the
+3 department's decision to approve a modification to a certificate of subdivision approval under 76-4-130(1).
+4 (ii) The term does not include a decision made by the department while its review of an application
+5 or a request for a modification is ongoing or any other interim or interlocutory decision made that does not
+6 authorize any action or conduct by an applicant."
+7
+8 NEW SECTION. Section 3. Effective date. [This act] is effective on passage and approval.
+9
+10 NEW SECTION. Section 4. Applicability. [This act] applies to decisions made by the department of
+11 environmental quality on or after [the effective date of this act].
+12 - END -
+- 3 - Authorized Print Version – ****

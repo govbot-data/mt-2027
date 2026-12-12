@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - LC0650.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0650.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE DEPARTMENT OF LABOR AND INDUSTRY
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT REPEALING THE REQUIREMENT FROM THE BOARD OF
+6 REALTY REGULATION CONCERNING PHYSICAL LOCATION AND LICENSE DISPLAY BY A REAL
+7 ESTATE BROKER; AND REPEALING SECTION 37-51-308, MCA.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 NEW SECTION. Section 1. Repealer. The following section of the Montana Code Annotated is
+12 repealed:
+13 37-51-308. Broker's office -- display -- notice to department of change of address.
+14 - END -
+- 1 - Authorized Print Version – ****

@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - LC0852.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0852.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING COMPENSATION OF DEPUTY SHERIFFS;
+5 ALLOWING FOR A NEGOTIATED AGREEMENT BETWEEN THE SHERIFF, COUNTY COMMISSION, AND
+6 APPLICABLE COLLECTIVE BARGAINING UNIT; AND AMENDING SECTION 7-4-2508, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 7-4-2508, MCA, is amended to read:
+11 "7-4-2508. Compensation of undersheriff and deputy sheriff -- definitions. (1) The sheriff shall fix
+12 the compensation of the undersheriff at 98% of the salary of that sheriff.
+13 (2) (a) The sheriff shall fix the compensation of the deputy sheriff based on a percentage of the
+14 salary of that sheriff according to the following schedule:
+15 In counties with a population of:
+Below 15,000 85% to 97%
+15,000 to 29,999 76% to 97%
+30,000 to 74,999 74% to 97%
+75,000 and over 72% to 97%
+16 (b) The sheriff shall adjust the compensation of the deputy sheriff within the range prescribed in
+17 subsection (2)(a) according to a rank structure in the office.
+18 (3) (a) The sheriff may supersede the compensation structure in subsection (2) pursuant to a
+19 negotiated agreement between the sheriff and the county commission. The applicable collective bargaining
+20 unit, if any, must be a party to the negotiated agreement.
+21 (b) An agreement provided for in subsection (3)(a) must take effect on the first day of a county's
+22 fiscal year. The agreement may not be for a term greater than 5 years.
+23 (3) (4) For the purposes of this section, the following definitions apply:
+24 (a) "Compensation" means the base rate of pay and does not mean longevity payments or
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0852.1
+1 payments for hours worked overtime.
+2 (b) "Salary of that sheriff" means the total salary provided for in 7-4-2503(1), (2)(b), and (2)(c)."
+3 - END -
+- 2 - Authorized Print Version – ****

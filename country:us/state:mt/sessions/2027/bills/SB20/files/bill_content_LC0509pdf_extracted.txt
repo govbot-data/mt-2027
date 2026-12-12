@@ -1,0 +1,274 @@
+Title: 
+Official Title: 
+Source: versions - LC0509.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0509
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE ENERGY AND TECHNOLOGY INTERIM COMMITTEE
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING CONSUMER PROTECTION LAWS;
+6 ESTABLISHING DUTIES OF COVERED OPERATORS WHO OPERATE OR PROVIDE AN ADDICTIVE
+7 INTERNET-BASED SERVICE OR APPLICATION; PROHIBITING COVERED OPERATORS FROM
+8 PROVIDING CHILDREN UNDER 18 YEARS OF AGE WITH ADDICTIVE FEEDS ABSENT VERIFIABLE
+9 PARENTAL CONSENT; REQUIRING SEPARATE AND INFORMED VERIFIABLE PARENTAL CONSENT;
+10 PROVIDING PENALTIES; PROVIDING RULEMAKING AUTHORITY; PROVIDING DEFINITIONS; AND
+11 PROVIDING AN APPLICABILITY DATE.”
+12
+13 WHEREAS, social media use among minors is nearly universal, and a substantial portion of
+14 adolescents report using social media frequently throughout the day, such that the design of these services
+15 materially shapes how many young people spend significant amounts of their time; and
+16 WHEREAS, many social media services present content to users through engagement-maximizing
+17 design features, including algorithmic recommendation systems, continuous or infinite scrolling, content THAT
+18 PLAYS AUTOMATICALLY, and the prominent display of quantified engagement metrics, which are designed to
+19 increase the frequency and duration of use; and
+20 WHEREAS, these design features operate regardless of the particular content displayed and function
+21 to prolong use and to reduce a user's ability to disengage; and
+22 WHEREAS, increased and compulsive use of social media has been associated, in peer-reviewed
+23 research and in advisories issued by the United States SURGEON general and the American Psychological
+24 Association, with disruptions of sleep, attention, and in-person activity and with elevated symptoms of anxiety
+25 and depression among some adolescents; and
+26 WHEREAS, adolescents are DEVELOPMENTALLY more sensitive to social feedback and less able to
+27 disengage from persuasive design than adults, so that features designed for adult users may present
+28 heightened risks when used by minors; and
+- 1 - LC 509
+
+70th Legislature 2027 LC 0509
+1 WHEREAS, voluntary industry measures and existing parental controls have not proven sufficient to
+2 address the risks associated with engagement-maximizing design; and
+3 WHEREAS, this act regulates the design and operation of addictive feeds and does not regulate,
+4 restrict, or compel the content, viewpoint, or subject matter of any speech and applies to the covered designed
+5 features regardless of the ideas or information conveyed; and
+6 WHEREAS, frequent and unpredictable push notifications and alerts are designed to prompt minors to
+7 resume use of a service and are associated with disrupted sleep, diminished attention, and interruption of daily
+8 activities, therefore THIS ACT PROHIBITS PUSH notification delivery to covered minors.
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 NEW SECTION. Section 1. Short title. [Sections 1 through 6] may be cited as the "Limiting Internet
+13 Network Exploitation Impacting Nonadults Through Harmful Engagement by Social Addictive Negative Designs
+14 Act".
+15
+16 NEW SECTION. Section 2. Purpose. (1) The purpose of [sections 1 through 6] is to:
+17 (a) prohibit covered operators from providing children under 18 years of age with addictive feeds
+18 absent verifiable parental consent; and
+19 (b) impose obligations on a covered operator whose addictive feed is a significant part of the
+20 operator's addictive internet-based service or application and not on an online service that provides a feed as
+21 an ancillary feature or add-on or a feed that users spend a relatively small portion of their time using while
+22 accessing the service.
+23 (2) [SECTIONS 1 through 6] DO NOT PROHIBIT minors FROM viewing NONADDICTIVE feeds and any
+24 content available on social media platforms, such as feeds listed in chronological order, to ensure that children
+25 can still obtain all the core benefits of social media. [SECTIONS 1 THROUGH 6] DO not limit social media
+26 companies' ability to moderate in good faith to protect children from harmful or otherwise objectionable content.
+27
+28 NEW SECTION. Section 3. Definitions. As used in [sections 1 through 6], unless the context clearly
+- 2 - LC 509
+
+70th Legislature 2027 LC 0509
+1 indicates otherwise, the following definitions apply:
+2 (1) "Actual knowledge" means all information and inferences known to a covered operator relating
+3 to the age of a user, including but not limited to a self-identified age, an age signal received from an app store,
+4 and any age the covered operator has attributed to or associated with the user for any purpose, including but
+5 not limited to advertising, marketing, or product development purposes.
+6 (2) (a) "Addictive feed" means
+7 any feature, interface, surface, or content display mechanism, regardless of the name or label applied
+8 to it by the operator, that automatically presents, loads, or sequences content to a user and that incorporates
+9 algorithmic recommendations, including but not limited to any process, automated system, or
+10 computational mechanism that recommends, ranks, prioritizes, filters, sequences, or selects content for
+11 presentation to a user, including content originating from accounts, sources, or creators the user has chosen to
+12 follow or subscribe to based, in whole or in part, on data collected from or about the user, whether linked to an
+13 account, a device, a session, or an inferred identity, on inferences generated about the user's interests,
+14 characteristics, behavior, or predicted responses, or on the user's past interactions with the content, the
+15 platform, or other users.
+16 (b) The term includes the feature described in subsection (2)(a) alone or in combination with one
+17 or more of the following features:
+18 (i) infinite scroll, including but not limited to any design feature that automatically loads, renders,
+19 or presents content beyond THE content the user explicitly and specifically requested, searched for, or selected
+20 in the same session, including but not limited to endless scroll or any feature that eliminates or obscures a
+21 natural stopping point between discrete content items or pages;
+22 (ii) content that plays automatically, including but not limited to any design feature in which audio
+23 or video media begins playing without a discrete, affirmative user action to initiate playback of that specific
+24 media item, including AUTOMATIC ADVANCEMENT from one media item to the next, AUTOMATIC LOOPING of a single
+25 media item, and AUTOMATIC INITIATION of playback WHEN THE PAGE IS LOADED or WHEN THE PAGE IS SCROLLED INTO
+26 VIEW; or
+27 (iii) quantification of engagement, including but not limited to providing a visible count of how many
+28 likes, followers, comments, clicks, views, or reactions a user or a user-generated item has received.
+- 3 - LC 509
+
+70th Legislature 2027 LC 0509
+1 (c) The term does not apply to a feature, interface, surface, or content display mechanism if its
+2 content is presented to the user on one or more of the following conditions:
+3 (i) the recommendation, prioritization, or selection of content is determined by user-selected
+4 preferences, privacy or accessibility settings, or technical characteristics of the user's device, including user
+5 survey responses or user ratings data;
+6 (ii) the user has expressly and unambiguously requested:
+7 (A) SPECIFIC content;
+8 (B) content from a specific author, creator, source, or group that the user has subscribed to or
+9 followed IN WHICH the presentation of that content is not further ranked, filtered, or sequenced by a process
+10 described in SUBSECTIONS (2)(A) AND (2)(B); or
+11 (C) results to a specific search query entered by the user in the same session;
+12 (iii) the content is a part of a direct and private communication;
+13 (iv) the content is the next item in a predetermined, fixed sequence established by the original
+14 author, creator, or source, and that sequence has not been altered by a process described in SUBSECTIONS
+15 (2)(A) AND (2)(B);
+16 (v) the recommendation, prioritization, filtering, selection, or suppression of content is used solely
+17 to protect the safety of a user, including preventing or reducing exposure to self-harm, suicide, eating disorders,
+18 sexual exploitation, grooming, harassment, bullying, or other unlawful or harmful content, and is not used to
+19 increase user engagement or time spent on the service; or
+20 (vi) the recommendation, prioritization, or selection of content is necessary to comply with this
+21 section or any rules promulgated under [sections 1 through 6].
+22 (3) (a) "Addictive internet-based service or application" means an internet website, online service,
+23 online application, game, or mobile application that offers or provides a user an addictive feed as a significant
+24 part of the service.
+25 (b) The term does not include a telecommunications service as defined in 47 U.S.C. 153 or a
+26 broadband internet access service as defined in 47 CFR 8.1(b).
+27 (4) "Age signal" means a representation of a user's age or age category that is transmitted to a
+28 covered operator by an app store, operating system, or device, including a representation transmitted through
+- 4 - LC 509
+
+70th Legislature 2027 LC 0509
+1 an application programming interface.
+2 (5) "App store" means a publicly available website, software application, or other electronic service
+3 that distributes software applications from the owner or developer of a software application to the user of a
+4 device.
+5 (6) "Covered minor" means a resident of this state who is under 18 years of age and who is a user
+6 of an addictive internet-based service or application whose covered operator has actual knowledge that the
+7 user is a minor.
+8 (7) "Covered operator" means a person that operates or provides an addictive internet-based
+9 service or application.
+10 (8) "Minor" means any individual under 18 years of age.
+11 (9) "Parent" means a parent or legal guardian of a minor.
+12 (10) "Person" means any individual, partnership, association, corporation, or other entity.
+13 (11) "User" means an individual who uses an addictive internet-based service or application and
+14 who is not acting as a covered operator or as an agent or affiliate of a covered operator.
+15 (12) "Verifiable parental consent" has the same meaning as provided in:
+16 (a) the Children's Online Privacy Protection Act UNDER 15 U.S.C. 6501(9) and as implemented
+17 through rules promulgated by the FEDERAL TRADE COMMISSION IN 16 CFR, PART 312, as amended; and
+18 (b) any rules promulgated by the attorney general to identify methods of obtaining verifiable
+19 parental consent pursuant to [section 5].
+20
+21 NEW SECTION. Section 4. Duties of covered operators -- separate and informed verifiable
+22 parental consent required. (1) Subject to subsections (2) and (3) of this section, a covered operator may
+23 provide an addictive feed to a user if the covered operator:
+24 (a) has actual knowledge that the user is not a minor;
+25 (b) has obtained verifiable parental consent to provide an addictive feed to a covered minor; or
+26 (c) has no actual knowledge of the age of the user.
+27 (2) A covered operator shall, by default, suppress the delivery of push notifications and alerts
+28 concerning an addictive feed to a covered minor.
+- 5 - LC 509
+
+70th Legislature 2027 LC 0509
+1 (3) A covered operator is not required to collect information to determine the age of a user under
+2 subsection (1)(a).
+3 (4) (a) If a covered operator collects information to determine the age of a user under subsection
+4 (1)(a), the covered operator may not use that information for any purpose other than to determine the age of the
+5 user. A covered operator shall delete any information collected to determine the age of the user under
+6 subsection (1)(a) immediately after an attempt to determine the age of the user, except if necessary to comply
+7 with applicable laws.
+8 (b) A covered operator may rely on an age signal to determine whether a user is a covered minor.
+9 A covered operator is not liable under [sections 1 through 6] for a violation arising solely from the inaccuracy of
+10 an age signal it relied on in good faith. When an age signal, a self-declared age, or an age the covered operator
+11 has determined conflict, the covered operator shall use the youngest age.
+12 (5) A covered operator may not use information that is collected to obtain verifiable parental
+13 consent under subsection (1)(b) for any purpose other than to obtain verifiable parental consent. A covered
+14 operator shall delete information collected to obtain verifiable parental consent under subsection (1)(b)
+15 immediately after an attempt to obtain verifiable parental consent, except if necessary to comply with any
+16 applicable laws.
+17 (6) This section does not require a covered operator to give a parent who grants verifiable parental
+18 consent under subsection (1)(b) any additional or special access to or control over the data or accounts of the
+19 parent's child.
+20 (7) Except when necessary to comply with [sections 1 through 6] or rules promulgated in
+21 accordance with [sections 1 through 6], a covered operator may not withhold, degrade, lower the quality, or
+22 increase the price of a product, service, or feature for a user because a user exercises the rights provided by
+23 [sections 1 through 6] or because of any restrictions provided by [sections 1 through 6].
+24 (8) Verifiable parental consent under subsection (1)(b) does not waive, release, limit, or serve as a
+25 defense to a claim that a parent of a minor or a user who is a minor or was a minor at the time of using the
+26 addictive internet-based service or application might have against a covered operator regarding harm to the
+27 physical health or mental health of the minor.
+28 (9) (a) Verifiable parental consent to provide an addictive feed to a covered minor must be
+- 6 - LC 509
+
+70th Legislature 2027 LC 0509
+1 obtained separately and specifically for that purpose. Consent to any of the following does not constitute
+2 verifiable parental consent to provide an addictive feed:
+3 (i) downloading, installing, or purchasing a software application;
+4 (ii) making a purchase within a software application;
+5 (iii) creating an account or registering as a user; or
+6 (iv) accepting the terms of service or entering into any other contract.
+7 (b) Before obtaining verifiable parental consent under subsection (1)(b), a covered operator shall
+8 clearly and conspicuously disclose to the parent in plain language and separately from any other term or
+9 disclosure:
+10 (i) which of the features is incorporated in the addictive feed, as defined in [section 3];
+11 (ii) that the covered minor may access and use the addictive internet-based service or application
+12 without an addictive feed; and
+13 (iii) that verifiable parental consent may be withdrawn at any time and the method for withdrawing
+14 consent.
+15 (c) A covered operator may not:
+16 (i) bundle a request for verifiable parental consent under subsection (1)(b) with a request for any
+17 other consent, agreement, or acceptance of terms;
+18 (ii) condition access to the addictive internet-based service or application, or to any material
+19 functionality of the service other than the addictive feed, on verifiable parental consent under subsection (1)(b);
+20 (iii) present verifiable parental consent under subsection (1)(b) as preselected, prechecked, or
+21 accepted by default; or
+22 (iv) present the option to grant verifiable parental consent with greater prominence than an option
+23 without consent.
+24 (d) The method for withdrawing verifiable parental consent must be at least as easy to use as the
+25 method by which consent was given. Upon withdrawal of verifiable parental consent, a covered operator shall
+26 cease providing the addictive feed to the covered minor.
+27 (10) Nothing in [sections 1 through 6] may be construed to conflict with the Children's Online
+28 Privacy Protection Act, 15 U.S.C. 6501 through 6506, or regulations promulgated under that act.
+- 7 - LC 509
+
+70th Legislature 2027 LC 0509
+1
+2 NEW SECTION. Section 5. Enforcement -- penalty -- rulemaking. (1) The attorney general has
+3 exclusive authority and may use the duties and powers provided by Title 30, chapter 14, parts 1 and 2, to
+4 enforce violations pursuant to [sections 1 through 6].
+5 (2) The attorney general shall post on the attorney general's website:
+6 (a) information relating to:
+7 (i) the responsibilities of a covered operator pursuant to [sections 1 through 6]; and
+8 (ii) a user's rights pursuant to [sections 1 through 6]; and
+9 (b) an online mechanism through which a user may submit a complaint regarding a covered
+10 operator or an addictive internet-based service or application to the attorney general.
+11 (3) If the attorney general has reasonable cause to believe that a person has engaged in or is
+12 engaging in a violation of [sections 1 through 6], the attorney general may issue a civil investigative demand
+13 pursuant to 30-14-113.
+14 (4) On or before October 1, 2028, the attorney general shall promulgate rules to implement
+15 [sections 1 through 6]. No liability under [sections 1 through 6] may be enforced until the rules have been
+16 promulgated, including but not limited to rules establishing methods for obtaining verifiable parental consent
+17 pursuant to [section 4].
+18 (5) Following a civil investigative demand, if a covered operator is found in violation of [sections 1
+19 through 6], the attorney general may bring civil action seeking one or more of the following:
+20 (a) a civil fine of not more than $5,000 for each violation. Each instance of conduct prohibited
+21 under this section constitutes a separate violation. WHEN prohibited conduct affects more than one covered
+22 minor, each covered minor affected constitutes a separate violation.
+23 (b) actual damages;
+24 (c) injunctive or declaratory relief;
+25 (d) destruction of information obtained in violation of [sections 1 through 6]; and
+26 (e) any other relief that the court considers appropriate.
+27 (6) The attorney general shall deposit a civil penalty collected under this section in a state special
+28 revenue account to the credit of the department of justice pursuant to 30-14-143.
+- 8 - LC 509
+
+70th Legislature 2027 LC 0509
+1
+2 NEW SECTION. Section 6. Statute of limitations. Actions brought by the attorney general to
+3 enforce [sections 1 through 6] are subject to the statute of limitations pursuant to 27-2-231.
+4
+5 NEW SECTION. Section 7. Codification instruction. [Sections 1 through 6] are intended to be
+6 codified as a new part in Title 30, chapter 14, and the provisions of Title 30, chapter 14, apply to [sections 1
+7 through 6].
+8
+9 NEW SECTION. Section 8. Severability. If a part of [this act] is invalid, all valid parts that are
+10 severable from the invalid part remain in effect. If a part of [this act] is invalid in one or more of its applications,
+11 the part remains in effect in all valid applications that are severable from the invalid applications.
+12
+13 NEW SECTION. Section 9. Applicability. [This act] applies to the duties imposed by [section 4]
+14 beginning 9 months after rules promulgated by the attorney general under [section 5] become final.
+15 - END -
+- 9 - LC 509

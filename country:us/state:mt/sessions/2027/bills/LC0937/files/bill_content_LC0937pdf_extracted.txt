@@ -1,0 +1,38 @@
+Title: 
+Official Title: 
+Source: versions - LC0937.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0937.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REQUIRING AIRPORTS THAT RECEIVE STATE FUNDING TO
+5 PROVIDE CERTAIN NO-COST SERVICES TO LIGHT AIRCRAFT; AND DEFINING "LIGHT AIRCRAFT".”
+6
+7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+8
+9 NEW SECTION. Section 1. State-funded airports -- light aircraft. (1) An airport as defined in 67-1-
+10 101 that receives state funding in whole or in part to carry out its operations shall allow a light aircraft to:
+11 (a) land;
+12 (b) taxi;
+13 (c) park with tie downs for up to 7 days; and
+14 (d) be provided with access for passengers and aircrew as defined in 67-1-101 through any
+15 existing security fencing:
+16 (i) in a location readily accessible to the exterior of the security fencing; and
+17 (ii) in a location with vehicle parking for at least four vehicles.
+18 (2) The services in subsection (1) must be provided at no cost to the owner, operator, or
+19 passengers of a light aircraft.
+20 (3) No additional fees associated with landing, taxiing, parking, or security may be charged to the
+21 owner, operator, or passengers of a light aircraft, unless the fees are clearly noticed and specifically agreed to
+22 in advance of each flight.
+23 (4) As used in this section, "light aircraft" means an aircraft as defined in 67-1-101 with a gross
+24 weight of 12,500 pounds or less and operating under 14 CFR, part 91, as of January 1, 2027.
+25
+26 NEW SECTION. Section 2. Codification instruction. [Section 1] is intended to be codified as an
+27 integral part of Title 67, chapter 1, part 1, and the provisions of Title 67, chapter 1, part 1, apply to [section 1].
+28 - END -
+- 1 - Authorized Print Version – ****

@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - LC0858.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0858
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING DIRECT BILLING FOR ANATOMIC PATHOLOGY
+5 SERVICES; AND AMENDING SECTION 37-2-315, MCA.”
+6
+7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+8
+9 Section 1. Section 37-2-315, MCA, is amended to read:
+10 "37-2-315. Direct billing for anatomic pathology services. (1) A clinical laboratory or physician
+11 providing anatomic pathology services for a patient may present a bill or demand for payment for services
+12 furnished by the laboratory or physician only to the following entities:
+13 (a) the patient;
+14 (b) the patient's insurer or other third-party payor;
+15 (c) the health care facility ordering the services;
+16 (d) a referring laboratory, other than a laboratory in which the patient's physician or other
+17 practitioner of the healing arts has a financial interest; or
+18 (e) a state or federal agency or the agent of that agency, on behalf of the patient.
+19 (2) Except as provided in subsection (5) and (8), a physician or other practitioner of the healing
+20 arts licensed pursuant to Title 37 may not directly or indirectly bill or charge for or solicit payment for anatomic
+21 pathology services unless those services were provided personally by the physician or other practitioner or
+22 under the direct supervision of a physician providing that supervision for the purposes of 42 U.S.C. 263a.
+23 (3) The following entities are not required to reimburse a physician for a bill or charge made in
+24 violation of this section:
+25 (a) a patient;
+26 (b) an insurer;
+27 (c) a health care facility; or
+28 (d) another third-party payor.
+- 1 - LC 858
+
+70th Legislature 2027 LC 0858
+1 (4) This section does not require an assignment of benefits for anatomic pathology services.
+2 (5) This section does not prohibit billing between laboratories, other than laboratories in which the
+3 patient's physician or other practitioner of the healing arts has a financial interest, for anatomic pathology
+4 services in instances requiring that a sample be sent to a specialist at another laboratory.
+5 (6) This section does not prohibit a clinical laboratory or physician providing anatomic pathology
+6 services for a patient from presenting a bill or demand for payment for those services or presenting separate
+7 bills or demands for payment to a payor when allowed by this section.
+8 (7) The licensing entity for a physician or other practitioner of the healing arts licensed pursuant to
+9 Title 37 may revoke, suspend, or refuse to renew the license of a physician or other practitioner of the healing
+10 arts who violates a provision of this section.
+11 (8) This section does not apply to anatomic pathology services ordered by a health care provider
+12 under a direct patient care agreement established pursuant to 50-4-107 if the provider charges the patient only
+13 a direct fee, as defined in 50-4-106, for the services.
+14 (8) (9) As used in this section, the following definitions apply:
+15 (a) "Anatomic pathology services" means:
+16 (i) histopathology or surgical pathology, meaning the gross examination of, histologic processing
+17 of, or microscopic examination of human organ tissue performed by a physician or under the supervision of a
+18 physician;
+19 (ii) cytopathology, meaning the examination of human cells, from fluids, aspirates, washings,
+20 brushings, or smears, including the pap test examination performed by a physician or under the supervision of
+21 a physician;
+22 (iii) hematology, meaning the microscopic evaluation of human bone marrow aspirates and
+23 biopsies performed by a physician or under the supervision of a physician and peripheral human blood smears
+24 when the attending or treating physician or other practitioner of the healing arts or a technologist requests that a
+25 blood smear be reviewed by a pathologist;
+26 (iv) subcellular pathology and molecular pathology; or
+27 (v) blood bank services performed by a pathologist.
+28 (b) "Clinical laboratory" or "laboratory" means a facility for the biological, microbiological,
+- 2 - LC 858
+
+70th Legislature 2027 LC 0858
+1 serological, chemical, immunohematological, hematological, biophysical, cytological, pathological, or other
+2 examination of materials derived from the human body for the purpose of providing information for the
+3 diagnosis, prevention, or treatment of any disease or impairment of human beings or the assessment of the
+4 health of human beings.
+5 (c) "Health care facility" has the meaning provided in 50-5-101.
+6 (d) "Insurer" includes a disability insurer, a health services corporation, a health maintenance
+7 organization, and a fraternal benefit society.
+8 (e) "Patient" has the meaning provided in 50-16-504.
+9 (f) "Physician" has the meaning provided in 37-3-102.
+10 "
+11
+12 - END -
+- 3 - LC 858

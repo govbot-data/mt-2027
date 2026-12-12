@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - LC0431.pdf
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0431.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE DEPARTMENT OF ADMINISTRATION
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT ELIMINATING THE STATE AND LOCAL CHARGES FOR
+6 SERVICES REPORT; ELIMINATING THE REQUIRED REPORT OF LOCAL GOVERNMENT ENTITIES WITH
+7 A BALANCE IN A LOCAL CHARGE FOR SERVICES FUND AND ANY LOCAL GOVERNMENT ENTITIES
+8 THAT FAILED TO REDUCE A CHARGE DURING THE PREVIOUS 12 MONTHS; AND AMENDING SECTION
+9 17-2-304, MCA.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 Section 1. Section 17-2-304, MCA, is amended to read:
+14 "17-2-304. Reports required. (1) (a) The approving authority for a state agency shall annually report
+15 in writing to the legislative fiscal analyst by September 15:
+16 (i) (a) each state agency that had a cash balance in a state charge for services fund contrary to the
+17 limitation provided in 17-2-302(1) during the previous 12 months;
+18 (ii) (b) the facts certified for each state agency by the approving authority pursuant to 17-2-302(2);
+19 (iii) (c) each state agency that has complied with the requirements of 17-2-303 and the circumstances
+20 of the agency's compliance;
+21 (iv) (d) each state agency that has not complied with 17-2-303 and the circumstances of the agency's
+22 noncompliance; and
+23 (v) (e) all expenditures made by the state agency in the preceding 12 months that are related to the
+24 production and distribution of public service announcements.
+25 (b) (2) The report must be provided in an electronic format.
+26 (2) The director of the department of administration shall report to the legislature at the time and in
+27 the manner required by 5-11-210 a list of each local government entity that had a balance in a local charge for
+28 services fund contrary to the limitation provided by 17-2-302 (1) or that failed to reduce the charge as provided
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0431.1
+1 in 17-2-303, or both, during the previous 12 months."
+2 - END -
+- 2 - Authorized Print Version – ****
