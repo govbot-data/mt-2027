@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2555",
-  "title": "Generally revise reserve officer laws",
+  "title": "Revise reserve officer laws",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
     "Counties",
+    "Courts",
     "Law Enforcement"
   ],
   "abstracts": [],
@@ -37,6 +38,16 @@
       "_processing": {
         "log_file_created": "2026-12-11T23:36:34Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-12T19:52:55+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T22:16:25Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -61,7 +72,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T23:36:34Z",
+    "logs_latest_update": "2026-12-12T22:16:25Z",
     "text_extraction_latest_update": "2026-12-12T01:00:35.524359Z"
   }
 }
