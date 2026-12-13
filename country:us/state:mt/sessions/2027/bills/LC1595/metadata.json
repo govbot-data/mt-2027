@@ -1,12 +1,15 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1595",
-  "title": "Generally revise taxation of second homes",
+  "title": "Revise taxation of second homes",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Revenue, Local",
+    "Revenue, State",
+    "Rule Making",
     "Taxation",
     "Taxation--Property"
   ],
@@ -37,6 +40,16 @@
       "_processing": {
         "log_file_created": "2026-12-10T22:41:51Z"
       }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-12-13T16:28:18+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-13T21:38:06Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -61,7 +74,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T22:41:51Z",
+    "logs_latest_update": "2026-12-13T21:38:06Z",
     "text_extraction_latest_update": "2026-12-12T22:17:25.814882Z",
     "text_extraction_from_logs_update": "2026-12-10T22:41:51Z"
   }
