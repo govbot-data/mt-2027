@@ -1,0 +1,172 @@
+Title: 
+Official Title: 
+Source: versions - LC0490.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0490.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3 BY REQUEST OF THE DEPARTMENT OF PUBLIC HEALTH AND HUMAN SERVICES
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT ALIGNING STATE MEDICAID EXPANSION LAWS AND THE
+6 HEALTH AND ECONOMIC LIVELIHOOD PARTNERSHIP ACT WITH FEDERAL REQUIREMENTS;
+7 REVISING COMMUNITY ENGAGEMENT REQUIREMENTS; MODIFYING COUNTABLE ACTIVITIES AND
+8 EXEMPTIONS; MODIFYING DISENROLLMENT PROCEDURE; PROVIDING DEFINITIONS; AMENDING
+9 SECTIONS 53-6-1303, 53-6-1308, AND 53-6-1309, MCA; AND REPEALING SECTION 53-6-1306, MCA.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 Section 1. Section 53-6-1303, MCA, is amended to read:
+14 "53-6-1303. Definitions. As used in this part, the following definitions apply:
+15 (1) "Community engagement" means participation in the activities specified in 53-6-1308 as a
+16 means to improve a program participant's well-being and opportunities for self-sufficiency.
+17 (2) "Department" means the department of public health and human services provided for in 2-15-
+18 2201.
+19 (3) "HELP Act" or "act" means the Montana Health and Economic Livelihood Partnership Act
+20 provided for in Title 39, chapter 12, and this part.
+21 (4) "Member" means an individual enrolled in the Montana medicaid program pursuant to 53-6-131
+22 or receiving medicaid-funded services pursuant to 53-6-1304.
+23 (5) "Modified adjusted gross income" means income determined in accordance with 42 U.S.C.
+24 1396a(e)(14) and 42 CFR 435.603 (2015).
+25 (5) (6) "Program participant" or "participant" means an individual enrolled in the Montana Health and
+26 Economic Livelihood Partnership Act program established in Title 39, chapter 12, and this part.
+27 (7) "Work program" means:
+28 (a) a program under Title I of the Workforce Innovation and Opportunity Act, Public Law 113-128;
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0490.1
+1 (b) a program under section 236 of the Trade Act of 1974, Public Law 93-618;
+2 (c) a program of employment and training operated or supervised by a state or a political
+3 subdivision of a state that meets standards approved by the governor of the state, including a program under
+4 section 6(d)(4) of the Food and Nutrition Act of 2008, other than a supervised job search program or job search
+5 training program;
+6 (d) a program of employment and training for veterans operated by the U.S. department of labor or
+7 the U.S. department of veterans affairs and approved by the relevant department secretary; or
+8 (e) a workforce partnership under section 6(d)(4)(N) of the Food and Nutrition Act of 2008."
+9
+10 Section 2. Section 53-6-1308, MCA, is amended to read:
+11 "53-6-1308. Community engagement requirements -- countable activities -- exemptions -- self-
+12 attestation. (1) Except as provided in subsections (3) through (5), an individual receiving coverage under this
+13 part shall participate in 80 hours of community engagement activities each month if the individual is at least 19
+14 years of age but no more than 62 years of age.
+15 (2) Time spent in one or more of the following activities may be counted toward the monthly
+16 requirement for community engagement:
+17 (a) employment;
+18 (b) work readiness or workforce training activities participation in a work program;
+19 (c) secondary, postsecondary, or vocational education enrollment on at least a half-time basis in
+20 an educational program, including an institution of higher education, a career and technical education program,
+21 a high school, or a high school equivalency program;
+22 (d) substance abuse education or substance use disorder treatment;
+23 (e) other work or community engagement activities that promote work or work readiness or
+24 advance the health purpose of the medicaid program;
+25 (f) (d) a community service or volunteer opportunity; or
+26 (g) (e) any other activity required by the centers for medicare and medicaid services for the purpose of
+27 obtaining necessary waivers under this part.
+28 (3) A program participant is exempt from the requirements of this section if the participant is:
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0490.1
+1 (a) medically frail as defined in 42 CFR 440.315;
+2 (b) blind or disabled;
+3 (c) pregnant or entitled to 12-month postpartum medicaid coverage;
+4 (d) experiencing an acute medical condition requiring immediate medical treatment;
+5 (e) mentally or physically unable to work;
+6 (f) a primary caregiver for a person who is unable to provide self-care a parent, guardian,
+7 caretaker relative, or family caregiver of a dependent child 13 years of age or younger or of a disabled
+8 individual;
+9 (g) a foster parent;
+10 (h) a full-time student in a secondary school;
+11 (i) a student enrolled in the equivalent of at least six credits in a postsecondary or vocational
+12 institution;
+13 (j) participating in or exempt from the work requirements of the temporary assistance for needy
+14 families program or the supplemental nutrition assistance program;
+15 (k) under supervision of the department of corrections, a county jail, or another entity as directed
+16 by a court, the department of corrections, or the board of pardons and parole, or was incarcerated at any time
+17 during the preceding 3 months; or
+18 (l) experiencing chronic homelessness;
+19 (m) a victim of domestic violence as defined by the Personal Responsibility and Work Opportunity
+20 Reconciliation Act of 1996, 42 U.S.C. 601, et seq.;
+21 (n) living in an area with a high-poverty designation;
+22 (o) a member of an entity subject to the fee provided for in 15-30-2660(3); or
+23 (p) (l) otherwise exempt under federal law.
+24 (4) A program participant is exempt from the requirements of this section if the department
+25 determines that the participant's income exceeds an amount equal to the average of 80 hours per month
+26 multiplied by the federal minimum wage.
+27 (5) A program participant is exempt qualifies for a short-term hardship exemption from the
+28 requirements of this section in any reporting period in which if, since the participant's last redetermination, the
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0490.1
+1 participant:
+2 (a) (i) is hospitalized or caring for an immediate family member who has been hospitalized; or
+3 (ii) is otherwise receiving care in a hospital, nursing facility, psychiatric facility, or other intensive
+4 care setting;
+5 (b) has a documented serious illness or incapacity or is caring for an immediate family member
+6 with a documented serious illness or incapacity; or
+7 (c) is impacted by a catastrophic event or hardship as defined by the department by rule that
+8 prevents the participant from complying with the community engagement requirements of this section. has a
+9 residence in a federally declared disaster area;
+10 (d) resides in a county with an unemployment rate exceeding 8% or 1.5 times the national average
+11 unemployment rate as permitted by the United States department of health and human services; or
+12 (e) is traveling outside their residency area for an extended period to obtain medical care for
+13 themselves or a dependent.
+14 (6) The department may determine, through use of available administrative data, that a program
+15 participant:
+16 (a) meets the community engagement requirements of this section; or
+17 (b) is exempt from meeting the community engagement requirements."
+18
+19 Section 3. Section 53-6-1309, MCA, is amended to read:
+20 "53-6-1309. Community engagement -- reporting -- suspension -- audit disenrollment. (1) The
+21 department shall adopt rules establishing:
+22 (a) requirements for reporting community engagement requirements;
+23 (b) requirements for obtaining an exemption from the community engagement requirements as
+24 allowed under 53-6-1308; and
+25 (c) a program to audit information provided by program participants to the department to ensure
+26 compliance with the requirements of 53-6-1308.
+27 (2) The department shall notify a program participant who is not in compliance with the community
+28 engagement requirements that:
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0490.1
+1 (a) the participant has 180 30 days to come into compliance; and
+2 (b) failure to comply within the 180-day 30-day period will be considered a voluntary suspension
+3 from result in disenrollment from the program unless the participant attests and the department confirms that
+4 the participant is exempt from the community engagement requirements as allowed under 53-6-1308.
+5 (3) A participant who is suspended disenrolled from the program for noncompliance may be
+6 reinstated 180 days after the date of suspension or upon a determination by the department that the program
+7 participant:
+8 (a) is exempt from the community engagement requirements; or
+9 (b) has been in come into compliance with the requirements. for 30 days. A participant reinstated
+10 pursuant to this subsection (3)(b) must remain under heightened monitoring by the department during the
+11 remainder of the suspension period.
+12 (4) (a) If suspensions for noncompliance with community engagement requirements reach a level
+13 exceeding 5% of program participants, the department shall notify the legislative audit committee. Upon
+14 consideration of recommendations by the legislative auditor, the legislative audit committee shall select an
+15 independent third-party auditor to conduct an audit of the participants who were subject to suspension using
+16 statistically valid methods.
+17 (b) (i) The audit must be completed within 90 days and the report made available to the legislative
+18 audit committee.
+19 (ii) If the audit is not completed within 90 days, the department shall immediately cease
+20 suspensions until the audit is complete and the legislative audit committee has received the audit report.
+21 (c) If the audit finds that more than 10% of the participants in the audit sample were suspended
+22 erroneously, the department shall cease further suspensions until the conclusion of the next general legislative
+23 session.
+24 (d) If the audit finds that 10% or fewer of the participants in the audit sample were suspended
+25 erroneously, the department shall continue to suspend the enrollment of program participants who fail to meet
+26 the community engagement requirements.
+27 (e) The cost of any audit under this section performed at the direction of the legislative audit
+28 committee must be paid by the department."
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0490.1
+1
+2 NEW SECTION. Section 4. Repealer. The following section of the Montana Code Annotated is
+3 repealed:
+4 53-6-1306. Prohibition on copayments.
+5 - END -
+- 6 - Authorized Print Version – ****
