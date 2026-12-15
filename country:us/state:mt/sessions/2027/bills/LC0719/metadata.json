@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0719",
-  "title": "Generally revise transportation laws",
+  "title": "Revise autonomous vehicle laws",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Motor Vehicles",
     "Transportation"
   ],
   "abstracts": [],
@@ -46,6 +47,26 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-14T21:31:17+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-15T01:44:27Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-14T23:48:28+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-15T01:44:27Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -70,7 +91,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-15T01:44:27Z",
     "text_extraction_latest_update": "2026-12-12T22:17:49.494214Z",
     "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
   }

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2525",
-  "title": "Revise tax laws related to manufactured home parks",
+  "title": "Provide tax credit for sale of mobile home park to residents",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -9,7 +9,9 @@
   "subject": [
     "Housing",
     "Property",
+    "Revenue, State",
     "Taxation",
+    "Taxation--Corporations",
     "Taxation--Individual Income"
   ],
   "abstracts": [],

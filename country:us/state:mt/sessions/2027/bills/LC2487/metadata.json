@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2487",
-  "title": "Generally revise property tax laws",
+  "title": "Require homestead reduced tax rate application to be provided at closing",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
     "Professions and Occupations O-Z",
+    "Rule Making",
     "Taxation",
     "Taxation--Property"
   ],

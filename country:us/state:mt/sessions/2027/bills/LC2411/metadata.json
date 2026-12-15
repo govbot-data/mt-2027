@@ -7,7 +7,8 @@
     "bill"
   ],
   "subject": [
-    "Crimes"
+    "Crimes",
+    "Criminal Procedure"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -25,6 +26,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T06:26:50Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-14T20:47:39+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-15T01:44:27Z"
       }
     }
   ],
@@ -50,7 +61,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T06:26:50Z",
+    "logs_latest_update": "2026-12-15T01:44:27Z",
     "text_extraction_latest_update": "2026-12-12T22:18:16.684044Z",
     "text_extraction_from_logs_update": "2026-12-03T06:26:50Z"
   }

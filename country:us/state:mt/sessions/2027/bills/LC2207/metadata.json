@@ -1,13 +1,16 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2207",
-  "title": "Revise domestic violence laws",
+  "title": "Revise family law to allow consideration of coercive control",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Crimes"
+    "Courts",
+    "Crimes",
+    "Family Law",
+    "Minors"
   ],
   "abstracts": [],
   "other_titles": [],
