@@ -1,0 +1,145 @@
+Title: 
+Official Title: 
+Source: versions - LC0670.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0670
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE OFFICE OF BUDGET AND PROGRAM PLANNING
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATED TO INFORMATION TECHNOLOGY
+6 CAPITAL PROJECTS; APPROPRIATING MONEY FOR INFORMATION TECHNOLOGY CAPITAL
+7 PROJECTS FOR THE BIENNIUM ENDING JUNE 30, 2029; PROVIDING FOR MATTERS RELATING TO THE
+8 APPROPRIATIONS; PROVIDING FOR A TRANSFER OF FUNDS FROM THE GENERAL FUND TO THE
+9 LONG-RANGE INFORMATION TECHNOLOGY PROGRAM ACCOUNT; PROVIDING FOR THE
+10 ACQUISITION, IMPLEMENTATION, AND CONFIGURATION OF NEW INFORMATION TECHNOLOGY
+11 SYSTEMS; PROMOTING STATEWIDE NETWORKS EFFICIENCIES; PROVIDING DEFINITIONS;
+12 AMENDING SECTION 2, CHAPTER 665, LAWS OF 2025; AND PROVIDING AN EFFECTIVE DATE.”
+13
+14 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+15
+16 NEW SECTION. Section 1. Definitions. For the purposes of [this act], the following definitions apply:
+17 (1) "Chief information officer" has the SAME meaning AS provided in 2-17-506.
+18 (2) "INFORMATION TECHNOLOGY CAPITAL PROJECT" MEANS A GROUP OF INTERRELATED INFORMATION
+19 TECHNOLOGY ACTIVITIES THAT ARE PLANNED AND EXECUTED IN A STRUCTURED SEQUENCE TO CREATE A UNIQUE
+20 PRODUCT OR SERVICE.
+21 (3) "Information technology resource" has the SAME meaning AS provided in 2-17-506.
+22
+23
+24 (4) "LRITP" means the long-range information technology program account in the capital projects
+25 fund type.
+26
+27 NEW SECTION. Section 2. Appropriations and authorizations. (1) (a) All business application
+28 systems funded under this section must have a plan approved by the chief information officer for the system
+- 1 - LC 670
+
+70th Legislature 2027 LC 0670
+1 design, implementation, and security of the data associated with the system.
+2 (b) The security aspects of the plan must address but are not limited to the following:
+3 (i) the authentication and granting of system privileges;
+4 (ii) safeguards against unauthorized access to or disclosure of sensitive information; and
+5 (iii) consistent with state records retention policies, plans for the removal of sensitive data from the
+6 system when it is no longer needed.
+7 (c) It is the intent of this subsection (1) that specific consideration be given to the potential sharing
+8 of data with other state agencies in the design, definition, creation, storage, and security of the data.
+9 (2) Funds may not be released for a project until the chief information officer and the budget
+10 director approve the plans described in subsection (1) and review and approve results from requests for
+11 proposals or similar procurement procedures and contract documents.
+12 (3) The chief information officer and the budget director may JOINTLY require an agency to
+13 REJUSTIFY any project listed in subsection (5) that has not started by September 1, 2028.
+14 (4) A project THAT has not been initiated and for which funds have not been released under
+15 subsection (2) by December 31, 2028, must be reviewed by the next regular legislature to determine if the
+16 appropriation for the project should be withdrawn.
+17 (5) The following money is appropriated to the department of administration to be used only for
+18 listed information technology capital projects:
+19 Agency/Project LRITP State Federal Proprietary Total
+20 Special Special
+21 Revenue Revenue
+22 DEPARTMENT OF ADMINISTRATION (DOA)
+23 Projects include End-of-Life Switch Replacement, End-of-Life Router Replacement, Cybersecurity
+24 Enhancements (Zero Trust Remote Access Modernization and Cybersecurity Indicator Sharing Service for
+25 Active Defense), Enterprise Contact Center as a Service, Statewide Artificial Intelligence Platform, SITSD
+26 Primary Virtualization Environment Refresh, and Banking Division Database Upgrade. Combined costs for
+27 these projects are:
+28 11,676,959 2,000,000 13,676,959
+- 2 - LC 670
+
+70th Legislature 2027 LC 0670
+1 DEPARTMENT OF CORRECTIONS
+2 Projects include Correctional Facilities Video Surveillance Expansion and System Modernization,
+3 Integrated Communication and Control Center Modernization, Network Infrastructure and Connectivity
+4 Upgrades, Digital Documentation and Workflow System, Intelligent Access Control, RFID Tracking, Entry
+5 Security Modernization, and Radio System Modernization and Phased Replacement. Combined costs for these
+6 projects are:
+7 11,175,000 11,175,000
+8 OFFICE OF THE COMMISSIONER OF HIGHER EDUCATION
+9 The project is Montana State University Next-Generation Firewall Upgrade for Enhanced
+10 Cybersecurity.
+11 2,000,000 2,000,000
+12 HISTORICAL SOCIETY
+13 The project is Museum Systems Operations and Management. This project was previously authorized
+14 by the 69th Legislature to be funded with an appropriation from state special revenue. Pursuant to [section 4],
+15 that appropriation is void and the appropriation for the project is instead funded by LRITP funds as follows:
+16 938,103 938,103
+17 DEPARTMENT OF NATURAL RESOURCES and CONSERVATION
+18 Projects include AI-Enhanced Licensing and Permitting System, Financial Management System
+19 Modernization Phase 2, Conservation District Water Reservation System Enhancements, Fire Finance
+20 Processing System Phase II, and Cloud Hosting and Support. Combined costs for these projects are:
+21 1,812,000 1,812,000
+22 DEPARTMENT OF PUBLIC HEALTH and HUMAN SERVICES
+23 Projects include SNAP Eligibility Risk Assessment Solution, Enterprise Fraud, Waste, and Abuse
+24 Modernization, SNAP Intelligent Interview Assistant, Medicaid Third-Party Liability Modernization, Intelligent
+25 Eligibility Documentation Processing for SNAP, TANF, and Medicaid, and Grant Management System
+26 Modernization. Combined costs for these projects are:
+27 2,178,371 6,479,770 8,658,141
+28 DEPARTMENT OF REVENUE
+- 3 - LC 670
+
+70th Legislature 2027 LC 0670
+1 The project is Cloud-Based Computer-Assisted Mass Appraisal (CAMA) Software Implementation.
+2 14,362,000 14,362,000
+3 DEPARTMENT OF AGRICULTURE
+4 The project is Electronic Grain Grading System.
+5 105,000 105,000
+6 DEPARTMENT OF JUSTICE
+7 Projects include Criminal History and Justice Information Network Disaster Recovery, Fingerprint
+8 Background Check Processing and Results Automation, and Criminal Justice Data Conversion to Federal
+9 NIEM Standard. Combined costs for these projects are:
+10 2,760,000 2,760,000
+11 DEPARTMENT OF FISH, WILDLIFE, and PARKS
+12 The project is Outdoor Services Improvements for Montanans.
+13 6,400,000 6,400,000
+14 DEPARTMENT OF LABOR and INDUSTRY
+15 The project is Workforce Services in the Montana Unemployment Services Environment.
+16 5,000,000 5,000,000
+17 COMMISSIONER OF POLITICAL PRACTICES
+18 The project is New Campaign and Lobbying Reporting Systems.
+19 823,216 823,216
+20
+21 Section 3. Section 2, Chapter 665, Laws of 2025, is amended to read:
+22 The portion of section 2, Chapter 665, Laws of 2025, appropriating money to the historical society for
+23 the indicated information technology capital project is amended to read:
+24 "HISTORICAL SOCIETY
+25 The project is Museum Systems Operations and Management.
+26 947,500 947,500"
+27
+28 NEW SECTION. Section 4. Transfer of funds. The state treasurer shall transfer $45,070,649 from
+- 4 - LC 670
+
+70th Legislature 2027 LC 0670
+1 the general fund to the LRITP on an as-needed basis by June 30, 2029.
+2
+3 NEW SECTION. Section 5. Severability. If a part of [this act] is invalid, all valid parts that are
+4 severable from the invalid part remain in effect. If a part of [this act] is invalid in one or more of its applications,
+5 the part remains in effect in all valid applications that are severable from the invalid applications.
+6
+7 NEW SECTION. Section 6. Effective date. [This act] is effective July 1, 2027.
+8 - END -
+- 5 - LC 670
