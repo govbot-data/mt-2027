@@ -1,0 +1,582 @@
+Title: 
+Official Title: 
+Source: versions - LC1595.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1595.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING PROPERTY TAX LAWS TO PROVIDE A LOWER TAX
+5 RATE FOR CERTAIN ADDITIONAL RESIDENTIAL PROPERTY; PROVIDING ELIGIBILITY AND
+6 APPLICATION REQUIREMENTS; PROVIDING FOR AN APPEAL PROCESS; PROVIDING DEFINITIONS;
+7 PROVIDING RULEMAKING AUTHORITY; AMENDING SECTIONS 15-6-134, 15-6-402, 15-6-415, 15-6-418,
+8 15-7-102, 15-15-102, 15-15-103, 15-16-101, AND 15-17-125, MCA; AND PROVIDING AN APPLICABILITY
+9 DATE.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 NEW SECTION. Section 1. Additional residence reduced tax rate -- application -- limitations. (1)
+14 There is an additional residence reduced tax rate provided for in 15-6-134(3)(c) for an additional residence as
+15 provided in this section.
+16 (2) The owner of an additional residence may apply to the department to receive the additional
+17 residence reduced tax rate. To receive the additional residence reduced tax rate for the tax year in which the
+18 application is first made, the owner shall apply electronically through the department's website or by mail on a
+19 form prescribed by the department by March 1. Applications submitted by mail must be postmarked by March 1.
+20 Approved applications received electronically or postmarked after March 1 apply to the following tax year.
+21 (a) Following approval, the additional residence reduced tax rate remains effective until the end of
+22 the tax year in which any of the following events occur:
+23 (i) there is a change in ownership of the property;
+24 (ii) the property no longer meets the definition of an additional residence; or
+25 (iii) the owner applies for an additional residence reduced tax rate for a different additional
+26 residence.
+27 (b) If an additional residence reduced tax rate is terminated pursuant to 15-6-415 or subsection
+28 (2)(a) of this section, any remaining property taxes due for the year in which the additional residence reduced
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 tax rate is terminated must be based on the tax rate in effect on January 1 of the year in which the additional
+2 residence reduced tax rate was terminated.
+3 (c) An application for an additional residence reduced tax rate must be submitted on a form
+4 prescribed by the department and must contain:
+5 (i) a written declaration made under penalty of perjury that the applicant owns and maintains the
+6 improvements as an additional residence as defined in 15-6-402. The application must state the penalty
+7 provided for in 15-6-415.
+8 (ii) the geocode or other property identifier of the additional residence for which the applicant is
+9 requesting the additional residence reduced tax rate;
+10 (iii) the social security number of the applicant; and
+11 (iv) any other information required by the department that is relevant to the applicant's eligibility.
+12 (3) (a) Except as provided in subsection (3)(b), class four residential property owned by an entity is
+13 not eligible to receive the additional residence reduced tax rate.
+14 (b) The trustee of a grantor revocable trust may apply for an additional residence reduced tax rate
+15 for an additional residence on behalf of the trust if the dwelling meets the definition of an additional residence
+16 for the grantor.
+17 (4) The department shall notify the owner if the additional residence reduced tax rate is applied to
+18 the property or if the application is denied.
+19
+20 Section 2. Section 15-6-134, MCA, is amended to read:
+21 "15-6-134. Class four property -- description -- taxable percentage -- definitions. (1) Class four
+22 property includes:
+23 (a) all land, except that specifically included in another class;
+24 (b) (i) all improvements, including single-family residences, trailers, manufactured homes, or
+25 mobile homes used as a residence, except those specifically included in another class;
+26 (ii) appurtenant improvements to the residences, including the parcels of land upon which the
+27 residences are located and any leasehold improvements;
+28 (iii) vacant residential lots; and
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (iv) rental multifamily dwelling units.
+2 (c) all improvements on land that is eligible for valuation, assessment, and taxation as agricultural
+3 land under 15-7-202;
+4 (d) 1 acre of real property beneath residential improvements on land described in 15-6-133(1)(c)
+5 and 1 acre of real property beneath an improvement used as a residence on land eligible for valuation,
+6 assessment, and taxation as forest land under 15-6-143. The 1 acre must be valued at market value.
+7 (e) real property beneath commercial improvements and as much of the surrounding land that is
+8 reasonably required to support the commercial improvements on land described in 15-6-133(1)(c) and real
+9 property beneath commercial improvements and as much of the surrounding land that is reasonably required to
+10 support the commercial improvements on land eligible for valuation, assessment, and taxation as forest land
+11 under 15-6-143. The land must be valued at market value.
+12 (f) all commercial and industrial property, as defined in 15-1-101, and including:
+13 (i) all commercial and industrial property that is used or owned by an individual, a business, a
+14 trade, a corporation, a limited liability company, or a partnership and that is used primarily for the production of
+15 income;
+16 (ii) all golf courses, including land and improvements actually and necessarily used for that
+17 purpose, that consist of at least nine holes and not less than 700 lineal yards;
+18 (iii) commercial buildings and parcels of land upon which the buildings are situated;
+19 (iv) shooting ranges that are not exempt from property taxes under 15-6-201 and are operated by
+20 an entity that is a nonprofit corporation exempt from taxation under 26 U.S.C. 501(c)(3) or 501(c)(4) of the
+21 Internal Revenue Code, as amended, and incorporated or admitted under a certificate of authority under the
+22 Montana Nonprofit Corporation Act as provided in Title 35, chapter 2; and
+23 (v) vacant commercial lots.
+24 (2) If a property includes both residential and commercial uses, the property is classified and
+25 appraised as follows:
+26 (a) the land use with the highest percentage of total value is the use that is assigned to the
+27 property; and
+28 (b) the improvements are apportioned according to the use of the improvements.
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (3) Subject to 15-24-1402, 15-24-1501, and 15-24-1502, class four property is taxed as follows:
+2 (a) Except as provided in subsections (3)(b) and (3)(c) through (3)(d), class four residential
+3 property described in subsections (1)(a) through (1)(d) of this section is taxed at 1.9% of market value.
+4 (b) (i) The tax rate for class four residential property described in subsections (1)(a), (1)(b)(i),
+5 (1)(b)(ii), and (1)(d) of this section that qualifies for the homestead reduced tax rate provided for in 15-6-405 or
+6 the rental property reduced tax rate provided for in 15-6-411 is:
+7 (A) 0.76% for the market value that is less than or equal to the median residential value;
+8 (B) 0.9% for the market value that is greater than the median residential value and less than 2
+9 times the median residential value;
+10 (C) 1.1% for the market value that is 2 times the median residential value or greater and less than
+11 4 times the median residential value; and
+12 (D) 1.9% for the market value that is 4 times the median residential value or greater.
+13 (ii) The tax rate for a rental multifamily dwelling unit described in subsection (1)(b)(iv) that qualifies
+14 for the rental property reduced tax rate is 1.1%.
+15 (c) The tax rate for class four residential property described in subsections (1)(a), (1)(b)(i),
+16 (1)(b)(ii), and (1)(b)(iii) that qualifies for the additional residence reduced tax rate is:
+17 (i) 0.76% for the market value that is less than $500,000; and
+18 (ii) 1.9% for the market value that is $500,000 or greater.
+19 (c) (d) The tax rate for property described in subsection (1)(c) that does not qualify for the homestead
+20 reduced tax rate or the rental property reduced tax rate is 1.35%.
+21 (d) (e) The tax rate for commercial and industrial property described in subsections (1)(e) and (1)(f),
+22 except property described in subsections (1)(f)(ii) [and (1)(f)(iv)], is:
+23 (i) for the market value less than 6 times the median commercial and industrial value, 1.5%; and
+24 (ii) for the market value 6 times the median commercial and industrial value or greater, 1.9%.
+25 (e) (f) Property described in subsections (1)(f)(ii) and (1)(f)(iv) is taxed at one-half the tax rate
+26 established in subsection (3)(d) (3)(e).
+27 (4) The department shall calculate the median residential value and median commercial and
+28 industrial value every 2 years as part of the periodic reappraisal provided for in 15-7-111.
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (5) The department shall adjust the market value in subsection (3)(c) after each reappraisal cycle
+2 provided for in 15-7-111 using an inflation index based on the change in appraised value of a median value
+3 residential dwelling.
+4 (5) (6) As used in this section, the following definitions apply:
+5 (a) "Median commercial and industrial value" means the median value of class four commercial
+6 and industrial property located in the state of Montana rounded to the nearest thousand dollars.
+7 (b) "Median residential value" means the median value of a single-family residence located in the
+8 state of Montana rounded to the nearest thousand dollars.
+9 (c) (i) "Shooting range" means buildings, improvements, and appurtenant land of up to 150 acres
+10 that is reasonably necessary to provide a safe and suitable place for people to discharge firearms.
+11 (ii) The term does not include a residence, the 1 acre beneath a residence, improvements or land
+12 used for a commercial business, or any improvements that are not integral to providing a safe and suitable
+13 place for people to discharge firearms."
+14
+15 Section 3. Section 15-6-402, MCA, is amended to read:
+16 "15-6-402. Definitions. As used in this part and 15-6-134, the following definitions apply:
+17 (1) "Additional residence" means class four residential property:
+18 (a) that is a single-family dwelling unit, unit of a multiple-unit dwelling, trailer, manufactured home,
+19 or mobile home and the parcel on which the additional residence improvements are located but not including
+20 any contiguous or adjacent parcels;
+21 (b) that is not a principal residence or a long-term rental;
+22 (c) that is not rented for any period of time;
+23 (d) that is the only residence for which the owner claims the additional residence reduced tax rate
+24 for that year; and
+25 (e) for which the owner made payment of the assessed Montana property taxes.
+26 (2) "Additional residence reduced tax rate" means the tax rate provided for in 15-6-134(3)(c).
+27 (1) (3) "Homestead reduced tax rate" means the tax rate provided for in 15-6-134(3)(b)(i).
+28 (2) (4) "Long-term rental" means class four residential property:
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (a) that is a single-family dwelling unit, unit of a multiple-unit dwelling, trailer, manufactured home,
+2 or mobile home and the parcel on which the long-term rental improvements are located but not including any
+3 contiguous or adjacent parcels;
+4 (b) that an owner can demonstrate was:
+5 (i) rented for periods of 28 days or more for at least 7 months in each tax year for which the rental
+6 property reduced tax rate is claimed; or
+7 (ii) vacant for not more than 5 months to complete documented property repairs;
+8 (c) that is occupied by tenants who use the dwelling as a residence during the year in which the
+9 reduced tax rate is claimed; and
+10 (d) for which the owner is current on payment of the assessed Montana property taxes when
+11 claiming the reduced tax rate.
+12 (3) (5) "Owner" includes a purchaser under contract for deed as defined in 70-20-115, a grantor of a
+13 trust indenture as defined in 71-1-303, and the trustee of a grantor trust that is revocable as defined in 72-38-
+14 103.
+15 (4) (6) (a) "Principal residence" means class four residential property:
+16 (i) that is a single-family dwelling unit, unit of a multiple-unit dwelling, trailer, manufactured home,
+17 or mobile home and the parcel on which the principal residence improvements are located but not including any
+18 contiguous or adjacent parcels;
+19 (ii) in which an owner can demonstrate the owner owned and lived for at least 7 months of the
+20 year for which the homestead reduced tax rate for a principal residence is claimed;
+21 (iii) that is the only residence for which the owner claims the homestead reduced tax rate for that
+22 year; and
+23 (iv) for which the owner made payment of the assessed Montana property taxes.
+24 (b) An owner who cannot meet the requirements of subsection (4)(a)(ii) (6)(a)(ii) because the
+25 owner's principal residence changed during the tax year to another principal residence may still qualify for the
+26 homestead reduced tax rate if the owner paid the Montana property taxes while residing in each principal
+27 residence for a total of at least 7 consecutive months for each tax year.
+28 (5) (7) "Rental property reduced tax rate" means the tax rate provided for in 15-6-134(3)(b).
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (6) (8) "Tax year 2026" means the period from January 1, 2026, through December 31, 2026."
+2
+3 Section 4. Section 15-6-415, MCA, is amended to read:
+4 "15-6-415. Homestead and rental property reducedReduced tax rates -- improper approval --
+5 penalty for false or fraudulent application. (1) Except as provided in subsection (2), if the department
+6 determines that an application for a homestead reduced tax rate, or a rental property reduced tax rate, or an
+7 additional residence reduced tax rate was improperly approved or that the property no longer qualifies for the
+8 reduced rate, the department shall revise the assessment for each year the homestead reduced tax rate, or the
+9 rental property reduced tax rate, or the additional residence reduced tax rate was improperly granted subject to
+10 the assessment revision procedure established in 15-8-601.
+11 (2) A person who files a false or fraudulent application for a homestead reduced tax rate provided
+12 for in 15-6-405, or for a rental property reduced tax rate provided for in 15-6-411, or for an additional residence
+13 reduced tax rate provided for in [section 1] is subject to criminal prosecution under the provisions of 45-7-202.
+14 (3) (a) If a person is determined to have filed a false or fraudulent application, the department shall
+15 revise the assessment of the property subject to the assessment revision procedure established in this section
+16 and 15-8-601 and assess a penalty as provided in this subsection (3). The penalty is equal to three times the
+17 base penalty amount calculated under subsection (3)(b) plus interest at the rate provided in 15-16-102
+18 calculated from the original due date of the taxes, until paid.
+19 (b) The base penalty amount is equal to the property tax due for each year the homestead
+20 reduced tax rate, or the rental property reduced tax rate, or the additional residence reduced tax rate was
+21 improperly received, determined using the tax rate provided for in 15-6-134(3)(a), the appraised value, and the
+22 mill levies in effect for the year, less the actual property taxes paid in the year.
+23 (c) The revised assessment and penalty must be assessed against a person who filed a false or
+24 fraudulent application even if the person no longer owns the property.
+25 (4) If the person who filed a false or fraudulent application no longer owns the property associated
+26 with the false or fraudulent application, the penalty plus interest provided for in subsection (3) may be recovered
+27 as any other tax owed the state. If the penalty plus interest becomes due and owing, the department may issue
+28 a warrant for distraint as provided in Title 15, chapter 1, part 7.
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (5) Except as provided in subsection (4), if the department determines that a false or fraudulent
+2 application was made, the department shall send the revised assessment with the additional penalty amount as
+3 determined under subsection (3) to the county treasurer in the county where the property is located.
+4 (6) The county treasurer shall distribute property taxes, penalty, and interest collected under this
+5 section proportionally to the affected taxing jurisdictions.
+6 (7) A revised assessment made under this section must be made within 10 years after the end of
+7 the calendar year in which the original application was made."
+8
+9 Section 5. Section 15-6-418, MCA, is amended to read:
+10 "15-6-418. Appeal or denial of reduced tax rate. (1) (a) If the department denies an application for a
+11 homestead reduced tax rate, or a rental property reduced tax rate, or an additional residence reduced tax rate,
+12 the owner may request an informal review of the denial by submitting an objection on written or electronic forms
+13 provided by the department for that purpose in a manner prescribed by the department. The objection must be
+14 made no later than 30 days after the date of the denial notification sent pursuant to 15-6-405(4) or 15-6-411(6).
+15 (b) The property owner may request that the department consider extenuating circumstances to
+16 grant an application for the homestead reduced tax rate, or the rental property reduced tax rate, or the
+17 additional residence reduced tax rate. Extenuating circumstances include but are not limited to extraordinary,
+18 unusual, or infrequent events that are material in nature and of a character different from the typical or
+19 customary, and that are not expected to recur.
+20 (c) After the informal review, the department shall determine the correct status of the homestead
+21 reduced tax rate, or the rental property reduced tax rate, or the additional residence reduced tax rate and notify
+22 the taxpayer of its determination by mail or electronically. In the notification, the department shall state its
+23 reasons for accepting or denying the application.
+24 (2) If a property owner is aggrieved by the determination made by the department after the review
+25 provided for in subsection (1), the property owner has the right to first appeal to the county tax appeal board
+26 and then to the Montana tax appeal board, whose findings are final subject to the right of review in the courts.
+27 An appeal to the county tax appeal board, pursuant to 15-15-102, must be filed within 30 days from the date on
+28 the notice of the department's determination. If the county tax appeal board or the Montana tax appeal board
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 determines that the homestead reduced tax rate, or the rental property reduced tax rate, or the additional
+2 residence reduced tax rate should apply, the department shall adjust the taxable value of the property in
+3 accordance with the board's order."
+4
+5 Section 6. Section 15-7-102, MCA, is amended to read:
+6 "15-7-102. Notice of classification, market value, and taxable value to owners -- appeals. (1) (a)
+7 Except as provided in 15-7-138, the department shall mail or provide electronically to each owner or purchaser
+8 under contract for deed a notice that includes the land classification, market value, and taxable value of the
+9 land and improvements owned or being purchased. A notice must be mailed or, with property owner consent,
+10 provided electronically to the owner only if one or more of the following changes pertaining to the land or
+11 improvements have been made since the last notice:
+12 (i) change in ownership;
+13 (ii) change in classification;
+14 (iii) change in valuation; or
+15 (iv) addition or subtraction of personal property affixed to the land.
+16 (b) The notice must include the following for the taxpayer's informational and informal classification
+17 and appraisal review purposes:
+18 (i) a notice of the availability of all the property tax assistance programs available to property
+19 taxpayers, including the intangible land value assistance program provided for in 15-6-240, the property tax
+20 assistance programs provided for in Title 15, chapter 6, part 3, the homestead reduced tax rate provided for in
+21 15-6-405, the rental property reduced tax rate provided for in 15-6-411, the additional residence reduced tax
+22 rate provided for in [section 1], the state property tax assistance provided for in 15-6-701, and the residential
+23 property tax credit for the elderly provided for in 15-30-2337 through 15-30-2341;
+24 (ii) the total amount of mills levied against the property in the prior year;
+25 (iii) the market value for the prior reappraisal cycle;
+26 (iv) if the market value has increased by more than 10%, an explanation for the increase in
+27 valuation;
+28 (v) a statement that the notice is not a tax bill; and
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (vi) a taxpayer option to request an informal classification and appraisal review by checking a box
+2 on the notice and returning it to the department.
+3 (c) When the department uses an appraisal method that values land and improvements as a unit,
+4 including the sales comparison approach for residential condominiums or the income approach for commercial
+5 property, the notice must contain a combined appraised value of land and improvements.
+6 (d) Any misinformation provided in the information required by subsection (1)(b) does not affect the
+7 validity of the notice and may not be used as a basis for a challenge of the legality of the notice.
+8 (2) (a) Except as provided in subsection (2)(c), the department shall assign each classification and
+9 appraisal to the correct owner or purchaser under contract for deed and mail or provide electronically the notice
+10 in written or electronic form, adopted by the department, containing sufficient information in a comprehensible
+11 manner designed to fully inform the taxpayer as to the classification and appraisal of the property and of
+12 changes over the prior tax year.
+13 (b) The notice must advise the taxpayer that in order to be eligible for a refund of taxes from an
+14 appeal of the classification or appraisal, the taxpayer is required to pay the taxes under protest as provided in
+15 15-1-402.
+16 (c) The department is not required to mail or provide electronically the notice to a new owner or
+17 purchaser under contract for deed unless the department has received the realty transfer certificate from the
+18 clerk and recorder as provided in 15-7-304 and has processed the certificate before the notices required by
+19 subsection (2)(a) are mailed or provided electronically. The department shall notify the county tax appeal board
+20 of the date of the mailing or the date when the taxpayer is informed the information is available electronically.
+21 (3) (a) If the owner of any land and improvements is dissatisfied with the appraisal as it reflects the
+22 market value of the property as determined by the department or with the classification of the land or
+23 improvements, the owner may request an informal classification and appraisal review by submitting an
+24 objection on written or electronic forms provided by the department for that purpose or by checking a box on the
+25 notice and returning it to the department in a manner prescribed by the department.
+26 (i) For property other than class three property described in 15-6-133, class four property
+27 described in 15-6-134, class ten property described in 15-6-143, and centrally assessed property described in
+28 15-23-101, the objection must be submitted within 30 days from the date on the notice.
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (ii) For class three property described in 15-6-133, class four property described in 15-6-134, and
+2 class ten property described in 15-6-143, the objection may be made only once each valuation cycle. An
+3 objection must be made in writing or by checking a box on the notice within 30 days from the date on the
+4 classification and appraisal notice for a reduction in the appraised value to be considered for both years of the
+5 2-year valuation cycle. An objection made more than 30 days from the date of the classification and appraisal
+6 notice will be applicable only for the second year of the 2-year valuation cycle. For an objection to apply to the
+7 second year of the valuation cycle, the taxpayer shall make the objection in writing or by checking a box on the
+8 notice no later than June 1 of the second year of the valuation cycle or, if a classification and appraisal notice is
+9 received in the second year of the valuation cycle, within 30 days from the date on the notice.
+10 (iii) For centrally assessed property described in 15-23-101(2)(a), the objection must be submitted
+11 within 20 days from the date on the notice. A taxpayer may submit an objection up to 10 days after this deadline
+12 on request to the department.
+13 (iv) (A) For centrally assessed property described in 15-23-101(2)(b) and (2)(c), an objection to the
+14 valuation or classification may be made only once each valuation cycle. An objection must be made in writing
+15 within the time period specified in subsection (3)(a)(iii) for a reduction in the appraised value to be considered
+16 for both years of the 2-year valuation cycle. An objection made after the deadline specified in subsection
+17 (3)(a)(iii) will be applicable only for the second year of the 2-year valuation cycle. For an objection to apply to
+18 the second year of the valuation cycle, the taxpayer shall make the objection in writing no later than June 1 of
+19 the second year of the valuation cycle or, if a classification and appraisal notice is received in the second year
+20 of the valuation cycle, within the time period specified in subsection (3)(a)(iii).
+21 (B) If a property owner has exhausted the right to object to a valuation, as provided for in
+22 subsection (3)(a)(iv)(A), the property owner may ask the department to consider extenuating circumstances to
+23 adjust the value of property described in 15-23-101(2)(b) or (2)(c). Occurrences that may result in an
+24 adjustment to the value include but are not limited to extraordinary, unusual, or infrequent events that are
+25 material in nature and of a character different from the typical or customary business operations, that are not
+26 expected to recur frequently, and that are not normally considered in the evaluation of the operating results of a
+27 business, including bankruptcies, acquisitions, sales of assets, or mergers.
+28 (b) If the objection relates to residential or commercial property and the objector agrees to the
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 confidentiality requirements, the department shall provide to the objector, by posted mail or electronically, within
+2 8 weeks of submission of the objection, the following information:
+3 (i) the methodology and sources of data used by the department in the valuation of the property;
+4 and
+5 (ii) if the department uses a blend of evaluations developed from various sources, the reasons that
+6 the methodology was used.
+7 (c) At the request of the objector or a representative of the objector, and only if the objector or
+8 representative signs a written or electronic confidentiality agreement, the department shall provide in written or
+9 electronic form:
+10 (i) comparable sales data used by the department to value the property;
+11 (ii) sales data used by the department to value residential property in the property taxpayer's
+12 market model area; and
+13 (iii) if the cost approach was used by the department to value residential property, the
+14 documentation required in 15-8-111(3) regarding why the comparable sales approach was not reliable.
+15 (d) For properties valued using the income approach as one approximation of market value, notice
+16 must be provided that the taxpayer will be given a form to acknowledge confidentiality requirements for the
+17 receipt of all aggregate model output that the department used in the valuation model for the property.
+18 (e) The review must be conducted informally and is not subject to the contested case procedures
+19 of the Montana Administrative Procedure Act. As a part of the review, the department may consider the actual
+20 selling price of the property and other relevant information presented by the taxpayer in support of the
+21 taxpayer's opinion as to the market value of the property. The department shall consider an independent
+22 appraisal provided by the taxpayer if the appraisal meets standards set by the Montana board of real estate
+23 appraisers and the appraisal was completed within 6 months of the valuation date pursuant to 15-8-201. If the
+24 department does not use the appraisal provided by the taxpayer in conducting the appeal, the department shall
+25 provide to the taxpayer the reason for not using the appraisal. The department shall give reasonable notice to
+26 the taxpayer of the time and place of the review.
+27 (f) After the review, the department shall determine the correct appraisal and classification of the
+28 land or improvements and notify the taxpayer of its determination by mail or electronically. The department may
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 not determine an appraised value that is higher than the value that was the subject of the objection unless the
+2 reason for an increase was the result of a physical change in the property or caused by an error in the
+3 description of the property or data available for the property that is kept by the department and used for
+4 calculating the appraised value. In the notification, the department shall state its reasons for revising the
+5 classification or appraisal. When the proper appraisal and classification have been determined, the land must
+6 be classified and the improvements appraised in the manner ordered by the department.
+7 (4) Whether a review as provided in subsection (3) is held or not, the department may not adjust
+8 an appraisal or classification upon the taxpayer's objection unless:
+9 (a) the taxpayer has submitted an objection on written or electronic forms provided by the
+10 department or by checking a box on the notice; and
+11 (b) the department has provided to the objector by mail or electronically its stated reason in writing
+12 for making the adjustment.
+13 (5) A taxpayer's written objection or objection made by checking a box on the notice and
+14 supplemental information provided by a taxpayer that elects to check a box on the notice to a classification or
+15 appraisal and the department's notification to the taxpayer of its determination and the reason for that
+16 determination are public records. The department shall make the records available for inspection during regular
+17 office hours.
+18 (6) Except as provided in 15-2-302 and 15-23-102, if a property owner feels aggrieved by the
+19 classification or appraisal made by the department after the review provided for in subsection (3), the property
+20 owner has the right to first appeal to the county tax appeal board and then to the Montana tax appeal board,
+21 whose findings are final subject to the right of review in the courts. The appeal to the county tax appeal board,
+22 pursuant to 15-15-102, must be filed within 30 days from the date on the notice of the department's
+23 determination. A county tax appeal board or the Montana tax appeal board may consider the actual selling price
+24 of the property, independent appraisals of the property, negative property features that differentiate the subject
+25 property from the department's comparable sales, and other relevant information presented by the taxpayer as
+26 evidence of the market value of the property. If the county tax appeal board or the Montana tax appeal board
+27 determines that an adjustment should be made, the department shall adjust the base value of the property in
+28 accordance with the board's order."
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1
+2 Section 7. Section 15-15-102, MCA, is amended to read:
+3 "15-15-102. Application for reduction in valuation -- reduced tax rate -- certification as primary
+4 residence. (1) The county tax appeal board may not reduce the valuation of property or review eligibility for the
+5 homestead reduced tax rate provided for in 15-6-405, or the rental property reduced tax rate provided for in 15-
+6 6-411, or the additional residence reduced tax rate provided for in [section 1], or review eligibility as a primary
+7 residence under 15-6-703 unless either the taxpayer or the taxpayer's agent makes and files a written
+8 application with the county tax appeal board.
+9 (2) The application may be obtained at the local appraisal office or from the county tax appeal
+10 board. The completed application must be submitted to the county clerk and recorder. The date of receipt is the
+11 date stamped on the appeal form by the county clerk and recorder upon receipt of the form. The county tax
+12 appeal board is responsible for obtaining the applications from the county clerk and recorder.
+13 (3) One application may be submitted during each valuation cycle. The application must be
+14 submitted within the time periods provided for in 15-6-418, 15-6-705, or 15-7-102(3)(a).
+15 (4) A taxpayer who receives an informal review by the department of revenue as provided in 15-6-
+16 418, 15-6-705, or 15-7-102(3)(a)(i) and (3)(a)(ii) may appeal the decision of the department of revenue to the
+17 county tax appeal board as provided in 15-6-705(2) and 15-7-102(6). The taxpayer may not file a subsequent
+18 application for the same property with the county tax appeal board during the same valuation cycle.
+19 (5) If the department's determination after review is not made in time to allow the county tax appeal
+20 board to review the matter during the current tax year, the appeal must be reviewed during the next tax year,
+21 but the decision by the county tax appeal board is effective for the year in which the request for review was filed
+22 with the department. The application must state the post-office address of the applicant, specifically describe
+23 the property involved, and state the facts upon which it is claimed the reduction should be made or the property
+24 should be certified as a primary residence."
+25
+26 Section 8. Section 15-15-103, MCA, is amended to read:
+27 "15-15-103. Examination of applicant -- failure to hear application. (1) Before the county tax
+28 appeal board grants any application or makes any reduction applied for, it shall examine on oath the person or
+- 14 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 agent making the application with regard to the value of the property of the person or eligibility for the
+2 homestead reduced tax rate provided for in 15-6-405, or the rental property reduced tax rate provided for in 15-
+3 6-411, or the additional residence reduced tax rate provided for in [section 1], or eligibility as a primary
+4 residence pursuant to 15-6-703. A reduction may not be made or a property certified as a primary residence
+5 unless the applicant makes an application, as provided in 15-15-102, and attends the county board hearing. An
+6 appeal of the county board's decision may not be made to the Montana tax appeal board unless the person or
+7 the person's agent has exhausted the remedies available through the county board. In order to exhaust the
+8 remedies, the person or the person's agent shall attend the county board hearing. On written request by the
+9 person or the person's agent and on the written concurrence of the department, the county board may waive
+10 the requirement that the person or the person's agent attend the hearing. The testimony of all witnesses at the
+11 hearing and the deliberation of the county tax appeal board in rendering a decision must be electronically
+12 recorded and preserved for 1 year. If the decision of the county board is appealed, the record of the
+13 proceedings, including the electronic recording of all testimony and the deliberation of the county tax appeal
+14 board, must be forwarded, together with all exhibits, to the Montana board. The date of the hearing, the
+15 proceedings before the county board, and the decision must be entered upon the minutes of the county board,
+16 and the county board shall notify the applicant of its decision by mail within 3 days. A copy of the minutes of the
+17 county board must be transmitted to the Montana board no later than 3 days after the county board holds its
+18 final hearing of the year.
+19 (2) (a) Except as provided in 15-15-201, if a county board refuses or fails to hear a taxpayer's
+20 timely application for a reduction in valuation of property, eligibility for a reduced tax rate, or eligibility as a
+21 primary residence, the taxpayer's application is considered to be granted on the day following the county
+22 board's final meeting for that year. The department shall enter the appraisal, classification, tax rate, or eligibility
+23 as a primary residence sought in the application in the property tax record. An application is not automatically
+24 granted for the following appeals:
+25 (i) those listed in 15-2-302(1); and
+26 (ii) if a taxpayer's appeal from the department's determination of classification or appraisal made
+27 pursuant to 15-7-102 was not received in time, as provided for in 15-15-102, to be considered by the county
+28 board during its current session.
+- 15 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (b) The county board shall provide written notification of each application that was automatically
+2 granted pursuant to subsection (2)(a) to the department, the Montana board, and any affected municipal
+3 corporation. The notice must include the name of the taxpayer and a description of the subject property.
+4 (3) The county tax appeal board shall consider an independent appraisal provided by the taxpayer
+5 if the appraisal meets standards set by the Montana board of real estate appraisers and the appraisal was
+6 conducted within 6 months of the valuation date. If the county tax appeal board does not use the appraisal
+7 provided by the taxpayer in conducting the appeal, the county board shall provide to the taxpayer the reason for
+8 not using the appraisal."
+9
+10 Section 9. Section 15-16-101, MCA, is amended to read:
+11 "15-16-101. Treasurer to publish notice -- manner of publication. (1) Within 10 days after the
+12 receipt of the property tax record, the county treasurer shall publish a notice specifying:
+13 (a) that one-half of all taxes levied and assessed will be due and payable before 5 p.m. on the next
+14 November 30 or within 30 days after the notice is postmarked and that unless paid prior to that time the amount
+15 then due will be delinquent and will draw interest at the rate of 5/6 of 1% a month from the time of delinquency
+16 until paid and 2% will be added to the delinquent taxes as a penalty;
+17 (b) that one-half of all taxes levied and assessed will be due and payable on or before 5 p.m. on
+18 the next May 31 and that unless paid prior to that time the taxes will be delinquent and will draw interest at the
+19 rate of 5/6 of 1% a month from the time of delinquency until paid and 2% will be added to the delinquent taxes
+20 as a penalty; and
+21 (c) the time and place at which payment of taxes may be made.
+22 (2) (a) The county treasurer shall send to the last-known address of each taxpayer a written notice,
+23 postage prepaid, showing the amount of taxes and assessments due for the current year and the amount due
+24 and delinquent for other years. The written notice must include:
+25 (i) the taxable value of the property;
+26 (ii) the total mill levy applied to that taxable value;
+27 (iii) itemized city services and special improvement district assessments collected by the county;
+28 (iv) the number of the school district in which the property is located;
+- 16 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 (v) the amount of the total tax due itemized by mill levy that is levied as city tax, county tax, state
+2 tax, school district tax, and other tax and, for a primary residence, the total amount of state property tax
+3 assistance received under 15-6-701;
+4 (vi) an indication of which mill levies are voted levies, including voted levies to impose a new mill
+5 levy, to increase a mill levy that is required to be submitted to the electors, or to exceed the mill levy limit
+6 provided for in 15-10-420;
+7 (vii) except as provided in subsection (2)(c), an itemization of the taxes due for each mill levy and a
+8 comparison to the amount due for each mill levy in the prior year; and
+9 (viii) a notice of the availability of all the property tax assistance programs available to property
+10 taxpayers, including the intangible land value assistance program provided for in 15-6-240, the property tax
+11 assistance programs under Title 15, chapter 6, part 3, the homestead reduced tax rate provided for in 15-6-405,
+12 the rental property reduced tax rate provided for in 15-6-411, the additional residence reduced tax rate provided
+13 for in [section 1], the state property tax assistance provided for in 15-6-701, and the residential property tax
+14 credit for the elderly under 15-30-2337 through 15-30-2341.
+15 (b) If a tax lien is attached to the property, the notice must also include, in a manner calculated to
+16 draw attention, a statement that a tax lien is attached to the property, that failure to respond will result in loss of
+17 property, and that the taxpayer may contact the county treasurer for complete information.
+18 (c) The information required in subsection (2)(a)(vii) may be posted on the county treasurer's
+19 website instead of being included on the written notice.
+20 (3) The municipality shall, upon request of the county treasurer, provide the information to be
+21 included under subsection (2)(a)(iii) ready for mailing.
+22 (4) The notice in every case must be given as provided in 7-1-2121. Failure to publish or post
+23 notices does not relieve the taxpayer from any tax liability. Any failure to give notice of the tax due for the
+24 current year or of delinquent tax will not affect the legality of the tax.
+25 (5) If the department revises an assessment that results in an additional tax of $5 or less, an
+26 additional tax is not owed and a new tax bill does not need to be prepared."
+27
+28 Section 10. Section 15-17-125, MCA, is amended to read:
+- 17 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 "15-17-125. Attachment of tax lien and preparation of tax lien certificate. (1) (a) The county
+2 treasurer shall attach a tax lien no later than the first working day in August to properties on which the taxes are
+3 delinquent and for which proper notification was given as provided in 15-17-122 and subsection (4) of this
+4 section. Upon attachment of a tax lien, the county is the possessor of the tax lien unless the tax lien is assigned
+5 pursuant to 15-17-323.
+6 (b) The county treasurer may not attach a tax lien to a property on which taxes are delinquent but
+7 for which proper notice was not given.
+8 (2) After attaching a tax lien, the county treasurer shall prepare a tax lien certificate that must
+9 contain:
+10 (a) the date on which the property taxes became delinquent;
+11 (b) the date on which a property tax lien was attached to the property;
+12 (c) the name and address of record of the person to whom the taxes were assessed;
+13 (d) a description of the property on which the taxes were assessed;
+14 (e) a separate listing of the amount of the delinquent taxes, penalties, interest, and costs;
+15 (f) a statement that the tax lien certificate represents a lien on the property that may lead to the
+16 issuance of a tax deed for the property;
+17 (g) a statement specifying the date on which the county or an assignee will be entitled to a tax
+18 deed; and
+19 (h) an identification number corresponding to the tax lien certificate.
+20 (3) The tax lien certificate must be signed by the county treasurer. A copy of the tax lien certificate
+21 must be filed by the treasurer in the office of the county clerk. A copy of the tax lien certificate must also be
+22 mailed to the person to whom the taxes were assessed, at the address of record, together with a notice that the
+23 person may contact the county treasurer for further information on property tax liens.
+24 (4) Prior to attaching a tax lien to the property, the county treasurer shall send notice of the
+25 pending attachment of a tax lien to the person to whom the property was assessed. The notice must include the
+26 information listed in subsection (2), state that the tax lien may be assigned to a third party, and provide notice of
+27 the availability of all the property tax assistance programs available to property taxpayers, including the
+28 property tax assistance programs under Title 15, chapter 6, part 3, the homestead reduced tax rate provided for
+- 18 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1595.1
+1 in 15-6-405, the rental property reduced tax rate provided for in 15-6-411, the additional residence reduced tax
+2 rate provided for in [section 1], the state property tax assistance provided for in 15-6-701, and the residential
+3 property tax credit for the elderly under 15-30-2337 through 15-30-2341. The notice must have been mailed at
+4 least 2 weeks prior to the date on which the county treasurer attaches the tax lien.
+5 (5) The county treasurer shall file the tax lien certificate with the county clerk and recorder."
+6
+7 NEW SECTION. Section 11. Codification instruction. [Section 1] is intended to be codified as an
+8 integral part of Title 15, chapter 6, part 4, and the provisions of Title 15, chapter 6, part 4, apply to [section 1].
+9
+10 NEW SECTION. Section 12. Applicability. [This act] applies to property tax years beginning after
+11 December 31, 2027.
+12 - END -
+- 19 - Authorized Print Version – ****

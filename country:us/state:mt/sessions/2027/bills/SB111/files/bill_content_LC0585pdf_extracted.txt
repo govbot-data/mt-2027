@@ -1,0 +1,212 @@
+Title: 
+Official Title: 
+Source: versions - LC0585.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0585
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE DEPARTMENT OF LIVESTOCK
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS RELATED TO THE PRODUCTION
+6 AND DISTRIBUTION OF EGGS INTENDED FOR HUMAN CONSUMPTION; PROVIDING DEFINITIONS;
+7 ESTABLISHING SCOPE AND APPLICABILITY; ESTABLISHING DEPARTMENT OF LIVESTOCK DUTIES;
+8 PROVIDING RULEMAKING AUTHORITY; ESTABLISHING LICENSING REQUIREMENTS; CREATING
+9 RECORDKEEPING REQUIREMENTS; ESTABLISHING PROHIBITED ACTS; PROVIDING PENALTIES;
+10 AMENDING SECTION 30-16-301, MCA; REPEALING SECTIONS 81-20-201, 81-20-202, 81-20-203, 81-20-
+11 204, 81-20-205, 81-20-206, 81-20-207, 81-20-208, AND 81-20-209, MCA; AND PROVIDING AN EFFECTIVE
+12 DATE.”
+13
+14 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+15
+16 NEW SECTION. Section 1. Definitions. As used in [sections 1 through 10], unless the context
+17 requires otherwise, the following definitions apply:
+18 (1) "Consumer" means a person who purchases eggs and does not resell them in an unaltered
+19 form.
+20 (2) "Dealer" means a person who sells or offers for sale eggs to nonconsumers.
+21 (3) "Egg" means the egg of a domesticated chicken intended for sale in the shell to consumers for
+22 human consumption. This term does not include egg products not in the shell.
+23 (4) "Grader" means an individual who meets the requirements of [section 4], candles eggs to
+24 determine the eggs' conformity with standards and classifications for quality, and determines grade pursuant to
+25 rules established by the department.
+26 (5) "Producer" means a person who owns 3,001 or more domesticated chickens and sells or offers
+27 for sale eggs laid by the person's own domesticated chickens directly to consumers.
+28 (6) "Retailer" means a person who is not a producer and who sells or offers for sale eggs
+- 1 - LC 585
+
+70th Legislature 2027 LC 0585
+1 exclusively to consumers.
+2
+3
+4 NEW SECTION. Section 2. Applicability of part. [Sections 1 through 10] do not apply to a person or
+5 the eggs sold by a person who:
+6 (1) owns 3,000 or fewer chickens;
+7 (2) sells or offers for sale eggs laid by the person's own domesticated chickens directly to
+8 consumers; and
+9 (3) sells or offers for sale eggs laid by the person's own domesticated chickens directly to
+10 consumers and in containers that each bear a label stating: "These eggs are ungraded and were packaged in a
+11 facility that has not been inspected by the Montana Department of Livestock."
+12
+13 NEW SECTION. Section 3. Department duties -- rulemaking authority. (1) (a) Except as provided
+14 in subsection (1)(b), the department shall administer and enforce the requirements of [sections 1 through 10].
+15 (b) Nothing in [sections 1 through 10] may be construed to abrogate the authority of the
+16 department of public health and human services over retailers and the sale of eggs at retail.
+17 (2) The department may adopt rules concerning licensing, storage, transport, labeling, inspection,
+18 grading, weight class, and quality standards for eggs produced in this state. Rules adopted by the department
+19 must follow the grade, weight class, and quality standards adopted by the United States department of
+20 agriculture for shell eggs intended for human consumption.
+21
+22 NEW SECTION. Section 4. Licensing requirements -- license renewals -- violations --
+23 remittance of fees. (1) It is unlawful for a dealer or producer to engage in the business of selling eggs or
+24 offering eggs for sale without first obtaining a license from the department for each location at which the
+25 business of selling eggs or offering eggs for sale is conducted following an inspection by the department to
+26 ensure the facility meets the requirements of [section 5].
+27 (2) It is unlawful for a grader to engage in the business of candling eggs for the purpose of
+28 determining the eggs' conformity with standards and classifications for quality without first:
+- 2 - LC 585
+
+70th Legislature 2027 LC 0585
+1 (a) passing an examination required by the department; and
+2 (b) obtaining a license from the department for each location at which the business of candling
+3 eggs is conducted following an inspection by the department to ensure the place of grading meets the
+4 requirements of [section 5].
+5 (3) The licenses provided for in this section are nontransferable and expire on December 31 of
+6 each calendar year.
+7 (4) (a) Violation of this part or any rules adopted pursuant to this part are grounds for suspension,
+8 revocation, or denial of renewal of a license provided for in this section.
+9 (b) A licensee must be given notice and an opportunity for a hearing before the department
+10 refuses to renew, suspends, or revokes a license. The notice and opportunity for a hearing must be conducted
+11 as provided in Title 2, chapter 4, part 6.
+12 (c) If a license is suspended or revoked, the department may not lift the suspension or issue a new
+13 license to the person until the cause for discipline has been corrected as determined by the department.
+14 (5) The department shall establish license fees for licenses provided for in this section. All money
+15 collected for license fees under this section must be deposited in the state general fund.
+16
+17 NEW SECTION. Section 5. Sanitation and temperature requirements -- department inspection.
+18 (1) (a) A location where eggs are handled, stored, or both by a person licensed under [section 4] must be
+19 operated and maintained in a clean and sanitary condition in accordance with rules established by the
+20 department.
+21 (b) Eggs sold by a person licensed under [section 4] must be stored, transported, and displayed at
+22 an ambient temperature that does not exceed 45 degrees Fahrenheit.
+23 (2) For the purposes of licensing, the department is allowed entry during regular business hours
+24 into a packing facility, grading facility, warehouse, or transport vehicle where eggs intended for sale are stored
+25 and any place where eggs are sold or offered for sale to ensure compliance with [sections 1 through 10] and
+26 rules adopted pursuant to [sections 1 through 10].
+27
+28 NEW SECTION. Section 6. Labeling requirements. (1) Containers of eggs sold by a person
+- 3 - LC 585
+
+70th Legislature 2027 LC 0585
+1 licensed under [section 4] must be labeled at the time of packaging with:
+2 (a) the name and address of the person who packaged the eggs;
+3 (b) the date of grading or, if ungraded, the word "ungraded";
+4 (c) the grade and weight class or, if ungraded, the word "ungraded"; and
+5 (d) if intended for purchase by a consumer, all information required by applicable retail food
+6 requirements under Title 50.
+7 (2) Labeling required under this section must conform to size and lettering requirements
+8 established by the department and contain no incorrect, fraudulent, or misleading representations.
+9
+10 NEW SECTION. Section 7. Recordkeeping requirements. A dealer shall provide purchasers with
+11 an invoice at the time of delivery. The invoice must contain the following:
+12 (1) the name and address of the seller;
+13 (2) the name and address of the purchaser;
+14 (3) the date of delivery;
+15 (4) the quantity of eggs delivered;
+16 (5) the location where grading occurred or will occur if a retailer employs a licensed grader
+17 pursuant to [section 8]; and
+18 (6) the grade and size of eggs delivered.
+19
+20 NEW SECTION. Section 8. Prohibited acts -- sale of eggs deemed unfit for human consumption
+21 -- sale of ungraded eggs. (1) (a) It is unlawful in this state for a dealer or producer to sell or offer for sale eggs
+22 deemed unfit for human consumption.
+23 (b) An egg is deemed unfit for human consumption if:
+24 (i) it is putrid or rotten, also known as "addled" or "white rot";
+25 (ii) the yolk is fastened to the shell, also known as "adherent yolk";
+26 (iii) it has deteriorated to such an extent that the whole interior presents a blackened appearance,
+27 also known as "black rot";
+28 (iv) a spot of blood is adhering to the yolk, also known as "blood spot";
+- 4 - LC 585
+
+70th Legislature 2027 LC 0585
+1 (v) it has a general reddish appearance due to blood mixed through it and may show spots of
+2 blood floating in the white, also known as "bloody white";
+3 (vi) it has been subjected to incubation, whether natural or artificial, for more than 48 hours, also
+4 known as "incubated";
+5 (vii) it has a speck of foreign matter adhering to the yolk or floating in the white, also known as
+6 "meat spot";
+7 (viii) mold spores have formed within the egg, also known as "moldy";
+8 (ix) it is smashed or broken so that the contents are leaking; or
+9 (x) it is otherwise adulterated or unwholesome as defined pursuant to the Federal Food, Drug, and
+10 Cosmetic Act and rules promulgated under [sections 1 through 10].
+11 (2) (a) Except as provided in subsection (2)(b), it is unlawful in this state for a dealer or producer to
+12 sell or offer for sale an ungraded egg to consumers or retailers.
+13 (b) A dealer may sell or offer for sale an ungraded egg to a retailer who employes a licensed
+14 grader who shall ensure that the egg is candled and graded prior to being sold or offered for sale to consumers.
+15
+16 NEW SECTION. Section 9. Seizure -- condemnation. (1) The department and its authorized
+17 representatives are authorized and empowered to issue and enforce a written or printed "Stop-Sale" order to
+18 the nonconsumer owner or custodian of any eggs that are found to be in violation of any section of this part or
+19 rules adopted pursuant to this part. The order must prohibit the further sale of such eggs for 72 hours or until
+20 compliance has been accomplished, whichever comes first. The 72-hour period may be extended by court
+21 order as provided in subsection (2).
+22 (2) Any eggs found in the possession of a nonconsumer owner or custodian of the eggs and not in
+23 compliance with this part or rules adopted pursuant to this part are subject to seizure upon complaint of the
+24 department to the district court in which the eggs are located. The seizure may not be made until the
+25 nonconsumer owner or custodian of the eggs has been provided with written notice of an order as provided in
+26 subsection (1). In the event the court finds that the eggs do not comply with [sections 1 through 10] or the rules
+27 adopted pursuant to this part, it shall order the condemnation, and the eggs must be denatured, processed,
+28 destroyed, regraded, relabeled, or otherwise disposed of by the department by order of the court.
+- 5 - LC 585
+
+70th Legislature 2027 LC 0585
+1
+2 NEW SECTION. Section 10. Penalty -- remedy. (1) The department may apply for injunctive relief
+3 restraining a person from violating or continuing to violate any provisions of [sections 1 through 10] or rules
+4 adopted pursuant to [sections 1 through 10] notwithstanding the existence of other remedies provided in law.
+5 (2) A person who violates any of the provisions of [sections 1 through 10] is guilty of a
+6 misdemeanor and upon conviction shall be fined not less than $100 per violation but not more than $1,000 in
+7 the aggregate.
+8
+9 Section 11. Section 30-16-301, MCA, is amended to read:
+10 "30-16-301. Business registration and licensing plan -- administration. (1) The provisions of 16-
+11 11-120, 16-11-122, 30-12-203, 30-16-104, 50-50-201, 50-50-203, 50-50-205, 50-50-207, 50-50-214, 50-57-201
+12 through 50-57-206, 50-57-208, 80-7-106, 81-9-201, 81-20-201 [section 4], and 82-15-105 constitute a means of
+13 implementing a preliminary plan for streamlined registration and licensing procedures. Sections 16-11-120, 16-
+14 11-122, 30-12-203, 30-16-104, 50-50-201, 50-50-203, 50-50-205, 50-50-207, 50-50-214, 50-57-201 through
+15 50-57-206, 50-57-208, 80-7-106, 81-9-201, 81-20-201 [section 4], and 82-15-105 provide that certain licenses
+16 selected by the board of review must allow for:
+17 (a) an anniversary date for license renewal that is set by the board of review;
+18 (b) an electronic means of verifying the information required in the license application; and
+19 (c) payment of fees required for licensure by credit card, debit card, or other commercially
+20 acceptable means as provided in 15-1-231.
+21 (2) The department shall designate an employee in charge of administering the plan whose duties
+22 include those of executive secretary of the board of review."
+23
+24 NEW SECTION. Section 12. Repealer. The following sections of the Montana Code Annotated are
+25 repealed:
+26 81-20-201. Wholesale egg dealer's and egg grader's licenses -- exemptions -- fee.
+27 81-20-202. Remittance of fees.
+28 81-20-203. Candling eggs intended for human consumption -- candling defined.
+- 6 - LC 585
+
+70th Legislature 2027 LC 0585
+1 81-20-204. Certificate of candling or packing.
+2 81-20-205. Egg -- when defined as unfit for human food.
+3 81-20-206. Notice to purchaser of grade of eggs.
+4 81-20-207. Rules to be adopted by department of livestock.
+5 81-20-208. Penalties.
+6 81-20-209. Revocation of license.
+7
+8 NEW SECTION. Section 13. Codification instruction. [Sections 1 through 10] are intended to be
+9 codified as an integral part of Title 81, chapter 20, part 2, and the provisions of Title 81, chapter 20, part 2,
+10 apply to [sections 1 through 10].
+11
+12 NEW SECTION. Section 14. Effective date. [This act] is effective July 1, 2027.
+13 - END -
+- 7 - LC 585

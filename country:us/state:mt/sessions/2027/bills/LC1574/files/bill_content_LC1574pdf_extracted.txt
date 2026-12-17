@@ -1,0 +1,53 @@
+Title: 
+Official Title: 
+Source: versions - LC1574.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1574.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING ASSISTED LIVING FACILITY
+5 LICENSING; SETTING REQUIREMENTS FOR MEMORY CARE FACILITY ADVERTISEMENT; AND
+6 AMENDING SECTION 50-5-227, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 50-5-227, MCA, is amended to read:
+11 "50-5-227. Licensing assisted living facilities. (1) The department shall by rule adopt standards for
+12 licensing and operation of assisted living facilities to implement the provisions of 50-5-225 and 50-5-226.
+13 (2) The department may deny, suspend, or revoke the license of an assisted living facility if the
+14 department finds a demonstrated pattern of noncompliance with the employee background check requirements
+15 of 50-5-225.
+16 (3) The following licensing categories must be used by the department in adopting rules under
+17 subsection (1):
+18 (a) category A facility serving residents requiring the level of care as provided for in 50-5-226(2);
+19 (b) category B facility providing skilled nursing care or other skilled services to five or fewer
+20 residents who meet the requirements stated in 50-5-226(3);
+21 (c) category C facility providing services to residents with cognitive impairments requiring the level
+22 of care stated in 50-5-226(4); or
+23 (d) category D facility providing services to residents with mental disorders who may be a
+24 temporary harm to themselves or others and who require the level of care stated in 50-5-226(5).
+25 (4) A licensed assisted living facility may not advertise or represent itself as a memory care facility
+26 unless the facility:
+27 (a) holds a category C endorsement and operates a secured care unit;
+28 (b) has at least 50% of residents with cognitive impairment; and
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1574.1
+1 (c) requires all staff to complete an additional 4 hours of annual training on cognitive impairment in
+2 addition to the dementia training required for assisted living facility staff.
+3 (4) (5) (a) A single facility meeting the applicable requirements for a category A facility may
+4 additionally be licensed to provide category B or category C services with the approval of the department.
+5 (b) If a single facility meeting the applicable requirements as provided in subsection (4)(a) (5)(a)
+6 further seeks to be licensed as a category D facility, the facility shall provide documentation that indicates the
+7 facility can keep all residents safe.
+8 (5) (6) The department may by rule establish license fees, inspection fees, and fees for patient
+9 screening. Fees must be reasonably related to service costs."
+10 - END -
+- 2 - Authorized Print Version – ****
