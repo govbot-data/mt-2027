@@ -7,7 +7,8 @@
     "bill"
   ],
   "subject": [
-    "Professions and Occupations  Generally"
+    "Professions and Occupations  Generally",
+    "Rule Making"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -25,6 +26,36 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-02T01:27:14Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-15T17:06:19+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T13:09:32Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-15T17:50:51+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T13:09:32Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Input/Proofing",
+      "date": "2026-12-15T20:23:01+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T13:09:32Z"
       }
     }
   ],
@@ -50,7 +81,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-02T01:27:14Z",
+    "logs_latest_update": "2026-12-17T13:09:32Z",
     "text_extraction_latest_update": "2026-12-12T22:17:43.368658Z",
     "text_extraction_from_logs_update": "2026-12-02T01:27:14Z"
   }

@@ -48,6 +48,16 @@
       "_processing": {
         "log_file_created": "2026-12-10T22:41:51Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Input/Proofing",
+      "date": "2026-12-15T22:53:06+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T13:09:32Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -72,7 +82,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T22:41:51Z",
+    "logs_latest_update": "2026-12-17T13:09:32Z",
     "text_extraction_latest_update": "2026-12-12T22:17:52.462614Z",
     "text_extraction_from_logs_update": "2026-12-10T22:41:51Z"
   }

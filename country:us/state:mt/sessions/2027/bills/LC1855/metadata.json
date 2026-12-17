@@ -1,12 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1855",
-  "title": "Revise local government laws",
+  "title": "Authorizing infrastructure development districts",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Cities and Towns",
+    "Counties",
     "Local Government"
   ],
   "abstracts": [],
@@ -25,6 +27,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-16T21:07:30+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T13:09:32Z"
       }
     }
   ],
@@ -50,7 +62,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-17T13:09:32Z",
     "text_extraction_latest_update": "2026-12-12T22:17:43.069540Z",
     "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
   }

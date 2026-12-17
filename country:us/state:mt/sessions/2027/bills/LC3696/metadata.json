@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC3696",
-  "title": "Generally revise property tax laws regarding long-term rentals",
+  "title": "Provide refund for long-term rental failure to claim reduced tax rate",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Appropriations",
     "Taxation",
     "Taxation--Property"
   ],

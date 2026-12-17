@@ -8,6 +8,7 @@
   ],
   "subject": [
     "Appropriations",
+    "Education - K-12",
     "State Finance"
   ],
   "abstracts": [],
@@ -26,6 +27,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-11T23:36:34Z"
+      }
+    },
+    {
+      "description": "(LC) Draft On Hold",
+      "date": "2026-12-16T17:17:42+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T13:09:33Z"
+      }
+    },
+    {
+      "description": "(LC) Draft On Hold",
+      "date": "2026-12-16T17:22:37+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T13:09:33Z"
       }
     }
   ],
@@ -51,7 +72,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T23:36:34Z",
+    "logs_latest_update": "2026-12-17T13:09:33Z",
     "text_extraction_latest_update": "2026-12-12T22:17:06.110533Z",
     "text_extraction_from_logs_update": "2026-12-11T23:36:34Z"
   }
