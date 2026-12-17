@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - LC2411.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2411.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING PENALTIES FOR DISORDERLY CONDUCT;
+5 INCREASING THE PENALTY FOR CREATING A HAZARDOUS OR PHYSICALLY OFFENSIVE CONDITION;
+6 AND AMENDING SECTION 45-8-101, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 45-8-101, MCA, is amended to read:
+11 "45-8-101. Disorderly conduct. (1) A person commits the offense of disorderly conduct if
+12 the person knowingly disturbs the peace by:
+13 (a) quarreling, challenging to fight, or fighting;
+14 (b) making loud or unusual noises;
+15 (c) using threatening, profane, or abusive language;
+16 (d) rendering vehicular or pedestrian traffic impassable;
+17 (e) rendering the free ingress or egress to public or private places impassable;
+18 (f) disturbing or disrupting any lawful assembly or public meeting;
+19 (g) transmitting a false report or warning of a fire or other catastrophe in a place where its
+20 occurrence would endanger human life;
+21 (h) creating a hazardous or physically offensive condition by any act that serves no legitimate
+22 purpose; or
+23 (i) transmitting a false report or warning of an impending explosion in a place where its occurrence
+24 would endanger human life.
+25 (2) Except as provided in subsection (3), a person convicted of the offense of disorderly conduct
+26 shall be fined an amount not to exceed $100 or be imprisoned in the county jail for a term not to exceed 10
+27 days, or both.
+28 (3) A person convicted of a violation of subsection (1)(h) or (1)(i) shall be fined an amount not to
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2411.1
+1 exceed $1,000 or be imprisoned in the county jail for a term not to exceed 1 year, or both."
+2 - END -
+- 2 - Authorized Print Version – ****

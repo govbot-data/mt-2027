@@ -1,0 +1,375 @@
+Title: 
+Official Title: 
+Source: versions - LC0437.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0437
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3 BY REQUEST OF THE DEPARTMENT OF ADMINISTRATION
+4
+5 A BILL FOR AN ACT ENTITLED: “AN ACT CREATING THE MONTANA CYBERSECURITY INFORMATION
+6 SHARING ACT; AUTHORIZING THE SHARING OF CYBERSECURITY THREAT INDICATORS, DEFENSIVE
+7 MEASURES, AND SECURITY INCIDENT INFORMATION FOR A CYBERSECURITY PURPOSE; PROVIDING
+8 THAT AUTHORIZED SHARING IS LAWFUL; PROVIDING IMMUNITY FROM CIVIL LIABILITY FOR
+9 AUTHORIZED SHARING; REQUIRING THE REMOVAL OF INDIVIDUALLY IDENTIFYING INFORMATION;
+10 PROVIDING FOR THE CONFIDENTIALITY OF PROTECTED CYBERSECURITY INFORMATION
+11 DISCLOSURE; PRESERVING PRIVILEGES AND TRADE SECRET PROTECTIONS; LIMITING THE
+12 DISCOVERY AND REGULATORY USE OF PROTECTED CYBERSECURITY INFORMATION; GRANTING
+13 AUTHORITY TO THE DEPARTMENT OF ADMINISTRATION; PROVIDING DEFINITIONS; AND PROVIDING
+14 AN IMMEDIATE EFFECTIVE DATE.”
+15
+16 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+17
+18 NEW SECTION. Section 1. Short title. [Sections 1 through 12] may be cited as the "Montana
+19 Cybersecurity Information Sharing Act".
+20
+21 NEW SECTION. Section 2. Legislative findings and purpose. (1) It is the policy of the state that:
+22 (a) the rapid exchange of cybersecurity threat indicators and defensive measures be encouraged
+23 rather than compelled, as a means of preventing and limiting the harm caused by a security incident;
+24 (b) the defense of information systems in this state be a cooperative effort of the state, its political
+25 subdivisions, and tribal governments, together with federal partners and private sector entities, rather than the
+26 separate concern of each entity;
+27 (c) individual privacy be protected by removing individually identifying information before sharing
+28 rather than by limiting the exchange of cybersecurity threat indicators and defensive measures;
+- 1 - LC 437
+
+70th Legislature 2027 LC 0437
+1 (d) the confidentiality of protected cybersecurity information be construed no more broadly than
+2 necessary to protect information systems;
+3 (e) the role of the state under [SECTIONS 1 THROUGH 12] is to authorize and protect the sharing of
+4 cybersecurity threat indicators and defensive measures rather than to require or administer it; and
+5 (f) the authority and protections for the sharing of cybersecurity threat indicators and defensive
+6 measures be established IN THE LAWS of this state.
+7 (2) The legislature finds that:
+8 (a) the information systems of the state, its political subdivisions, tribal governments, and operators
+9 of critical infrastructure in this state are subject to continuous attempted intrusion by criminal organizations and
+10 foreign adversaries;
+11 (b) the decision whether to share a cybersecurity threat indicator is frequently made during an
+12 active intrusion, and an entity that is uncertain whether sharing is lawful will delay or decline to share;
+13 (c) in the absence of [SECTIONS 1 THROUGH 12], an entity that has suffered a security incident,
+14 including an intrusion into its information system, risks that warning others about the incident will become the
+15 basis of a claim against the entity, including a claim by a person whose information was involved in the incident,
+16 and that risk discourages the warning;
+17 (d) existing state law does not authorize the sharing of cybersecurity threat indicators and
+18 defensive measures or protect an entity that shares them;
+19 (e) a cybersecurity threat indicator from which individually identifying information has been
+20 removed as required by [SECTIONS 1 THROUGH 12] describes the conduct, method, and infrastructure of an
+21 attacker and does not describe an identifiable individual;
+22 (f) no individual holds a privacy interest in a cybersecurity threat indicator from which individually
+23 identifying information has been removed as required by [SECTIONS 1 THROUGH 12];
+24 (g) public disclosure of protected cybersecurity information would identify for an attacker the
+25 specific vulnerabilities of public information systems, increase the risk of a successful attack on those systems,
+26 impair the integrity of government operations, and therefore harm rather than serve the public interest in the
+27 security and continuity of public services; and
+28
+- 2 - LC 437
+
+70th Legislature 2027 LC 0437
+1 (h) sharing conducted within the limits and conditions established by [SECTIONS 1 THROUGH 12] is
+2 conduct the legislature intends to be lawful, and [SECTIONS 1 THROUGH 12] DEFINE the lawfulness of that conduct.
+3 (3) The purpose of [SECTIONS 1 THROUGH 12] is to establish a durable framework under Montana
+4 law that authorizes and protects the voluntary sharing of cybersecurity threat indicators and defensive
+5 measures.
+6 (4) It is not a purpose of [SECTIONS 1 THROUGH 12] to limit the liability of AN entity for a failure to
+7 secure an information system or for harm caused by a security incident.
+8
+9 NEW SECTION. Section 3. Definitions. As used in [sections 1 through 12], unless the context
+10 clearly indicates otherwise, the following definitions apply:
+11 (1) "Cybersecurity purpose" means the purpose of protecting an information system, or information
+12 stored on, processed by, or transiting an information system, from a cybersecurity threat or a security
+13 vulnerability.
+14 (2) (a) "Cybersecurity threat" means an action on or through an information system that may result
+15 in an unauthorized effort to adversely affect the confidentiality, integrity, or availability of the information system
+16 or of information stored on, processed by, or transiting the information system.
+17 (b) The term does not include a violation of a consumer term of service or a consumer licensing
+18 agreement.
+19 (3) "Cybersecurity threat indicator" means information that is necessary to describe or identify:
+20 (a) malicious reconnaissance, including anomalous activity that appears to be transmitted for the
+21 purpose of gathering technical information related to a cybersecurity threat or a security vulnerability;
+22 (b) a method of defeating a security control or of exploiting a security vulnerability;
+23 (c) a security vulnerability, including anomalous activity that appears to indicate the existence of a
+24 security vulnerability;
+25 (d) a method of causing a user with legitimate access to an information system, or to information
+26 stored on, processed by, or transiting an information system, into unwittingly enabling the defeat of a security
+27 control or the exploitation of a security vulnerability;
+28 (e) the means by which an attacker communicates with or directs malicious activity on an
+- 3 - LC 437
+
+70th Legislature 2027 LC 0437
+1 information system, including a domain name or network address used for that purpose;
+2 (f) the actual or potential harm caused by a security incident, including a description of the
+3 categories of information exfiltrated as a result of the security incident;
+4 (g) any other attribute of the conduct, method, or infrastructure of a cybersecurity threat; or
+5 (h) any combination of the information described in this subsection (3).
+6 (4) (a) "Defensive measure" means an action, device, procedure, signature, technique, or other
+7 measure applied to an information system, or to information stored on, processed by, or transiting an
+8 information system, that detects, prevents, or mitigates a known or suspected cybersecurity threat or security
+9 vulnerability.
+10 (b) The term does not include a measure that destroys, renders unusable, provides unauthorized
+11 access to, or substantially harms an information system or information, unless the information system or
+12 information is:
+13 (i) owned or operated by the entity applying the measure; or
+14 (ii) owned or operated by another entity that has provided written authorization for the application
+15 of the measure to that information system or information.
+16 (5) "Department" means the department of administration established in 2-15-1001.
+17 (6) (a) "Individually identifying information" means one or more data elements that, alone or in
+18 combination with each other or with other information being shared, identify a specific individual or reasonably
+19 may be used to identify a specific individual.
+20 (b) Data elements that may constitute individually identifying information include:
+21 (i) a name, username, or other account identifier;
+22 (ii) a physical address, electronic mail address, or telephone number;
+23 (iii) a social security number, driver's license or identification number, taxpayer identification
+24 number, or financial account number;
+25 (iv) a date of birth, photograph or image, or medical or disability information;
+26 (v) a network address, device identifier, or other identifier assigned to an individual or to
+27 equipment used by an individual; and
+28 (vi) information concerning an individual's employment, school, position, or work location.
+- 4 - LC 437
+
+70th Legislature 2027 LC 0437
+1 (c) The term does not include information that is publicly available.
+2 (7) "Information system" means a discrete set of information resources organized for the collection,
+3 processing, maintenance, use, sharing, dissemination, or disposition of information, including an industrial
+4 control system, an operational technology system, and a building control system.
+5 (8) "Political subdivision" has the same meaning as provided in 2-9-101.
+6 (9) "Private entity" means an individual, corporation, partnership, limited liability company,
+7 association, cooperative, tribal enterprise, nonprofit organization, or other nongovernment organization,
+8 including an operator of critical infrastructure.
+9 (10) "Protected cybersecurity information" means information, if the information is shared or
+10 received under [sections 1 through 12] or is created by or for a public entity, of the following types of records:
+11 (a) a cybersecurity threat indicator or a defensive measure;
+12 (b) a report, notification, or other communication concerning a security incident that actually or
+13 potentially jeopardizes the confidentiality, integrity, or availability of an information system or of information
+14 stored on, processed by, or transiting an information system;
+15 (c) a security vulnerability assessment, penetration test result, security audit result, security risk
+16 assessment, or security log;
+17 (d) a network diagram, system configuration, security control specification, access credential,
+18 encryption key, or security plan; and
+19 (e) any other record, to the extent the record would reveal information described in subsections
+20 (10)(a) through (10)(d).
+21 (11) "Public entity" means a governmental entity, as defined in 2-9-101, or a tribal government.
+22 (12) "Security control" means a management, operational, or technical safeguard used to protect an
+23 information system or information stored on, processed by, or transiting an information system.
+24 (13) "Security incident" has the same meaning as provided in 2-6-1501.
+25 (14) "Security vulnerability" means an attribute of computing hardware, software, firmware, or a
+26 process, including the absence of a security control, if the attribute could allow or contribute to the defeat of a
+27 security control or to a security incident.
+28 (15) "Share" means to provide, disclose, transmit, or exchange, by any means.
+- 5 - LC 437
+
+70th Legislature 2027 LC 0437
+1 (16) "Tribal government" has the same meaning as provided in 2-15-141.
+2
+3 NEW SECTION. Section 4. Authorization to share cybersecurity threat indicators, defensive
+4 measures, and security incident information. (1) A public entity or a private entity may share a cybersecurity
+5 threat indicator, a defensive measure, or information concerning a security incident for a cybersecurity purpose
+6 with:
+7 (a) the department;
+8 (b) a public entity;
+9 (c) a private entity;
+10 (d) an information sharing and analysis center or information sharing and analysis organization,
+11 including the Montana information security advisory council and the multi-state information sharing and analysis
+12 center;
+13 (e) a federal entity; and
+14 (f) a government of another state or a territorial or local government of another jurisdiction.
+15 (2) A public entity or a private entity may receive a cybersecurity threat indicator, a defensive
+16 measure, or information concerning a security incident from any entity described in subsection (1).
+17 (3) A public entity or a private entity that receives a cybersecurity threat indicator, a defensive
+18 measure, or information concerning a security incident under [sections 1 through 12] may use, retain, and
+19 further share the information for a cybersecurity purpose with an entity described in subsection (1), subject to
+20 any lawful restriction placed on the information by the sharing entity.
+21 (4) Sharing under this section is voluntary. [Sections 1 through 12] do not require a public entity or
+22 a private entity to share a cybersecurity threat indicator, a defensive measure, or information concerning a
+23 security incident and do not create a duty to act on information received.
+24
+25 NEW SECTION. Section 5. Effect of authorized sharing. (1) Sharing, receiving, or using a
+26 cybersecurity threat indicator, a defensive measure, or information concerning a security incident in accordance
+27 with [sections 1 through 12] is lawful.
+28 (2) Sharing, receiving, or using a cybersecurity threat indicator, a defensive measure, or
+- 6 - LC 437
+
+70th Legislature 2027 LC 0437
+1 information concerning a security incident in accordance with [sections 1 through 12] does not constitute:
+2 (a) a breach of a duty of confidentiality arising under a statute, a rule, a contract, or the common
+3 law;
+4 (b) an invasion of privacy;
+5 (c) a disclosure or misappropriation of a trade secret; or
+6 (d) a violation of a state statute or rule governing confidentiality, security, or disclosure of
+7 information.
+8 (3) Sharing, receiving, or using a cybersecurity threat indicator, a defensive measure, or
+9 information concerning a security incident in accordance with [sections 1 through 12] is not a wrongful act and
+10 does not constitute negligence, breach of duty, or other tortious conduct.
+11 (4) Sharing, receiving, or using a cybersecurity threat indicator, a defensive measure, or
+12 information concerning a security incident in accordance with [sections 1 through 12] does not give rise to a
+13 cause of action under state law.
+14 (5) The protections provided by this section apply only if the entity has complied in good faith with
+15 the requirement of [sections 1 through 12] to remove individually identifying information.
+16 (6) This section does not limit liability for:
+17 (a) a failure to secure an information system;
+18 (b) harm caused by a security incident; or
+19 (c) a failure to provide notification of a breach of the security of a data system as required by 2-6-
+20 1503 or 30-14-1704.
+21
+22 NEW SECTION. Section 6. Department authority -- designation of information. (1) The
+23 department may:
+24 (a) establish and maintain one or more secure and confidential channels through which a public
+25 entity or a private entity may share information under [sections 1 through 12];
+26 (b) publish the method by which information shared through a channel established under
+27 subsection (1)(a) is to be designated as protected cybersecurity information;
+28 (c) analyze information received and share cybersecurity threat indicators and defensive measures
+- 7 - LC 437
+
+70th Legislature 2027 LC 0437
+1 with public entities and private entities that may be affected by the cybersecurity threat; and
+2 (d) coordinate with the Montana information security advisory council and federal cybersecurity
+3 partners.
+4 (2) Information shared through a channel established under subsection (1)(a) and designated in
+5 accordance with a method published under subsection (1)(b) is presumed to be protected cybersecurity
+6 information.
+7 (3) The absence of a channel under subsection (1)(a), a failure to use a channel established under
+8 subsection (1)(a), or a failure to designate information in accordance with a method published under subsection
+9 (1)(b) does not by itself deprive information of the protections of [sections 1 through 12] if the information
+10 otherwise meets the definition of protected cybersecurity information.
+11 (4) The department may enter into an agreement with another public entity, a private entity, or a
+12 federal entity to carry out [sections 1 through 12].
+13
+14 NEW SECTION. Section 7. Removal of individually identifying information required. (1) Before
+15 sharing a cybersecurity threat indicator, a defensive measure, or information concerning a security incident
+16 under [sections 1 through 12], an entity shall:
+17 (a) review the information to identify individually identifying information; and
+18 (b) remove or render unidentifiable any individually identifying information that is not necessary to
+19 describe or identify a cybersecurity threat or a security vulnerability.
+20 (2) An entity satisfies the requirements of subsection (1) if the entity uses a technical capability that
+21 is configured to securely identify and remove or render unidentifiable individually identifying information and that
+22 the entity reasonably believes to be effective for that purpose.
+23 (3) An entity that receives a cybersecurity threat indicator, a defensive measure, or information
+24 concerning a security incident containing individually identifying information shall, promptly after identifying it,
+25 securely remove or render unidentifiable any individually identifying information that is not necessary to
+26 describe or identify a cybersecurity threat or a security vulnerability.
+27
+28 NEW SECTION. Section 8. Immunity from civil liability -- private entities. (1) A private entity is
+- 8 - LC 437
+
+70th Legislature 2027 LC 0437
+1 not liable in a civil action for:
+2 (a) sharing a cybersecurity threat indicator, a defensive measure, or information concerning a
+3 security incident in accordance with [sections 1 through 12];
+4 (b) receiving a cybersecurity threat indicator, a defensive measure, or information concerning a
+5 security incident in accordance with [sections 1 through 12]; or
+6 (c) a decision not to act, or a delay in acting, on a cybersecurity threat indicator, a defensive
+7 measure, or information concerning a security incident received under [sections 1 through 12].
+8 (2) The immunity provided by subsection (1) does not apply to conduct that constitutes gross
+9 negligence or willful or wanton misconduct.
+10 (3) The immunity provided by subsection (1) does not limit liability for a failure to secure an
+11 information system, for harm caused by a security incident, or for a failure to provide notification of a breach of
+12 the security of a data system.
+13 (4) This section does not create a private right of action.
+14
+15 NEW SECTION. Section 9. Immunity from civil liability -- public officers, employees, and
+16 agents. (1) An officer, employee, or agent of a public entity acting within the course and scope of the person's
+17 duties is not liable in a civil action for:
+18 (a) sharing a cybersecurity threat indicator, a defensive measure, or information concerning a
+19 security incident in accordance with [sections 1 through 12];
+20 (b) receiving a cybersecurity threat indicator, a defensive measure, or information concerning a
+21 security incident in accordance with [sections 1 through 12]; or
+22 (c) a decision not to act, or a delay in acting, on a cybersecurity threat indicator, a defensive
+23 measure, or information concerning a security incident received under [sections 1 through 12].
+24 (2) The immunity provided by subsection (1) does not apply to conduct that constitutes gross
+25 negligence or willful or wanton misconduct.
+26 (3) The immunity provided by subsection (1) does not limit liability for a failure to secure an
+27 information system, for harm caused by a security incident, or for a failure to provide notification of a breach of
+28 the security of a data system.
+- 9 - LC 437
+
+70th Legislature 2027 LC 0437
+1 (4) This section does not create a private right of action.
+2
+3 NEW SECTION. Section 10. Confidentiality -- exemption from public disclosure. (1) Protected
+4 cybersecurity information in the custody of a public entity is confidential information and is exempt from public
+5 inspection, examination, and copying.
+6 (2) A public entity having custody of protected cybersecurity information shall withhold the
+7 information from public inspection, examination, and copying, and may not disclose the information except as
+8 provided in subsection (5).
+9 (3) If a court determines that subsection (1) or (2) may not be applied to a category of information
+10 without an individualized determination, a public entity having custody of the information shall withhold
+11 protected cybersecurity information if, on the facts of the particular case, disclosure of the information would:
+12 (a) reveal a security vulnerability of an information system;
+13 (b) reveal a security control, or the configuration or effectiveness of a security control, protecting
+14 an information system; or
+15 (c) otherwise increase the risk of a security incident affecting an information system.
+16 (4) This section does not exempt from disclosure a record that would otherwise be subject to
+17 disclosure solely because the record is created, stored, processed, or transmitted by means of an information
+18 system.
+19 (5) Protected cybersecurity information may be disclosed to:
+20 (a) an entity authorized to receive the information under [sections 1 through 12], for a cybersecurity
+21 purpose;
+22 (b) the legislative auditor, in the performance of postaudit duties;
+23 (c) a law enforcement agency, for the investigation or prosecution of an offense involving an
+24 information system;
+25 (d) a court, under seal and subject to a protective order, when the information is necessary to the
+26 resolution of a matter before the court;
+27 (e) a person with the written consent of the entity that provided the information; or
+28 (f) legal counsel, an insurer, or a contractor of the public entity having custody, in the performance
+- 10 - LC 437
+
+70th Legislature 2027 LC 0437
+1 of services for that entity.
+2 (6) Disclosure authorized by subsection (5) does not make protected cybersecurity information
+3 available for public inspection, examination, or copying and does not waive an exemption or protection provided
+4 by [sections 1 through 12].
+5 (7) This section does not affect a duty to provide notification of a breach of the security of a data
+6 system under 2-6-1503 or 30-14-1704.
+7
+8 NEW SECTION. Section 11. Privilege and proprietary protections preserved -- limitation on
+9 discovery and regulatory use. (1) Sharing information under [sections 1 through 12] does not waive:
+10 (a) the attorney-client privilege;
+11 (b) the protection afforded work product;
+12 (c) trade secret status under Title 30, chapter 14, part 4; or
+13 (d) any other privilege or protection provided by law.
+14 (2) Protected cybersecurity information is not discoverable in a civil or criminal action and is not
+15 subject to subpoena, except:
+16 (a) disclosure to a law enforcement agency for the investigation or prosecution of an offense
+17 involving an information system; or
+18 (b) disclosure to a court under seal and subject to a protective order.
+19 (3) A public entity may not use protected cybersecurity information provided to it under [sections 1
+20 through 12] as the sole basis for a regulatory or enforcement action against the entity that provided the
+21 information.
+22 (4) Subsection (3) does not limit the authority of a public entity to use information lawfully obtained
+23 from a source independent of [sections 1 through 12].
+24
+25 NEW SECTION. Section 12. Construction. (1) [Sections 1 through 12] do not:
+26 (a) create a duty to share information or a standard of care based on the availability of information
+27 or on a requirement of [sections 1 through 12];
+28 (b) limit or modify an existing contractual or statutory obligation to report a security incident or to
+- 11 - LC 437
+
+70th Legislature 2027 LC 0437
+1 provide notification of a breach of the security of a data system;
+2 (c) authorize a public entity to conduct surveillance for a purpose other than a cybersecurity
+3 purpose; or
+4 (d) authorize the sharing of information that is protected from disclosure by federal law, except to
+5 the extent federal law permits the sharing.
+6 (2) If a provision of [sections 1 through 12] conflicts with a federal law that provides greater
+7 protection for the sharing of a cybersecurity threat indicator, a defensive measure, or information concerning a
+8 security incident, the federal law controls.
+9 (3) The authority and protections provided by [sections 1 through 12] do not depend on federal
+10 law.
+11
+12 NEW SECTION. Section 13. Codification instruction. [Sections 1 through 12] are intended to be
+13 codified as an integral part of Title 2, chapter 17, part 5, and the provisions of Title 2, chapter 17, part 5, apply
+14 to [sections 1 through 12].
+15
+16 NEW SECTION. Section 14. Severability. If a part of [this act] is invalid, all valid parts that are
+17 severable from the invalid part remain in effect. If a part of [this act] is invalid in one or more of its applications,
+18 the part remains in effect in all valid applications that are severable from the invalid applications.
+19
+20 NEW SECTION. Section 15. Effective date. [This act] is effective on passage and approval.
+21 - END -
+- 12 - LC 437

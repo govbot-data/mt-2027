@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - LC3698.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC3698.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING THE DEFINITION OF "IMMEDIATE FAMILY" IN THE
+5 MONTANA SUBDIVISION AND PLATTING ACT TO INCLUDE SIBLINGS; AND AMENDING SECTION 76-3-
+6 103, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 76-3-103, MCA, is amended to read:
+11 "76-3-103. Definitions. As used in this chapter, unless the context or subject matter clearly requires
+12 otherwise, the following definitions apply:
+13 (1) "Certificate of survey" means a drawing of a field survey prepared by a registered surveyor for
+14 the purpose of disclosing facts pertaining to boundary locations.
+15 (2) "Cluster development" means a subdivision with lots clustered in a group of five or more lots
+16 that is designed to concentrate building sites on smaller lots in order to reduce capital and maintenance costs
+17 for infrastructure through the use of concentrated public services and utilities, while allowing other lands to
+18 remain undeveloped.
+19 (3) "Dedication" means the deliberate appropriation of land by an owner for any general and public
+20 use, reserving to the landowner no rights that are incompatible with the full exercise and enjoyment of the
+21 public use to which the property has been devoted.
+22 (4) "Division of land" means the segregation of one or more parcels of land from a larger tract held
+23 in single or undivided ownership by transferring or contracting to transfer title to a portion of the tract or properly
+24 filing a certificate of survey or subdivision plat establishing the identity of the segregated parcels pursuant to
+25 this chapter. The conveyance of a tract of record or an entire parcel of land that was created by a previous
+26 division of land is not a division of land.
+27 (5) "Eligible county water and/or sewer district" means a county water district, a county sewer
+28 district, or a county water and sewer district that:
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC3698.1
+1 (a) is incorporated under 7-13-2203;
+2 (b) is operated in compliance with Title 75, chapters 5 and 6; and
+3 (c) employs or retains a professional engineer.
+4 (6) "Examining land surveyor" means a registered land surveyor appointed by the governing body
+5 to review surveys and plats submitted for filing.
+6 (7) "Final plat" means the final drawing of the subdivision and dedication required by this chapter
+7 to be prepared for filing for record with the county clerk and recorder and containing all elements and
+8 requirements set forth in this chapter and in regulations adopted pursuant to this chapter.
+9 (8) "Governing body" means a board of county commissioners or the governing authority of a city
+10 or town organized pursuant to law.
+11 (9) "Homeowners' association" means an association of all the owners of real property within a
+12 geographic area defined by physical boundaries that:
+13 (a) is formally governed by a declaration of covenants, bylaws, or both;
+14 (b) may be authorized to impose assessments that, if unpaid, may become a lien on a member's
+15 real property; and
+16 (c) may enact or enforce rules concerning the operation of the community or subdivision.
+17 (10) "Immediate family" means a spouse, children by blood or adoption, a sibling by blood or
+18 adoption, and parents.
+19 (11) "Minor subdivision" means a subdivision that creates five or fewer lots from a tract of record.
+20 (12) "Phased development" means a subdivision application and preliminary plat that at the time of
+21 submission consists of independently platted development phases that are scheduled for review on a schedule
+22 proposed by the subdivider.
+23 (13) "Planned unit development" means a land development project consisting of residential
+24 clusters, industrial parks, shopping centers, or office building parks that compose a planned mixture of land
+25 uses built in a prearranged relationship to each other and having open space and community facilities in
+26 common ownership or use.
+27 (14) "Plat" means a graphical representation of a subdivision showing the division of land into lots,
+28 parcels, blocks, streets, alleys, and other divisions and dedications.
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC3698.1
+1 (15) "Preliminary plat" means a neat and scaled drawing of a proposed subdivision showing the
+2 layout of streets, alleys, lots, blocks, and other elements of a subdivision that furnish a basis for review by a
+3 governing body.
+4 (16) "Public utility" has the meaning provided in 69-3-101, except that for the purposes of this
+5 chapter, the term includes county or consolidated city and county water or sewer districts as provided for in Title
+6 7, chapter 13, parts 22 and 23, and municipal sewer or water systems and municipal water supply systems
+7 established by the governing body of a municipality pursuant to Title 7, chapter 13, parts 42, 43, and 44.
+8 (17) "Subdivider" means a person who causes land to be subdivided or who proposes a subdivision
+9 of land.
+10 (18) "Subdivision" means a division of land or land so divided that it creates one or more parcels
+11 containing less than 160 acres that cannot be described as a one-quarter aliquot part of a United States
+12 government section, exclusive of public roadways, in order that the title to the parcels may be sold or otherwise
+13 transferred and includes any resubdivision and a condominium.
+14 (19) (a) "Tract of record" means an individual parcel of land, irrespective of ownership, that can be
+15 identified by legal description, independent of any other parcel of land, using documents on file in the records of
+16 the county clerk and recorder's office.
+17 (b) Each individual tract of record continues to be an individual parcel of land unless the owner of
+18 the parcel has joined it with other contiguous parcels by filing with the county clerk and recorder:
+19 (i) an instrument of conveyance in which the aggregated parcels have been assigned a legal
+20 description that describes the resulting single parcel and in which the owner expressly declares the owner's
+21 intention that the tracts be merged; or
+22 (ii) a certificate of survey or subdivision plat that shows that the boundaries of the original parcels
+23 have been expunged and depicts the boundaries of the larger aggregate parcel.
+24 (c) An instrument of conveyance does not merge parcels of land under subsection (19)(b)(i) unless
+25 the instrument states, "This instrument is intended to merge individual parcels of land to form the aggregate
+26 parcel(s) described in this instrument" or a similar statement, in addition to the legal description of the
+27 aggregate parcels, clearly expressing the owner's intent to effect a merger of parcels."
+28 - END -
+- 3 - Authorized Print Version – ****

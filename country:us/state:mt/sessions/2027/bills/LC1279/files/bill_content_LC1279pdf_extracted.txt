@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - LC1279.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1279.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROHIBITING THE USE OF UNMANNED AERIAL VEHICLES
+5 FOR SPEED MEASUREMENT OR SPEED ENFORCEMENT; AND AMENDING SECTION 61-8-702, MCA.”
+6
+7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+8
+9 Section 1. Section 61-8-702, MCA, is amended to read:
+10 "61-8-702. Use of radar -- evidence admissible -- use of unmanned aerial vehicles prohibited.
+11 (1) The speed of any motor vehicle may be measured by the use of radio microwaves or other electrical device,
+12 but not from an unmanned aerial vehicle. The results of such these measurements shall must be accepted as
+13 evidence of the speed of such the motor vehicle in any court or legal proceedings where the speed of the motor
+14 vehicle is at issue.
+15 (2) An unmanned aerial vehicle may not be used in any way for speed measurement or speed
+16 enforcement."
+17 - END -
+- 1 - Authorized Print Version – ****

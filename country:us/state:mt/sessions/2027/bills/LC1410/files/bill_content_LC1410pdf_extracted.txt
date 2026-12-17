@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - LC1410.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1410.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROVIDING THAT THE MONTANA HOUSING
+5 INFRASTRUCTURE REVOLVING LOAN FUND MAY BE USED TO SECURE FINANCING FOR
+6 RESIDENTIAL OWNERSHIP OF MOBILE HOME PARKS AND OTHER MULTIFAMILY HOUSING;
+7 AMENDING SECTION 17-6-805, MCA; AND PROVIDING AN EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 17-6-805, MCA, is amended to read:
+12 "17-6-805. Financing -- deed restrictions. (1) The board of investments may make loans from the
+13 account established in 17-6-801 to an eligible government unit as defined in 17-5-1604 or an applicant for
+14 residential development to cover the costs of demolition or expanding or extending water, wastewater, storm
+15 water, street, road, curb, gutter, and sidewalk infrastructure to serve new or rehabilitated residential
+16 development.
+17 (2) The board of investments may purchase up to 50% of a bond or other security issued in
+18 accordance with state law by an eligible government unit as defined in 17-5-1604 to cover all or a portion of
+19 costs of expanding or extending water, wastewater, storm water, street, road, curb, gutter, and sidewalk
+20 infrastructure to serve new or rehabilitated residential development at an interest rate to be determined by the
+21 board of investments as an investment of the account established in 17-6-801.
+22 (3) The board of investments shall:
+23 (a) establish the terms and conditions of the loan, including the interest rate of the loan, with a
+24 term not to exceed 20 years;
+25 (b) if an eligible government unit is the entity seeking a loan or issuing a bond or other security,
+26 require that the eligible government unit waive all impact fees for the developer or the amount of impact fees up
+27 to the amount of the loan or bond or other security, whichever amount is smaller;
+28 (c) if an applicant for residential development is the entity seeking a loan, require that the applicant
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1410.1
+1 pay all impact fees due to the local government or the amount of impact fees up to the amount of the loan,
+2 whichever amount is smaller; and
+3 (d) set policy requiring that housing built using infrastructure funded in part by a security pursuant
+4 to this section must provide for provisions to preserve long-term affordability of the housing that runs with the
+5 property for the term of the security.
+6 (4) The board of investments shall include the amounts loaned and the status of all loans in the
+7 report required in 17-5-1650.
+8 (5) The board of investments may use the account established in 17-6-801 to secure any portion
+9 of bonds in lieu of a pledge of the issuer's revolving fund.
+10 (6) The board of investments may use interest income from the fund make loans from the account
+11 established in 17-6-801 to finance residential ownership of mobile home parks or other multifamily housing."
+12
+13 NEW SECTION. Section 2. Effective date. [This act] is effective July 1, 2027.
+14 - END -
+- 2 - Authorized Print Version – ****
