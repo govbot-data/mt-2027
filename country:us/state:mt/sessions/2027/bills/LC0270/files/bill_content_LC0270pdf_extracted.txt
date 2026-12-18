@@ -1,0 +1,209 @@
+Title: 
+Official Title: 
+Source: versions - LC0270.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0270.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING CRIMINAL CASE PRELIMINARY
+5 PROCEDURES; CREATING DEADLINES FOR HOLDING A PRELIMINARY EXAMINATION; ELIMINATING
+6 LEAVE OF COURT AS A METHOD OF COMMENCING A CRIMINAL PROSECUTION; PROVIDING
+7 EXCEPTIONS; AMENDING SECTIONS 45-7-401, 46-6-211, 46-10-105, 46-10-203, 46-11-101, 46-11-201, 46-
+8 11-203, AND 46-15-322, MCA; AND PROVIDING AN APPLICABILITY DATE.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 Section 1. Section 45-7-401, MCA, is amended to read:
+13 "45-7-401. Official misconduct. (1) A public servant commits the offense of official misconduct when
+14 in an official capacity the public servant commits any of the following acts:
+15 (a) purposely or negligently fails to perform any mandatory duty as required by law or by a court of
+16 competent jurisdiction;
+17 (b) knowingly performs an act in an official capacity that the public servant knows is forbidden by
+18 law;
+19 (c) with the purpose to obtain a personal advantage or an advantage for another, performs an act
+20 in excess of the public servant's lawful authority;
+21 (d) solicits or knowingly accepts for the performance of any act a fee or reward that the public
+22 servant knows is not authorized by law; or
+23 (e) knowingly conducts a meeting of a public agency in violation of 2-3-203.
+24 (2) A public servant convicted of the offense of official misconduct shall be fined not to exceed
+25 $500 or be imprisoned in the county jail for a term not to exceed 6 months, or both.
+26 (3) The district court has exclusive jurisdiction in prosecutions under this section. Any action for
+27 official misconduct, except for an action against a district court judge, must be commenced by an information
+28 filed after leave to file has been granted by the district court or after a grand jury indictment has been found.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0270.1
+1 (4) A public servant who has been charged as provided in subsection (3) or as provided in 46-11-
+2 201(4) may be suspended from office without pay pending final judgment. Upon final judgment of conviction,
+3 the public servant shall permanently forfeit the public servant's office. Upon acquittal, the public servant must be
+4 reinstated in office and must receive all backpay.
+5 (5) This section does not affect any power conferred by law to impeach or remove any public
+6 servant or any proceeding authorized by law to carry into effect an impeachment or removal."
+7
+8 Section 2. Section 46-6-211, MCA, is amended to read:
+9 "46-6-211. Issuance of arrest warrant or summons. (1) Upon the filing of a charge, the court may
+10 issue a summons or an arrest warrant as provided in 46-11-201. A summons may be issued to a corporation
+11 upon the filing of a charge against it. More than one warrant or summons may be issued on the same charge.
+12 (2) A summons may be served personally or by first-class mail."
+13
+14 Section 3. Section 46-10-105, MCA, is amended to read:
+15 "46-10-105. Preliminary examination -- when held. (1) After the initial appearance, in all cases in
+16 which the charge is triable in district court, the justice's court shall, within a reasonable time, hold a preliminary
+17 examination as provided in this section unless:
+18 (1) (a) the defendant waives a preliminary examination;
+19 (2) (b) the district supreme court has granted leave to file an information when the defendant is a
+20 district court judge;
+21 (c) the district court has granted leave to file an information in a case brought pursuant to 41-5-
+22 206;
+23 (3) (d) an indictment has been returned; or
+24 (4) (e) the case is triable in justice's court.
+25 (2) Except as provided in subsection (3), a preliminary examination must be held:
+26 (a) if the defendant is in custody in connection with the charge, within 14 days of the initial
+27 appearance; or
+28 (b) if the defendant is not in custody in connection with the charge, within 45 days of the initial
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0270.1
+1 appearance.
+2 (3) The court may continue a preliminary examination beyond the time allowed by subsection (2)
+3 only:
+4 (a) for good cause shown by court order, except that a continuance for a defendant who is in
+5 custody in connection with the charge may not exceed 7 additional days;
+6 (b) on a stipulation of the parties made in writing or on the record to a date certain; or
+7 (c) on motion by or with the consent of the defendant, in which case the court may grant a longer
+8 continuance.
+9 (4) If a preliminary examination is not held within the time allowed by subsections (2) and (3) and
+10 the delay is not attributable to the defendant, the court shall release a defendant who is in custody in
+11 connection with the charge on the defendant's own recognizance or under the least restrictive conditions that
+12 will reasonably ensure the appearance of the defendant as set forth in 46-9-108, pending the preliminary
+13 examination or the granting of leave to file an information. Release under this subsection (4):
+14 (a) does not require dismissal of the complaint;
+15 (b) does not preclude the state from proceeding with the preliminary examination at a later date;
+16 (c) does not affect the court's authority under 46-10-203; and
+17 (d) does not apply to a defendant who is not bailable under 46-9-102.
+18 (5) If a defendant is in custody in connection with a charge that would otherwise require a
+19 preliminary examination under this section and the district court grants leave to file an information under 46-11-
+20 201 with respect to that charge, subsections (2), (3), and (4) of this section apply to the granting of leave as if it
+21 were a preliminary examination."
+22
+23 Section 4. Section 46-10-203, MCA, is amended to read:
+24 "46-10-203. Disposition of defendant. (1) If from the evidence it appears that there is probable
+25 cause to believe that an offense has been committed and that the defendant committed it, based on competent
+26 evidence as to each element of the offense charged, the judge shall hold the defendant to answer to the court
+27 having jurisdiction of the offense.
+28 (2) If it appears from the evidence that there is insufficient probable cause to believe that an
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0270.1
+1 offense has been committed or that the defendant committed it, the judge shall dismiss the complaint and
+2 discharge the defendant. The discharge of the defendant may not preclude the state from instituting a
+3 subsequent prosecution for the same offense."
+4
+5 Section 5. Section 46-11-101, MCA, is amended to read:
+6 "46-11-101. Methods of commencing prosecution. A prosecution may be commenced by:
+7 (1) a complaint;
+8 (2) an information following a preliminary examination or waiver of a preliminary examination; or
+9 (3) an information after leave of court has been granted in a case brought pursuant to 41-5-206;
+10 (4) an information after the supreme court has granted leave if the defendant is a district court
+11 judge; or
+12 (4) (5) an indictment upon a finding by a grand jury."
+13
+14 Section 6. Section 46-11-201, MCA, is amended to read:
+15 "46-11-201. Leave to file information. (1) The prosecutor may apply directly to the district court for
+16 permission to file an information against a named defendant in a case brought pursuant to 41-5-206. If the
+17 defendant named is a district court judge, the prosecutor shall apply directly to the supreme court for leave to
+18 file the information.
+19 (2) The prosecutor may apply directly to the supreme court for permission to file an information
+20 against a named defendant who is a district court judge.
+21 (2) (3) An application must be by affidavit supported by evidence that the judge or chief justice may
+22 require. If it appears that there is probable cause to believe that an offense has been committed by the
+23 defendant, the judge or chief justice shall grant leave to file the information, otherwise the application is denied.
+24 (3) (4) When leave to file an information has been granted, a warrant or summons may issue for the
+25 defendant's arrest or appearance.
+26 (4) (5) When leave is granted to file an information against a district court judge, the chief justice shall
+27 designate and direct a judge of the district court of another district to preside at the trial of the information and
+28 hear and determine all pleas and motions affecting the defendant under the information before and after
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0270.1
+1 judgment. All necessary records must be transferred to the clerk of the district court of the district in which the
+2 action arose."
+3
+4 Section 7. Section 46-11-203, MCA, is amended to read:
+5 "46-11-203. Time for filing information. (1) After a finding of probable cause following a preliminary
+6 examination or waiver of a preliminary examination or after leave of court has been granted in a case brought
+7 pursuant to 41-5-206 or after leave of court has been granted in a case brought against a district court judge,
+8 the prosecutor shall file within 30 days in the proper district court an information charging the defendant with the
+9 offense or any other offense supported by probable cause.
+10 (2) Unless good cause to the contrary is shown, the court shall dismiss the prosecution if an
+11 information is not filed within 30 days as required in subsection (1)."
+12
+13 Section 8. Section 46-15-322, MCA, is amended to read:
+14 "46-15-322. Disclosure by prosecution. (1) Upon request, the prosecutor shall make available to
+15 the defendant for examination and reproduction the following material and information within the prosecutor's
+16 possession or control:
+17 (a) the names, addresses, and statements of all persons whom the prosecutor may call as
+18 witnesses in the case in chief;
+19 (b) all written or oral statements of the defendant and of any person who will be tried with the
+20 defendant;
+21 (c) all written reports or statements of experts who have personally examined the defendant or any
+22 evidence in the particular case, together with the results of physical examinations, scientific tests, experiments,
+23 or comparisons;
+24 (d) all papers, documents, photographs, or tangible objects that the prosecutor may use at trial or
+25 that were obtained from or purportedly belong to the defendant; and
+26 (e) all material or information that tends to mitigate or negate the defendant's guilt as to the offense
+27 charged or that would tend to reduce the defendant's potential sentence.
+28 (2) At the same time, the prosecutor shall inform the defendant of, and make available to the
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0270.1
+1 defendant for examination and reproduction, any written or recorded material or information within the
+2 prosecutor's control regarding:
+3 (a) whether there has been any electronic surveillance of any conversations to which the
+4 defendant was a party;
+5 (b) whether an investigative subpoena has been executed in connection with the case; and
+6 (c) whether the case has involved an informant and, if so, the informant's identity if the defendant
+7 is entitled to know either or both of these facts under Rule 502 of the Montana Rules of Evidence and 46-15-
+8 324(3).
+9 (3) The prosecutor may impose reasonable conditions, including an appropriate stipulation
+10 concerning chain of custody, to protect physical evidence produced under subsection (1)(d).
+11 (4) The prosecutor's obligation of disclosure extends to material and information in the possession
+12 or control of members of the prosecutor's staff and of any other persons who have participated in the
+13 investigation or evaluation of the case.
+14 (5) Upon motion showing that the defendant has substantial need in the preparation of the case for
+15 additional material or information not otherwise provided for and that the defendant is unable, without undue
+16 hardship, to obtain the substantial equivalent by other means, the court, in its discretion, may order any person
+17 to make it available to the defendant. The court may, upon the request of any person affected by the order,
+18 vacate or modify the order if compliance would be unreasonable or oppressive. The prosecutor may not be
+19 required to prepare or disclose summaries of witnesses' testimony.
+20 (6) The prosecutor shall furnish to the defendant no later than 5 days before trial or at a later time
+21 as the court may for good cause permit, together with their statements, a list of the names and addresses of all
+22 persons whom the prosecutor intends to call as rebuttal witnesses to evidence of good character or the
+23 defenses of alibi, compulsion, entrapment, justifiable use of force, or mistaken identity or the defense that the
+24 defendant did not have a particular state of mind that is an element of the offense charged.
+25 (7) The prosecutor shall make the disclosures required under subsection (1) available to a
+26 defendant who is in custody in connection with the charge:
+27 (a) if a preliminary examination is required under 46-10-105, not later than 3 days before the
+28 examination is held; or
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0270.1
+1 (b) if the district court grants leave to file an information as provided in 46-10-105(5), not later than
+2 3 days after leave is granted.
+3 (8) Subsection (7) is subject to 46-15-327 and does not require disclosure of material or
+4 information not yet within the prosecutor's possession or control. A failure to comply with subsection (7) is
+5 subject to the sanctions provided in 46-15-329, including a continuance of the preliminary examination granted
+6 at the defendant's request. A continuance granted because of the prosecutor's noncompliance with subsection
+7 (7) does not count against the time allowed under 46-10-105(2) and (3)."
+8
+9 NEW SECTION. Section 9. Applicability. [This act] applies to all prosecutions instituted on or after
+10 the effective date of [this act].
+11 - END -
+- 7 - Authorized Print Version – ****

@@ -1,0 +1,125 @@
+Title: 
+Official Title: 
+Source: versions - LC1032.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1032.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING VOLUNTEER FIREFIGHTER COMPENSATION
+5 BENEFITS; AMENDING SECTIONS 39-71-123 AND 39-71-745, MCA; AND PROVIDING AN EFFECTIVE
+6 DATE AND A TERMINATION DATE.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 39-71-123, MCA, is amended to read:
+11 "39-71-123. Wages defined. (1) "Wages" means all remuneration paid for services performed by an
+12 employee for an employer, or income provided for in subsection (1)(d). Wages include the cash value of all
+13 remuneration paid in any medium other than cash. The term includes but is not limited to:
+14 (a) monetary commissions, bonuses, and remuneration at the regular hourly rate for overtime
+15 work, holidays, vacations, and periods of sickness;
+16 (b) backpay or any similar pay made for or in regard to previous service by the employee for the
+17 employer, other than retirement or pension benefits from a qualified plan;
+18 (c) tips or other gratuities received by the employee to the extent that tips or gratuities are
+19 documented by the employee to the employer for tax purposes;
+20 (d) income or payment in the form of a draw, wage, net profit, or money received or taken by a
+21 sole proprietor or partner, regardless of whether the sole proprietor or partner has performed work or provided
+22 services for that remuneration;
+23 (e) payments made to an employee on any basis other than time worked, including but not limited
+24 to piecework, an incentive plan, or profit-sharing arrangement;
+25 (f) board if it constitutes a part of the employee's remuneration and is based on its actual value;
+26 and
+27 (g) lodging, rent, or housing if it constitutes part of the employee's remuneration and is based on a
+28 value as set by administrative rule. The values set by administrative rule must address the general geographic
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1032.1
+1 proximity to available housing and may consider other reasonable factors that affect value.
+2 (2) The term "wages" does not include any of the following:
+3 (a) employee expense reimbursements or allowances for meals, lodging, travel, subsistence, and
+4 other expenses, as set forth in department rules;
+5 (b) the amount of the payment made by the employer for employees, if the payment was made for:
+6 (i) retirement or pension pursuant to a qualified plan as defined under the provisions of the
+7 Internal Revenue Code;
+8 (ii) sickness or accident disability under a workers' compensation policy;
+9 (iii) medical or hospitalization expenses in connection with sickness or accident disability, including
+10 health insurance for the employee or the employee's immediate family;
+11 (iv) death, including life insurance for the employee or the employee's immediate family;
+12 (c) vacation or sick leave benefits accrued but not paid;
+13 (d) special monetary rewards for individual invention or discovery; or
+14 (e) monetary and other benefits paid to a person as part of public assistance, as defined in 53-4-
+15 201.
+16 (3) (a) Except as provided in subsection (3)(b), for compensation benefit purposes, the average
+17 actual earnings for the four pay periods immediately preceding the injury are the employee's wages, except that
+18 if the term of employment for the same employer is less than four pay periods, the employee's wages are the
+19 hourly rate times the number of hours in a week for which the employee was hired to work.
+20 (b) For good cause shown, if the use of the last four pay periods does not accurately reflect the
+21 claimant's employment history with the employer, the wage may be calculated by dividing the total earnings for
+22 an additional period of time, not to exceed 1 year prior to the date of injury, by the number of weeks in that
+23 period, including periods of idleness or seasonal fluctuations.
+24 (4) (a) For the purpose of calculating compensation benefits for an employee working concurrent
+25 employments, the average actual wages must be calculated as provided in subsection (3). As used in this
+26 subsection, "concurrent employment" means employment in which the employee was actually employed at the
+27 time of the injury and would have continued to be employed without a break in the term of employment if not for
+28 the injury.
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1032.1
+1 (b) Except as provided in 39-71-118(10)(c) and 39-71-745(3), the compensation benefits for a
+2 covered volunteer must be based on the average actual monetary wages in the volunteer's regular
+3 employment, except self-employment as a sole proprietor or partner who elected not to be covered, from which
+4 the volunteer is disabled by the injury incurred.
+5 (c) The compensation benefits for an employee working at two or more concurrent remunerated
+6 employments must be based on the aggregate of average actual monetary wages of all employments, except
+7 for the wages earned by individuals while engaged in the employments outlined in 39-71-401(3)(a) who elected
+8 not to be covered, from which the employee is disabled by the injury incurred.
+9 (5) For the purposes of calculating compensation benefits for an employee working for an
+10 employer, as provided in 39-71-117(1)(d), and for calculating premiums to be paid by that employer, the wages
+11 must be based upon all hours worked multiplied by the mean hourly wage by area, as published by the
+12 department in the edition of Montana Informational Wage Rates by Occupation, adopted annually by the
+13 department, that is in effect as of the date of injury or for the period in which the premium is due."
+14
+15 Section 2. Section 39-71-745, MCA, is amended to read:
+16 "39-71-745. Calculation of volunteer firefighter benefits and premiums -- definitions. (1) (a) A
+17 plan No. 1 or plan No. 2 insurer shall designate whether an employer, as defined in 7-33-4510, is to use actual
+18 volunteer hours or a flat assumed payroll amount for each volunteer firefighter for calculating premiums. The
+19 coverage option must be the same for all fire agencies organized under Title 7, chapter 33, that are covered by
+20 that insurer and meet the definition of employer in 7-33-4510. A plan No. 3 insurer shall use a flat assumed
+21 payroll amount for each volunteer firefighter for calculating premiums.
+22 (b) If a plan No. 1 or plan No. 2 insurer uses actual volunteer hours, the payroll calculation is the
+23 number of actual volunteer hours of each volunteer firefighter, not to exceed 60 hours a week, times the state's
+24 average weekly wage divided by 40 hours.
+25 (c) When a plan No. 1, plan No. 2, or plan No. 3 insurer uses a flat assumed payroll amount, the
+26 assumed payroll for each volunteer firefighter must be reported as a full month for any month in which the
+27 volunteer firefighter is on the roster of service as defined in 7-33-4510. The employer shall maintain the roster
+28 of service with the effective date of membership for each volunteer firefighter.
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1032.1
+1 (2) For benefit purposes, if concurrent employment under 39-71-123 does not apply, a volunteer
+2 firefighter injured in the course and scope of employment as a volunteer firefighter is eligible for medical and
+3 compensation benefits provided in Title 39, chapter 71. Any weekly compensation benefit must be based on
+4 either the actual volunteer hours if chosen as provided in subsection (1)(b) or the flat assumed payroll amount
+5 on which premiums are based, whichever is applicable.
+6 (3) For benefit purposes, a self-employed sole proprietor or partner who has elected not to be
+7 covered under this chapter, but who is covered as a volunteer firefighter pursuant to this section, is eligible for
+8 compensation benefits at an assumed wage of 80% of the state's average weekly wage if injured in the course
+9 and scope of employment as a volunteer firefighter. After 104 weeks following the date of injury, compensation
+10 benefits must be calculated as provided in subsection (2).
+11 (3) (4) For the purposes of this section, the following definitions apply:
+12 (a) "Volunteer firefighter" has the meaning provided in 7-33-4510.
+13 (b) "Volunteer hours" means the time spent by a volunteer firefighter in the service of a fire agency
+14 organized under Title 7, chapter 33, that meets the definition of employer in 7-33-4510, including but not limited
+15 to training time, response time, and time spent at the premises of the fire agency."
+16
+17 NEW SECTION. Section 3. Effective date. [This act] is effective July 1, 2027.
+18
+19 NEW SECTION. Section 4. Termination. [Sections 1 and 2] terminate June 30, 2035.
+20 - END -
+- 4 - Authorized Print Version – ****
