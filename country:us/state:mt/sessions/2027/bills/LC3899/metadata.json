@@ -1,13 +1,19 @@
 {
   "legislative_session": "2027",
   "identifier": "LC3899",
-  "title": "Generally revise property tax appraisal law",
+  "title": "Revise revaluation cycle for residential, commercial, ag, and forest property",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Agriculture",
+    "Forests and Forestry",
+    "Revenue, Local",
+    "Revenue, State",
+    "Rule Making",
     "Taxation",
+    "Taxation--Agriculture/Livestock",
     "Taxation--Property"
   ],
   "abstracts": [],

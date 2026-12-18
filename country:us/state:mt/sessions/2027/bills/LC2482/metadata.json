@@ -1,14 +1,16 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2482",
-  "title": "Generally revise laws relating to green burials",
+  "title": "Creating act relating to green burials and natural organic reduction",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Administrative Rules",
     "Environmental Protection",
-    "Estates"
+    "Estates",
+    "Rule Making"
   ],
   "abstracts": [],
   "other_titles": [],

@@ -1,16 +1,18 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1940",
-  "title": "Revise residential and commercial property tax rates",
+  "title": "Revise residential, commercial, and agricultural property tax rates",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Agriculture",
     "Appropriations",
     "Revenue, Local",
     "Revenue, State",
     "Taxation",
+    "Taxation--Agriculture/Livestock",
     "Taxation--Property"
   ],
   "abstracts": [],

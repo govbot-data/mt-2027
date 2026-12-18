@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC3569",
-  "title": "Revise laws related to services provided by airports to light aircraft",
+  "title": "Require no-cost access for light aircraft at publicly funded airports",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Revenue, Local",
     "Transportation"
   ],
   "abstracts": [],
@@ -25,6 +26,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-13T21:38:06Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-17T14:04:57+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T12:48:17Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-17T20:59:32+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T12:48:17Z"
       }
     }
   ],
@@ -50,7 +71,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-13T21:38:06Z",
+    "logs_latest_update": "2026-12-18T12:48:17Z",
     "text_extraction_latest_update": "2026-12-13T21:38:45.510558Z",
     "text_extraction_from_logs_update": "2026-12-13T21:38:06Z"
   }
