@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - LC2553.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 2553
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING MUNICIPAL AUTHORITY TO CHARGE FOR WATER
+5 OR SEWER SYSTEM SERVICES; PROHIBITING SEWER CHARGES ON A PROPERTY WITH NO
+6 CONNECTION TO A SEWER SYSTEM OR EFFLUENT ENTERING A SEWER SYSTEM; AMENDING
+7 SECTION 7-13-4304, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 7-13-4304, MCA, is amended to read:
+12 "7-13-4304. Authority to charge for services. (1) The governing body of a municipality operating a
+13 municipal water or sewer system shall fix and establish, by ordinance or resolution, and collect rates, rentals,
+14 and charges for the services, facilities, and benefits directly or indirectly afforded by the system, taking into
+15 account services provided and benefits received.
+16 (2) (a) Except as provided in subsection (2)(b), Sewer sewer charges may take into consideration
+17 must be based on the quantity of sewage produced and its concentration and water pollution qualities in
+18 general and the cost of disposal of sewage and storm waters. The charges may be fixed on the basis of water
+19 consumption or any other equitable basis the governing body considers appropriate. The rates for charges may
+20 be fixed in advance or otherwise and shall must be uniform for like similar services in all parts of the
+21 municipality. If the governing body determines that the sewage treatment or storm water disposal prevents
+22 pollution of sources of water supply, the sewer charges may be established as a surcharge on the water bills of
+23 water consumers or on any other equitable basis of measuring the use and benefits of the facilities and
+24 services.
+25 (b) Sewer charges may not be assessed on a property that is not connected to the sewer system
+26 and from which no effluent enters the sewer system.
+27 (3) An original charge for the connecting sewerline between the lot line and the sewer main may
+28 be assessed when the connecting sewerline is installed.
+- 1 - LC 2553
+
+70th Legislature 2027 LC 2553
+1 (4) The water and sewer rates, charges, or rentals shall must be as nearly as possible equitable in
+2 proportion to the services and benefits rendered."
+3
+4 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+5 - END -
+- 2 - LC 2553
