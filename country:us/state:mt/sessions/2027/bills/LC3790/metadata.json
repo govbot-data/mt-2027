@@ -50,8 +50,8 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-13T21:38:45.987094Z",
-    "text_extraction_from_logs_update": "",
+    "text_extraction_latest_update": "2026-12-19T12:13:07.567764Z",
+    "text_extraction_from_logs_update": "2026-12-19T12:12:02Z",
     "logs_latest_update": "2026-12-19T12:12:02Z"
   }
 }
