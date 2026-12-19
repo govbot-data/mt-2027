@@ -107,6 +107,28 @@
       "_processing": {
         "log_file_created": "2026-12-08T18:21:49Z"
       }
+    },
+    {
+      "description": "(S) Referred to Committee - (S) Energy and Telecommunications",
+      "date": "2026-12-18T17:11:06+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:12:02Z"
+      }
+    },
+    {
+      "description": "(S) Hearing - (S) Energy and Telecommunications",
+      "date": "2026-12-18T20:28:13+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:12:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -169,7 +191,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T18:21:49Z",
+    "logs_latest_update": "2026-12-19T12:12:02Z",
     "text_extraction_latest_update": "2026-12-12T22:18:15.706666Z",
     "text_extraction_from_logs_update": "2026-12-08T18:21:49Z"
   }

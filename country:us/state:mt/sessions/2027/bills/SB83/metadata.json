@@ -107,6 +107,18 @@
       "_processing": {
         "log_file_created": "2026-12-11T23:36:34Z"
       }
+    },
+    {
+      "description": "(S) Referred to Committee - (S) Business, Labor and Economic Affairs",
+      "date": "2026-12-18T16:21:05+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:12:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -169,7 +181,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T23:36:34Z",
+    "logs_latest_update": "2026-12-19T12:12:03Z",
     "text_extraction_latest_update": "2026-12-12T22:17:49.959165Z",
     "text_extraction_from_logs_update": "2026-12-11T23:36:34Z"
   }

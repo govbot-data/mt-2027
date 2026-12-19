@@ -131,6 +131,17 @@
   ],
   "versions": [
     {
+      "note": "HB0063_1.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17024592",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "LC0510.pdf",
       "links": [
         {

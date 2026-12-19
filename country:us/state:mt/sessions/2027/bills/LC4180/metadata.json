@@ -17,7 +17,18 @@
       "identifier": "ocd-bill-mt-2027-lc4180"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "(LC) Drafter Assigned",
+      "date": "2026-12-14T13:49:30+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:12:03Z"
+      }
+    }
+  ],
   "sponsorships": [],
   "related_bills": [],
   "versions": [],
@@ -41,6 +52,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-15T01:48:36.695911Z",
-    "text_extraction_from_logs_update": ""
+    "text_extraction_from_logs_update": "",
+    "logs_latest_update": "2026-12-19T12:12:03Z"
   }
 }
