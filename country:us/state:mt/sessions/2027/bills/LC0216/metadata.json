@@ -7,7 +7,8 @@
     "bill"
   ],
   "subject": [
-    "Agriculture"
+    "Agriculture",
+    "Education - K-12"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -36,6 +37,16 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
       }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-12-20T00:28:10+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-20T12:15:10Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -60,7 +71,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-20T12:15:10Z",
     "text_extraction_latest_update": "2026-12-12T22:16:58.753060Z",
     "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
   }
