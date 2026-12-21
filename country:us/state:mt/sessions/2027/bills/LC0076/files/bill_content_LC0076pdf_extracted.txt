@@ -1,0 +1,187 @@
+Title: 
+Official Title: 
+Source: versions - LC0076.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0076.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING SCHOOL DISTRICT BONDING LAWS;
+5 ESTABLISHING A BOND GUARANTEE PROGRAM ADMINISTERED BY THE BOARD OF INVESTMENTS;
+6 PROVIDING CONDITIONS AND LIMITATIONS; PROVIDING FOR TEMPORARY LOANS FROM AND
+7 REPAYMENT TO THE SCHOOL FACILITY FUND IN THE EVENT A SCHOOL DISTRICT IS UNABLE TO
+8 MAKE A BOND PAYMENT; PROVIDING DEFINITIONS; AMENDING SECTION 17-5-1650, MCA; AND
+9 PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 NEW SECTION. Section 1. Short title. [Sections 1 through 10] may be cited as the "Montana School
+14 District Bond Guarantee Act".
+15
+16 NEW SECTION. Section 2. Purpose -- findings -- limitation on obligation. (1) The legislature finds
+17 that:
+18 (a) a state guarantee of school district general obligation bonds materially improves the bonds'
+19 credit quality, lowers the interest rate paid by districts, and reduces the property tax levy required to service the
+20 debt; and
+21 (b) the school facilities fund is a fund of the trust established under Article IX, section 5, of the
+22 Montana constitution, the corpus of which is preserved.
+23 (2) The guarantee provided by [sections 1 through 10] is payable solely from loans made from the
+24 school facilities fund as provided in [section 8].
+25 (3) The guarantee provided by [sections 1 through 10] is not a general obligation of the state, is
+26 not a pledge of the full faith, credit, or taxing power of the state, and does not create a debt of the state within
+27 the meaning of Article VIII, section 8, of the Montana constitution.
+28
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0076.1
+1 NEW SECTION. Section 3. Definitions. As used in [sections 1 through 10], unless the context
+2 clearly indicates otherwise, the following definitions apply:
+3 (1) "Academic facility" means a building or a portion of a building used for instruction, instructional
+4 support, or the housing of students, including a career and technical education facility, a library, a laboratory, an
+5 administrative area serving an instructional building, and the site work, utilities, and equipment necessary to
+6 place the facility in service.
+7 (2) "BASE aid" has the same meaning as provided in 20-9-306.
+8 (3) "Board" means the board of investments created in 2-15-1808.
+9 (4) "Certificate" means a certificate of guarantee issued under [section 4].
+10 (5) "District" means a school district as defined in 20-6-101.
+11 (6) "General obligation bond" has the same meaning as provided in 20-9-408.
+12 (7) "Guaranteed bond" means a general obligation bond covered by a certificate.
+13 (8) "Paying agent" means the county treasurer, bank, trust company, or other entity obligated
+14 under the bond documents to pay principal of and interest on a guaranteed bond.
+15 (9) "School facilities fund" means the fund provided for in 17-5-703(1)(g), administered by the
+16 board under the Municipal Finance Consolidation Act, Title 17, chapter 5, part 16.
+17 (10) "Treasurer" means the state treasurer.
+18
+19 NEW SECTION. Section 4. Guarantee program -- entitlement -- certificate. (1) A district is entitled
+20 to the guarantee provided by [sections 1 through 10] for a general obligation bond, and the board shall issue a
+21 certificate for the bond, if:
+22 (a) the bond has been lawfully authorized and is to be lawfully issued under Title 20, chapter 9,
+23 part 4, as confirmed by the written opinion of the district's bond counsel;
+24 (b) not less than 78% of the principal amount of the bond will be applied to the acquisition,
+25 construction, renovation, or improvement of one or more academic facilities, or to the refunding of a bond
+26 issued for that purpose;
+27 (c) the guarantee fee required by [section 6] has been paid; and
+28 (d) the bond is within the capacity limitation in [section 5].
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0076.1
+1 (2) The board shall issue or deny a certificate within 15 days after receiving a complete application.
+2 A denial must state the reason for denial by reference to subsection (1).
+3 (3) Bonds covered by a certificate must be issued within 1 year after the date of the certificate. The
+4 guarantee is effective for the full term of the bonds until the principal of and interest on the bonds are fully paid
+5 and is not affected by any subsequent act, condition, or ineligibility of the district or by any subsequent change
+6 in the balance of the school facilities fund.
+7 (4) A guaranteed bond must recite on its face that it is guaranteed under [sections 1 through 10].
+8 The recital, together with the certificate, conclusively establishes the guarantee in favor of the owner of the
+9 bond. The guarantee is a contract with the owners of the guaranteed bonds, and the state covenants with those
+10 owners that [sections 1 through 10] will not be repealed, revoked, or amended in a manner that impairs the
+11 guarantee of a bond then outstanding.
+12 (5) The guarantee does not extend to a redemption premium or to any amount payable solely as a
+13 result of an acceleration of the bonds.
+14
+15 NEW SECTION. Section 5. Capacity limitation. (1) The board may not issue a certificate if the
+16 aggregate outstanding annual principal amount due of all guaranteed bonds, including the principal amount of
+17 the bonds proposed to be certified, would exceed the balance of the school facilities fund.
+18 (2) A decline in the balance of the school facilities fund after a certificate is issued does not affect
+19 the guarantee of a bond then outstanding and does not require the redemption of the bond. A decline reduces
+20 only the capacity available for the issuance of additional certificates.
+21
+22 NEW SECTION. Section 6. Guarantee fee. A district shall pay to the board, for the guarantee, a
+23 one-time guarantee fee for a loan made under this section. The board shall set a fee that is payable on or
+24 before the date the bonds are delivered and may be paid from bond proceeds. The fee must be deposited in
+25 the school facilities fund less administrative expenses.
+26
+27 NEW SECTION. Section 7. Notice of insufficient funds. (1) Not less than 15 days before each date
+28 on which principal of or interest on a guaranteed bond is due, the paying agent shall determine whether funds
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0076.1
+1 sufficient to make the payment in full are on deposit and available for the payment.
+2 (2) If sufficient funds are not on deposit and available, the paying agent shall immediately notify
+3 the board in writing of the amount of the deficiency and the payment date. The district and the county treasurer
+4 shall provide the paying agent the information necessary to make the determination and shall give the same
+5 notice to the board upon learning of a deficiency.
+6 (3) The proceedings authorizing a guaranteed bond must obligate the paying agent to make the
+7 determination and give the notice required by this section. Failure to give the notice does not impair or defeat
+8 the guarantee, and the board shall act under [section 8] upon receiving notice from any source or upon
+9 otherwise learning of a deficiency.
+10
+11 NEW SECTION. Section 8. Loan from school facilities fund -- payment of debt service. (1) Upon
+12 notice or knowledge of a deficiency under [section 7], the board is authorized to and shall make a loan to the
+13 district from the school facilities fund in the amount necessary to pay in full the principal and interest then due
+14 on the guaranteed bond and shall transfer that amount to the paying agent not later than the business day
+15 preceding the payment date.
+16 (2) The amount of a loan under this section is not limited by, and may not be reduced by reason of,
+17 the amount of BASE aid or other state payments remaining to be distributed to the district in the fiscal year in
+18 which the loan is made.
+19 (3) The term of a loan made under this section may not exceed 1 year from the date the loan is
+20 made.
+21 (4) The board shall make and collect the loan. Principal and interest collected on the loan must be
+22 deposited in the school facilities fund.
+23 (5) The board shall set the rate of interest on the note evidencing a loan made under this section.
+24 The loan must be made on the terms and conditions determined by the board, in the manner provided for loans
+25 from the permanent coal tax trust fund in 17-6-308(2), and in setting the rate the board shall consider the long-
+26 term benefit to the Montana economy as provided in 17-6-314.
+27
+28 NEW SECTION. Section 9. Repayment -- withholding of state aid -- remedies. (1) A district shall
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0076.1
+1 repay a loan made under [section 8], with interest, not later than 1 year after the date the loan is made, from
+2 any funds of the district lawfully available for the payment of debt service, including the proceeds of the district's
+3 debt service fund levy. Receipt of a loan does not relieve the district of the obligation to levy for and pay debt
+4 service on the guaranteed bond.
+5 (2) If a district does not repay the loan in full when due, the board shall certify the unpaid amount
+6 to the treasurer. The treasurer shall withhold that amount from the BASE aid and from any other state payment
+7 payable to the district and shall remit the withheld amounts to the board for deposit in the school facilities fund.
+8 Withholding must continue, in successive fiscal years if necessary, until the loan is repaid in full with interest.
+9 (3) An amount withheld under subsection (2) may not exceed the district's annual payment for
+10 BASE aid in the fiscal year in which the withholding occurs, and any remaining unpaid amount must be withheld
+11 in the following fiscal years.
+12 (4) If the district does not repay the loan in full within 1 year after the loan is made, the board may
+13 pursue any legal remedy, including mandamus, may direct the district and the appropriate county officials to
+14 apply the district's bond-related collections to the district's obligation to the state after all other obligations
+15 payable from those collections are paid or provided for, and may coordinate with or direct any board, bureau,
+16 commission, department, or official of state or local government to ensure the assessment, collection, and
+17 payment of amounts owed on the guaranteed bonds.
+18 (5) A district for which a loan made under [section 8] remains unpaid may not receive an additional
+19 certificate until the loan is repaid in full with interest.
+20
+21 NEW SECTION. Section 10. Reporting. The board shall report the aggregate principal amount of
+22 bonds guaranteed under [sections 1 through 10] that are outstanding and each loan made under [section 8]
+23 during the reporting period in the report required by 17-5-1650.
+24
+25 Section 11. Section 17-5-1650, MCA, is amended to read:
+26 "17-5-1650. Annual report. (1) By December 31 of each year, the board shall publish a financial
+27 report for distribution to the governor, the legislature, and the public. Except as provided in subsection (2),
+28 distribution to the legislature is accomplished by providing a copy to a legislator on request.
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0076.1
+1 (2) Subject to 5-11-222(5), a report demonstrating the requirements of subsections (1) and (3)
+2 must be provided to the legislature in accordance with 5-11-210.
+3 (3) The report must include:
+4 (a) a statement of the board's current financial position with respect to its activities under this part;
+5 (b) a summary of its activities pursuant to this part during the previous year including:
+6 (i) a listing of the eligible governmental securities purchased by the board;
+7 (ii) a listing of the bonds and notes sold by the board; and
+8 (iii) a summary of the performance of any other investments of the board's funds received under
+9 this part;
+10 (c) an estimate of the levels of activities for the next year; and
+11 (d) a comparison of the activities during the previous year with the estimates of those activities that
+12 were made in the previous annual report; and
+13 (e) information on the school district bond guarantee program as required under [section 10]."
+14
+15 NEW SECTION. Section 12. Codification instruction. [Sections 1 through 10] are intended to be
+16 codified as an integral part of Title 20, chapter 9, part 4, and the provisions of Title 20, chapter 9, part 4, apply
+17 to [sections 1 through 10].
+18
+19 NEW SECTION. Section 13. Effective date. [This act] is effective on passage and approval.
+20 - END -
+- 6 - Authorized Print Version – ****
