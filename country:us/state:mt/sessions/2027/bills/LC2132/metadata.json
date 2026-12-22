@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2132",
-  "title": "Revise tax laws for property tax mitigation",
+  "title": "Revise tax laws for residential property tax mitigation",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
