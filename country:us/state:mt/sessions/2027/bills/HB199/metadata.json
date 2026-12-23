@@ -1,19 +1,15 @@
 {
   "legislative_session": "2027",
   "identifier": "HB 199",
-  "title": "Revise laws regarding reporting of educator misconduct",
+  "title": "Generally revise DUI offenses and penalties",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Communications",
-    "Education - K-12",
-    "Education - Teachers",
-    "Information Technology",
-    "Law Enforcement",
-    "Rule Making",
-    "Safety"
+    "Alcohol",
+    "Crimes",
+    "Motor Vehicles"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -25,108 +21,148 @@
   "actions": [
     {
       "description": "(LC) Drafter Assigned",
-      "date": "2026-09-28T12:39:31+00:00",
+      "date": "2026-11-12T22:28:35+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(LC) Draft in Legal Review",
-      "date": "2026-12-11T22:16:23+00:00",
+      "date": "2026-12-03T19:07:58+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(LC) Draft in Edit",
-      "date": "2026-12-12T19:35:53+00:00",
+      "date": "2026-12-03T22:19:08+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(LC) Draft in Input/Proofing",
-      "date": "2026-12-13T19:56:09+00:00",
+      "date": "2026-12-07T17:12:31+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(LC) Draft in Final Drafter Review",
-      "date": "2026-12-14T18:15:13+00:00",
+      "date": "2026-12-10T20:52:38+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
+      }
+    },
+    {
+      "description": "(LC) Drafter Assigned",
+      "date": "2026-12-11T23:17:18+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-14T16:18:56+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Input/Proofing",
+      "date": "2026-12-14T16:50:26+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Final Drafter Review",
+      "date": "2026-12-16T04:38:56+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(LC) Draft in Assembly",
-      "date": "2026-12-14T19:42:11+00:00",
+      "date": "2026-12-16T12:45:04+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(LC) Draft Ready for Delivery",
-      "date": "2026-12-14T21:18:10+00:00",
+      "date": "2026-12-16T20:50:09+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(LC) Draft Delivered to Requester",
-      "date": "2026-12-14T23:58:21+00:00",
+      "date": "2026-12-16T21:32:55+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     },
     {
       "description": "(H) Introduced",
-      "date": "2026-12-16T20:46:41+00:00",
+      "date": "2026-12-22T22:58:45+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:33Z"
+        "log_file_created": "2026-12-23T13:53:36Z"
       }
     }
   ],
   "sponsorships": [
     {
-      "name": "Finley Warden",
+      "name": "Steven Kelly",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Finley Warden\"}",
+      "person_id": "~{\"name\": \"Steven Kelly\"}",
       "organization_id": null
     }
   ],
   "related_bills": [
     {
-      "identifier": "LC 545",
+      "identifier": "LC 1542",
       "legislative_session": "2027",
       "relation_type": "replaces"
     }
@@ -144,10 +180,10 @@
       "classification": ""
     },
     {
-      "note": "LC0545.pdf",
+      "note": "LC1542.pdf",
       "links": [
         {
-          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=16989566",
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=16922067",
           "media_type": "application/pdf"
         }
       ],
@@ -159,13 +195,13 @@
   "citations": [],
   "sources": [
     {
-      "url": "https://bills.legmt.gov/#/laws/bill/3/LC0545?open_tab=sum",
+      "url": "https://bills.legmt.gov/#/laws/bill/3/LC1542?open_tab=sum",
       "note": ""
     }
   ],
   "extras": {
-    "bill_draft_number": "LC0545",
-    "by_request_of": "Office of Public Instruction by Education Interim Committee"
+    "bill_draft_number": "LC1542",
+    "by_request_of": "Steven Kelly"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:mt/government",
@@ -174,7 +210,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T13:09:33Z",
+    "logs_latest_update": "2026-12-23T13:53:36Z",
     "text_extraction_latest_update": "2026-12-17T13:18:29.936706Z",
     "text_extraction_from_logs_update": "2026-12-17T13:09:33Z"
   }

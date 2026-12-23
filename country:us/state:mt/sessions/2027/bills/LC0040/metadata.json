@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0040",
-  "title": "Revise laws related to social security exempting taxation of benefits",
+  "title": "Revise taxation of social security benefits",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -99,6 +99,36 @@
       "_processing": {
         "log_file_created": "2026-12-10T22:41:50Z"
       }
+    },
+    {
+      "description": "(LC) Drafter Assigned",
+      "date": "2026-12-22T22:29:19+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:37Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-22T23:29:34+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:37Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-22T23:35:57+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:37Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -135,7 +165,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T22:41:50Z",
+    "logs_latest_update": "2026-12-23T13:53:37Z",
     "text_extraction_latest_update": "2026-12-12T22:17:49.495934Z",
     "text_extraction_from_logs_update": "2026-12-10T22:41:50Z"
   }

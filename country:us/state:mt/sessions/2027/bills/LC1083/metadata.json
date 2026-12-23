@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1083",
-  "title": "Provide penalties for transporting illegal aliens",
+  "title": "Prohibit transporting illegal aliens",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -49,6 +49,16 @@
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-23T02:03:50+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:53:37Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -73,7 +83,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-23T13:53:37Z",
     "text_extraction_latest_update": "2026-12-12T22:17:30.814975Z",
     "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
   }

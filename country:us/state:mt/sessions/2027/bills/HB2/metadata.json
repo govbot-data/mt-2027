@@ -118,7 +118,16 @@
       }
     }
   ],
-  "sponsorships": [],
+  "sponsorships": [
+    {
+      "name": "Jerry Schillinger",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jerry Schillinger\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [
     {
       "identifier": "LC 2",
