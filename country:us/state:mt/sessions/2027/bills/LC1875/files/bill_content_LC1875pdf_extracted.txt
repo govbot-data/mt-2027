@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - LC1875.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1875.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT ESTABLISHING THE KILLER ROBOT ATTACK BAN ACT;
+5 PROHIBITING THE MANUFACTURE, POSSESSION, USE, AND SALE OF LETHAL AUTONOMOUS
+6 WEAPON SYSTEMS IN THE STATE; ESTABLISHING PENALTIES; PROVIDING DEFINITIONS; AND
+7 PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 NEW SECTION. Section 1. Short title. [Sections 1 and 2] may be cited as the "Killer Robot Attack
+12 Ban Act".
+13
+14 NEW SECTION. Section 2. Prohibition of lethal autonomous weapon systems -- penalty. (1) An
+15 individual or business entity may not manufacture, possess, use, or sell a lethal autonomous weapon system in
+16 the state.
+17 (2) A person who is convicted of violating this section shall be imprisoned for a term not to exceed
+18 20 years or be fined an amount not to exceed $50,000, or both.
+19 (3) As used in this section, the following definitions apply:
+20 (a) "Business entity" means a corporation, limited liability company, association, partnership,
+21 limited liability partnership, or other legal entity.
+22 (b) "Lethal autonomous weapon system" means a weapon system, including its components, that
+23 is capable of causing property destruction, bodily injury, or death and that, when activated, uses artificial
+24 intelligence or other computerized decision-making processes to independently identify, select, and attack
+25 targets without further intervention by a human operator.
+26
+27 NEW SECTION. Section 3. Codification instruction. [Sections 1 and 2] are intended to be codified
+28 as an integral part of Title 45, chapter 8, part 3, and the provisions of Title 45, chapter 8, part 3, apply to
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1875.1
+1 [sections 1 and 2].
+2
+3 NEW SECTION. Section 4. Effective date. [This act] is effective on passage and approval.
+4 - END -
+- 2 - Authorized Print Version – ****

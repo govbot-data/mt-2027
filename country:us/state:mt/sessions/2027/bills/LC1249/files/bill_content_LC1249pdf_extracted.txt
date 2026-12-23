@@ -1,0 +1,253 @@
+Title: 
+Official Title: 
+Source: versions - LC1249.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1249.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT ESTABLISHING A CONTINUOUS OWNERSHIP REQUIREMENT
+5 OF AT LEAST 2 YEARS FOR LANDOWNER-PREFERENCE HUNTING LICENSES AND PERMITS;
+6 PROVIDING EXCEPTIONS FOR CERTAIN LAND TRANSFERS AND OWNERSHIP INTERESTS;
+7 REQUIRING VERIFICATION OF OWNERSHIP; AMENDING SECTIONS 87-2-516, 87-2-705, 87-2-714, AND
+8 87-2-735, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 Section 1. Section 87-2-516, MCA, is amended to read:
+13 "87-2-516. Drawing for Class A-9 and Class B-12 antlerless elk B tag licenses -- landowner
+14 preference -- proof of ownership. (1) In the event the number of valid applications for Class A-9 resident
+15 antlerless elk B tag licenses or Class B-12 nonresident antlerless elk B tag licenses for a hunting district
+16 exceeds the quota set by the department for the district, the department shall award the permits by a drawing.
+17 (2) Subject to the limitations of subsection (4) subsections (4) and (5), in a hunting district where
+18 Class A-9 and Class B-12 licenses are issued, a corresponding Class A-9 or B-12 license must be issued, on
+19 application, to persons who:
+20 (a) own 640 acres or more of contiguous land, at least some of which is used by elk as
+21 documented by the department; or
+22 (b) own 160 acres or more of contiguous production agricultural land on which the department
+23 documented elk game damage within the last 2 years.
+24 (3) A landowner who is eligible to receive a Class A-9 or Class B-12 license under subsection (2)
+25 may designate an immediate family member, an employee of the landowner, or a person with a developmental
+26 disability or a physical disability as determined by the department to apply for the license. A corporation owning
+27 qualifying land under subsection (2) may, subject to subsection (5), designate one of its shareholders to apply
+28 for the Class A-9 or Class B-12 license.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1249.1
+1 (4) Subject to the management provisions provided in 87-1-321 through 87-1-325, 15% of the
+2 Class A-9 and Class B-12 licenses available each year in a hunting district must be available to landowners
+3 pursuant to subsection (2).
+4 (5) For the purposes of this section, "employee" means a person who is paid by a landowner to do
+5 work and who has state or federal taxes withheld from the payment for the work provided.
+6 (5) (a) Except as provided in subsections (5)(b) and (5)(c), a person claiming preference under
+7 subsection (2) must have continuously owned the land constituting the minimum qualifying acreage for at least
+8 2 years immediately preceding the application deadline.
+9 (b) If one or more individuals transfer qualifying land to a corporation, a limited liability company, or
+10 a partnership that they own entirely in the same proportions as they owned the land, their previous continuous
+11 ownership of the land may count toward the requirements in subsections (5)(a) and (5)(d).
+12 (c) A landowner who acquires qualifying land through an inheritance, a transfer-on-death deed, a
+13 trust following the death of the person who established the trust, or another transfer resulting from the death of
+14 an owner may count the continuous period during which the land was owned by the deceased person or the
+15 trust. If the deceased person transferred the land into the trust before death, the landowner may also count the
+16 period of continuous ownership immediately before the transfer.
+17 (d) An individual designated to receive a license on the basis of an ownership interest in a
+18 corporation, a limited liability company, or a partnership that owns qualifying land must have continuously held
+19 that ownership interest for at least 2 years immediately preceding the application deadline, except as provided
+20 in subsections (5)(b) and (5)(e).
+21 (e) An individual who acquires an ownership interest described in subsection (5)(d) through
+22 inheritance, distribution from a trust following the death of the person who established the trust, or another
+23 transfer resulting from the death of the previous owner may include the previous owner's continuous period of
+24 ownership of the interest in determining compliance with subsection (5)(d).
+25 (f) The department shall require documentation sufficient to verify compliance with this subsection
+26 (5), including records establishing the dates of acquisition and conveyance of land and records establishing the
+27 acquisition and continuous ownership of an interest in a corporation, a limited liability company, or a
+28 partnership.
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1249.1
+1 (g) The ownership requirements of subsections (5)(a) through (5)(c) apply to the landowner whose
+2 land establishes eligibility regardless of whether another person is designated to receive the license under
+3 subsection (3).
+4 (6) For the purposes of this section, the following definitions apply:
+5 (a) "Employee" means a person who is paid by a landowner to do work and who has state or
+6 federal taxes withheld from the payment for the work provided.
+7 (b) "Ownership interest" means shares of stock in a corporation, a membership interest in a limited
+8 liability company, or a partnership interest."
+9
+10 Section 2. Section 87-2-705, MCA, is amended to read:
+11 "87-2-705. Drawing for special elk permits -- landowner preference -- proof of ownership. (1) In
+12 the event the number of valid applications for special elk permits for a hunting district exceeds the quota set by
+13 the department for the district, these permits shall be awarded by a drawing. The department shall provide for
+14 those persons making valid application for special elk permits a method of selecting first, second, and third
+15 choice hunting districts for any drawing held pursuant to this section.
+16 (2) Subject to the limitation of subsection (4) limitations of subsections (4) and (6), a person who
+17 owns 640 acres or more of contiguous land, at least some of which is used by elk as documented by the
+18 department, in a hunting district where elk permits are awarded under this section shall be issued, upon
+19 application, a permit to hunt elk in the hunting district under the terms and conditions of the permit.
+20 (3) An applicant who receives a permit under subsection (2) may designate that the permit be
+21 issued to an immediate family member, an employee of the landowner who works full time and year-round as
+22 part of the active farm or ranch operation, or a person with a developmental disability or a physical disability as
+23 determined by the department. A corporation owning qualifying land under subsection (2) may, subject to
+24 subsection (6), designate one of its shareholders to receive the permit.
+25 (4) Fifteen percent of the special elk permits available each year under this section in a hunting
+26 district must be available to landowners under subsection (2).
+27 (5) The department may promulgate the rules necessary to implement this section.
+28 (6) (a) Except as provided in subsections (6)(b) and (6)(c), a person claiming preference under
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1249.1
+1 subsection (2) must have continuously owned the land constituting the minimum qualifying acreage for at least
+2 2 years immediately preceding the application deadline.
+3 (b) If one or more individuals transfer qualifying land to a corporation, a limited liability company, or
+4 a partnership that they own entirely in the same proportions as they owned the land, their previous continuous
+5 ownership of the land may count toward the requirements in subsections (6)(a) and (6)(d).
+6 (c) A landowner who acquires qualifying land through an inheritance, a transfer-on-death deed, a
+7 trust following the death of the person who established the trust, or another transfer resulting from the death of
+8 an owner may count the continuous period during which the land was owned by the deceased person or the
+9 trust. If the deceased person transferred the land into the trust before death, the landowner may also count the
+10 period of continuous ownership immediately before the transfer.
+11 (d) An individual designated to receive a permit on the basis of an ownership interest in a
+12 corporation, a limited liability company, or a partnership that owns qualifying land must have continuously held
+13 that ownership interest for at least 2 years immediately preceding the application deadline, except as provided
+14 in subsections (6)(b) and (6)(e).
+15 (e) An individual who acquires an ownership interest described in subsection (6)(d) through
+16 inheritance, distribution from a trust following the death of the person who established the trust, or another
+17 transfer resulting from the death of the previous owner may include the previous owner's continuous period of
+18 ownership of the interest in determining compliance with subsection (6)(d).
+19 (f) The department shall require documentation sufficient to verify compliance with this subsection
+20 (6), including records establishing the dates of acquisition and conveyance of land and records establishing the
+21 acquisition and continuous ownership of an interest in a corporation, a limited liability company, or a
+22 partnership.
+23 (g) The ownership requirements of subsections (6)(a) through (6)(c) apply to the landowner whose
+24 land establishes eligibility regardless of whether another person is designated to receive the permit under
+25 subsection (3).
+26 (7) For the purposes of this section, "ownership interest" means shares of stock in a corporation, a
+27 membership interest in a limited liability company, or a partnership interest."
+28
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1249.1
+1 Section 3. Section 87-2-714, MCA, is amended to read:
+2 "87-2-714. Landowner preference for Class B-10 nonresident big game combination license --
+3 proof of ownership. (1) Subject to the provisions of subsection (6), 15% of licenses issued under 87-2-505
+4 may be placed in a landowner preference pool for nonresident landowners to hunt only on property the
+5 landowner owns in fee title or on other private property the landowner leases to produce a crop as defined in
+6 80-8-102.
+7 (2) A nonresident landowner of record may designate an immediate family member, an employee,
+8 or a person with a developmental disability or a physical disability as determined by the department to receive
+9 the license issued under this section.
+10 (3) (a) To qualify to receive a Class B-10 license pursuant to this section, the landowner must own
+11 at least 2,500 contiguous acres in fee title. Subject to the provisions of subsections (3)(b), and (5), and (8), for
+12 each additional 2,500 contiguous acres owned by the landowner, the department may issue to the landowner or
+13 the landowner's designee an additional Class B-10 license up to a maximum of five Class B-10 licenses per
+14 qualifying landowner.
+15 (b) An individual may not hold more than one Class B-10 license.
+16 (4) Applicants must pay the full Class B-10 license fee established in 87-2-505.
+17 (5) If there is a sufficient number of licenses set forth in subsection (1) and multiple applications
+18 made per qualifying landowner, the department shall issue one license to each qualifying landowner or the
+19 landowner's designee before it issues a second or subsequent license to any landowner or the landowner's
+20 designee. All Class B-10 licenses not issued pursuant to this section shall be returned to the general draw pool
+21 available to all applicants pursuant to 87-2-505.
+22 (6) The commission may, by rule, limit the overall number of licenses that can be provided to
+23 landowners or their designees pursuant to this section to less than 15% of those available pursuant to 87-2-
+24 505.
+25 (7) A landowner who receives a license pursuant to this section and who was enrolled in a
+26 department-administered private land hunting access program in the previous license year may purchase an
+27 additional bonus point for an elk or deer license or permit drawing for the fee established in 87-2-113.
+28 (8) (a) Except as provided in subsections (8)(b) and (8)(c), only land to which the landowner has
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1249.1
+1 continuously held fee title for at least 2 years immediately preceding the application deadline may be counted
+2 toward the acreage requirements for each license under subsection (3)(a).
+3 (b) If one or more individuals transfer qualifying land to a corporation, a limited liability company, or
+4 a partnership that they own entirely in the same proportions as they owned the land, their previous continuous
+5 ownership of the land may count toward the requirements in subsections (8)(a) and (8)(d).
+6 (c) A landowner who acquires qualifying land through an inheritance, a transfer-on-death deed, a
+7 trust following the death of the person who established the trust, or another transfer resulting from the death of
+8 an owner may count the continuous period during which the land was owned by the deceased person or the
+9 trust. If the deceased person transferred the land into the trust before death, the landowner may also count the
+10 period of continuous ownership immediately before the transfer.
+11 (d) An individual claiming preference on the basis of an ownership interest in a corporation, a
+12 limited liability company, or a partnership must have continuously held that interest for at least 2 years
+13 immediately preceding the application deadline, except as provided in subsections (8)(b) and (8)(e). This
+14 subsection (8)(d) does not authorize a designation otherwise prohibited by this section.
+15 (e) An individual who acquires an ownership interest described in subsection (8)(d) through
+16 inheritance, distribution from a trust following the death of the person who established the trust, or another
+17 transfer resulting from the death of the previous owner may include the previous owner's continuous period of
+18 ownership of the interest in determining compliance with subsection (8)(d).
+19 (f) The department shall require documentation sufficient to verify compliance with this subsection
+20 (8), including records establishing the dates of acquisition and conveyance of land and records establishing the
+21 acquisition and continuous ownership of an interest in a corporation, a limited liability company, or a
+22 partnership.
+23 (8) (9) For the purposes of this section, the following definitions apply:
+24 (a) "Developmental disability" means a developmental disability as defined has the same meaning
+25 as provided in 53-20-102.
+26 (b) "Employee" means a person who works full-time and year-round for the landowner as part of
+27 the active farm or ranch operation enrolled in the block management program.
+28 (c) "Immediate family member" means a spouse, parent, grandparent, child, grandchild, sibling,
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1249.1
+1 niece, or nephew of the landowner by blood, marriage, or legal adoption.
+2 (d) "Ownership interest" means shares of stock in a corporation, a membership interest in a limited
+3 liability company, or a partnership interest.
+4 (d) (e) "Physical disability" means a person experiencing a condition medically determined to be
+5 permanent and substantial and resulting in significant impairment of the person's functional ability."
+6
+7 Section 4. Section 87-2-735, MCA, is amended to read:
+8 "87-2-735. Landowner preference licenses and permits for deer and antelope -- proof of
+9 ownership. (1) Subject to the provisions of subsection (2) and the limitation in subsection (3) limitations in
+10 subsections (3) and (4), a person who owns 160 acres or more of real property that is primarily used for
+11 agricultural purposes in a hunting district in which a limited number of deer or antelope licenses or permits are
+12 awarded must be issued, on application, a license or permit to hunt deer or antelope in the hunting district
+13 under the terms and conditions of the license or permit.
+14 (2) When the real property is held jointly or in common by several persons, only one of the joint or
+15 common owners is entitled to the preference provided in this section, or the owners may designate their
+16 preference to a person who is an immediate family member, a person who is employed by the owner or owners
+17 as a land manager or in a similar capacity, or to a person with a developmental disability or a physical disability
+18 as determined by the department. Preference may not be awarded to a landowner if the hunting area is totally
+19 within the prescribed boundaries of public land.
+20 (3) Fifteen percent of limited licenses or permits available each year in a hunting district for deer or
+21 antelope must be available to landowners under this section. If the number of persons applying pursuant to this
+22 section exceeds 15% of licenses and permits available for that hunting district, the department shall award the
+23 licenses and permits by drawing. The department shall provide a method of selecting first, second, and third
+24 choice hunting districts if a drawing is required.
+25 (4) (a) Except as provided in subsections (4)(b) and (4)(c), a person claiming landowner
+26 preference under subsection (1) must have continuously owned the land used to establish eligibility for at least
+27 2 years immediately preceding the application deadline.
+28 (b) If one or more individuals transfer qualifying land to a corporation, a limited liability company, or
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1249.1
+1 a partnership that they own entirely in the same proportions as they owned the land, their previous continuous
+2 ownership of the land may count toward the requirements in subsections (4)(a) and (4)(d).
+3 (c) A landowner who acquires qualifying land through an inheritance, a transfer-on-death deed, a
+4 trust following the death of the person who established the trust, or another transfer resulting from the death of
+5 an owner may count the continuous period during which the land was owned by the deceased person or the
+6 trust. If the deceased person transferred the land into the trust before death, the landowner may also count the
+7 period of continuous ownership immediately before the transfer.
+8 (d) An individual claiming preference on the basis of an ownership interest in a corporation, a
+9 limited liability company, or a partnership must have continuously held that interest for at least 2 years
+10 immediately preceding the application deadline, except as provided in subsections (4)(b) and (4)(e). This
+11 subsection (4)(d) does not authorize a designation otherwise prohibited by this section.
+12 (e) An individual who acquires an ownership interest described in subsection (4)(d) through
+13 inheritance, distribution from a trust following the death of the person who established the trust, or another
+14 transfer resulting from the death of the previous owner may include the previous owner's continuous period of
+15 ownership of the interest in determining compliance with subsection (4)(d).
+16 (f) The department shall require documentation sufficient to verify compliance with this subsection
+17 (4), including records establishing the dates of acquisition and conveyance of land and records establishing the
+18 acquisition and continuous ownership of an interest in a corporation, a limited liability company, or a
+19 partnership.
+20 (5) For the purposes of this section, "ownership interest" means shares of stock in a corporation, a
+21 membership interest in a limited liability company, or a partnership interest."
+22
+23 NEW SECTION. Section 5. Effective date. [This act] is effective on passage and approval.
+24 - END -
+- 8 - Authorized Print Version – ****
