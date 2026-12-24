@@ -102,12 +102,12 @@
     },
     {
       "description": "(S) Introduced",
-      "date": "2026-11-16T18:19:53+00:00",
+      "date": "2026-11-16T18:19:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-11-28T06:43:36Z"
+        "log_file_created": "2026-12-24T13:50:05Z"
       }
     },
     {
@@ -182,7 +182,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:12:03Z",
+    "logs_latest_update": "2026-12-24T13:50:05Z",
     "text_extraction_latest_update": "2026-12-19T12:13:21.104314Z",
     "text_extraction_from_logs_update": "2026-12-19T12:12:03Z"
   }

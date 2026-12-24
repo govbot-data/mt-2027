@@ -7,6 +7,7 @@
     "bill"
   ],
   "subject": [
+    "Health",
     "Health Care Services",
     "Rule Making"
   ],
@@ -26,6 +27,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-23T21:37:52+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:50:05Z"
       }
     }
   ],
@@ -51,7 +62,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-24T13:50:05Z",
     "text_extraction_latest_update": "2026-12-12T22:17:47.409614Z",
     "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
   }

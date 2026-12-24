@@ -1,15 +1,17 @@
 {
   "legislative_session": "2027",
   "identifier": "HB 200",
-  "title": "Include workers comp court in statewide adjustments",
+  "title": "Revise homestead property taxes to include trusts",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Courts",
-    "State Finance",
-    "Workers' Compensation"
+    "Revenue, Local",
+    "Revenue, State",
+    "Taxation",
+    "Taxation--Property",
+    "Trusts"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -21,108 +23,108 @@
   "actions": [
     {
       "description": "(LC) Drafter Assigned",
-      "date": "2026-09-21T14:13:12+00:00",
+      "date": "2026-11-07T21:02:08+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(LC) Draft in Legal Review",
-      "date": "2026-11-11T21:20:15+00:00",
+      "date": "2026-12-16T20:29:59+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(LC) Draft in Edit",
-      "date": "2026-11-11T23:30:01+00:00",
+      "date": "2026-12-16T20:58:57+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(LC) Draft in Input/Proofing",
-      "date": "2026-11-16T15:58:22+00:00",
+      "date": "2026-12-16T22:30:49+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(LC) Draft in Final Drafter Review",
-      "date": "2026-11-23T17:36:38+00:00",
+      "date": "2026-12-18T01:55:17+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(LC) Draft in Assembly",
-      "date": "2026-11-23T19:03:13+00:00",
+      "date": "2026-12-18T12:41:25+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(LC) Draft Ready for Delivery",
-      "date": "2026-11-23T21:05:22+00:00",
+      "date": "2026-12-18T19:17:21+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(LC) Draft Delivered to Requester",
-      "date": "2026-11-23T22:39:20+00:00",
+      "date": "2026-12-18T21:25:38+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     },
     {
       "description": "(H) Introduced",
-      "date": "2026-12-16T20:47:10+00:00",
+      "date": "2026-12-23T17:46:57+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T13:09:32Z"
+        "log_file_created": "2026-12-24T13:50:04Z"
       }
     }
   ],
   "sponsorships": [
     {
-      "name": "Eric Tilleman",
+      "name": "Trevor Funseth",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eric Tilleman\"}",
+      "person_id": "~{\"name\": \"Trevor Funseth\"}",
       "organization_id": null
     }
   ],
   "related_bills": [
     {
-      "identifier": "LC 461",
+      "identifier": "LC 1235",
       "legislative_session": "2027",
       "relation_type": "replaces"
     }
@@ -140,10 +142,10 @@
       "classification": ""
     },
     {
-      "note": "LC0461.pdf",
+      "note": "LC1235.pdf",
       "links": [
         {
-          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=16807081",
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17024586",
           "media_type": "application/pdf"
         }
       ],
@@ -155,13 +157,13 @@
   "citations": [],
   "sources": [
     {
-      "url": "https://bills.legmt.gov/#/laws/bill/3/LC0461?open_tab=sum",
+      "url": "https://bills.legmt.gov/#/laws/bill/3/LC1235?open_tab=sum",
       "note": ""
     }
   ],
   "extras": {
-    "bill_draft_number": "LC0461",
-    "by_request_of": "Supreme Court by Law and Justice Interim Committee"
+    "bill_draft_number": "LC1235",
+    "by_request_of": "Trevor Funseth"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:mt/government",
@@ -170,7 +172,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T13:09:32Z",
+    "logs_latest_update": "2026-12-24T13:50:04Z",
     "text_extraction_latest_update": "2026-12-17T13:10:49.736255Z",
     "text_extraction_from_logs_update": "2026-12-17T13:09:32Z"
   }

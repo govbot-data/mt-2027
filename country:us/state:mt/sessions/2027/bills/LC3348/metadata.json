@@ -1,12 +1,16 @@
 {
   "legislative_session": "2027",
   "identifier": "LC3348",
-  "title": "Generally revise taxation laws",
+  "title": "Revise residential property eligibility for reduced tax rates",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Appropriations",
+    "Revenue, Local",
+    "Revenue, State",
+    "Rule Making",
     "Taxation",
     "Taxation--Property"
   ],

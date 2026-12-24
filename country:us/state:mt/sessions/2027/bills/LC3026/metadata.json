@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC3026",
-  "title": "Revise raw milk laws",
+  "title": "Revise laws related to small dairies",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Agriculture"
+    "Agriculture",
+    "Health"
   ],
   "abstracts": [],
   "other_titles": [],

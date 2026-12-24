@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0853",
-  "title": "Generally revise laws related to recreation use of state land",
+  "title": "Revise laws related to license fees for snow grooming on public land",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Recreation"
+    "Recreation",
+    "Revenue, State"
   ],
   "abstracts": [],
   "other_titles": [],

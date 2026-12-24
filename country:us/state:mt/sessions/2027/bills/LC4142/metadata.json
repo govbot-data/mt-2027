@@ -1,12 +1,15 @@
 {
   "legislative_session": "2027",
   "identifier": "LC4142",
-  "title": "Generally revise Montana tax code",
+  "title": "Provide exclusion for capital gains from sale of property to pay debt",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Property",
+    "Revenue, State",
+    "Rule Making",
     "Taxation",
     "Taxation--Individual Income",
     "Taxation--Property"
