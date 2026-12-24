@@ -1,0 +1,504 @@
+Title: 
+Official Title: 
+Source: versions - LC0817.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0817
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING STATEWIDE VOTER REGISTRATION LIST LAWS;
+5 REQUIRING USE OF THE FEDERAL SYSTEMATIC ALIEN VERIFICATION FOR ENTITLEMENTS
+6 PROGRAM FOR CITIZENSHIP VERIFICATION; PROVIDING DEFINITIONS; ESTABLISHING REPORTING
+7 REQUIREMENTS; PROVIDING RULEMAKING AUTHORITY; AMENDING SECTIONS 13-1-101, 13-2-108, 13-
+8 2-220, AND 13-2-221, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 Section 1. Section 13-1-101, MCA, is amended to read:
+13 "13-1-101. Definitions. As used in this title, unless the context clearly indicates otherwise, the
+14 following definitions apply:
+15 (1) "Accepted ballot" means a ballot that has been completed by an elector and the election
+16 administrator has determined that it may be counted.
+17 (2) "Active elector" means an elector whose name has not been placed on the inactive list due to
+18 failure to respond to confirmation notices pursuant to 13-2-220 or 13-19-313.
+19 (3) "Active list" means a list of active electors maintained pursuant to 13-2-220.
+20 (4) "Anything of value" means any goods that have a certain utility to the recipient that is real and
+21 that is ordinarily not given away free but is purchased.
+22 (5) "Application for voter registration" means a voter registration form prescribed by the secretary
+23 of state that is completed and signed by an elector, is submitted to the election administrator, and contains
+24 voter registration information subject to verification as provided by law.
+25 (6) "Ballot" means a paper ballot counted manually or a paper ballot counted by a machine, such
+26 as an optical scan system or other technology that automatically tabulates votes cast by processing the paper
+27 ballots.
+28 (7) (a) "Ballot issue" or "issue" means a proposal submitted to the people at an election for their
+- 1 - LC 817
+
+70th Legislature 2027 LC 0817
+1 approval or rejection, including but not limited to an initiative, referendum, proposed constitutional amendment,
+2 recall question, school levy question, bond issue question, or ballot question.
+3 (b) For the purposes of chapters 35 and 37, an issue becomes a "ballot issue" upon certification by
+4 the proper official that the legal procedure necessary for its qualification and placement on the ballot has been
+5 completed, except that a statewide issue becomes a "ballot issue" upon preparation and transmission by the
+6 secretary of state of the form of the petition or referral to the person who submitted the proposed issue.
+7 (8) "Ballot issue committee" means a political committee specifically organized to support or
+8 oppose a ballot issue.
+9 (9) "Ballot number variance" means the difference between the number of ballots issued for both
+10 poll electors and absentee electors and the number of ballots counted.
+11 (10) "Candidate" means:
+12 (a) an individual who has filed a declaration or petition for nomination, acceptance of nomination,
+13 or appointment as a candidate for public office as required by law;
+14 (b) for the purposes of chapter 35, 36, or 37, an individual who has solicited or received and
+15 retained contributions, made expenditures, or given consent to an individual, organization, political party, or
+16 committee to solicit or receive and retain contributions or make expenditures on the individual's behalf to secure
+17 nomination or election to any office at any time, whether or not the office for which the individual will seek
+18 nomination or election is known when the:
+19 (i) solicitation is made;
+20 (ii) contribution is received and retained; or
+21 (iii) expenditure is made; or
+22 (c) an officeholder who is the subject of a recall election.
+23 (11) "Challenged ballot" means a ballot cast by an individual whose eligibility to vote has been
+24 challenged pursuant to 13-13-301.
+25 (12) (a) "Contribution" means:
+26 (i) the receipt by a candidate or a political committee of an advance, gift, loan, conveyance,
+27 deposit, payment, or distribution of money or anything of value to support or oppose a candidate or a ballot
+28 issue;
+- 2 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (ii) an expenditure, including an in-kind expenditure, that is made in coordination with a candidate
+2 or ballot issue committee and is reportable by the candidate or ballot issue committee as a contribution;
+3 (iii) the receipt by a political committee of funds transferred from another political committee; or
+4 (iv) the payment by a person other than a candidate or political committee of compensation for the
+5 personal services of another person that are rendered to a candidate or political committee.
+6 (b) The term does not mean:
+7 (i) services provided without compensation by individuals volunteering a portion or all of their time
+8 on behalf of a candidate or political committee;
+9 (ii) meals and lodging provided by individuals in their private residences for a candidate or other
+10 individual;
+11 (iii) the use of a person's real property for a fundraising reception or other political event; or
+12 (iv) the cost of a communication not for distribution to the general public by a religious organization
+13 exempt from federal income tax when compliance with Title 13 would burden the organization's sincerely held
+14 religious beliefs or practices.
+15 (c) This definition does not apply to Title 13, chapter 37, part 6.
+16 (13) "Coordinated", including any variations of the term, means made in cooperation with, in
+17 consultation with, at the request of, or with the express prior consent of a candidate or political committee or an
+18 agent of a candidate or political committee.
+19 (14) "De minimis act" means an action, contribution, or expenditure that is so small that it does not
+20 trigger registration, reporting, disclaimer, or disclosure obligations under Title 13, chapter 35 or 37, or warrant
+21 enforcement as a campaign practices violation under Title 13, chapter 37.
+22 (15) "Disability" means a temporary or permanent mental or physical condition, such as:
+23 (a) impaired vision;
+24 (b) being deaf or hard of hearing;
+25 (c) impaired mobility. Individuals having impaired mobility include those who require use of a
+26 wheelchair and those who are ambulatory but are physically impaired because of age, disability, or disease.
+27 (d) impaired mental or physical functioning that makes it difficult for the person to participate in the
+28 process of voting.
+- 3 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (16) "Election" means a general, special, or primary election held pursuant to the requirements of
+2 state law, regardless of the time or purpose.
+3 (17) (a) "Election administrator" means, except as provided in subsection (17)(b), the county clerk
+4 and recorder or the individual designated by a county governing body to be responsible for all election
+5 administration duties, except that with regard to school elections not administered by the county, the term
+6 means the school district clerk.
+7 (b) As used in chapter 2 regarding voter registration, the term means the county clerk and recorder
+8 or the individual designated by a county governing body to be responsible for all election administration duties
+9 even if the school election is administered by the school district clerk.
+10 (18) (a) "Election communication" means the following forms of communication to support or
+11 oppose a candidate or ballot issue:
+12 (i) a paid advertisement broadcast over radio, television, cable, or satellite;
+13 (ii) paid placement of content on the internet or other electronic communication network;
+14 (iii) a paid advertisement published in a newspaper or periodical or on a billboard;
+15 (iv) a mailing; or
+16 (v) printed materials.
+17 (b) The term does not mean:
+18 (i) an activity or communication for the purpose of encouraging individuals to register to vote or to
+19 vote, if that activity or communication does not mention or depict a clearly identified candidate or ballot issue;
+20 (ii) a communication that does not support or oppose a candidate or ballot issue;
+21 (iii) a bona fide news story, commentary, blog, or editorial distributed through the facilities of any
+22 broadcasting station, newspaper, magazine, internet website, or other periodical publication of general
+23 circulation;
+24 (iv) a communication by any membership organization or corporation to its members, stockholders,
+25 or employees;
+26 (v) a communication not for distribution to the general public by a religious organization exempt
+27 from federal income tax when compliance with Title 13 would burden the organization's sincerely held religious
+28 beliefs or practices; or
+- 4 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (vi) a communication that the commissioner determines by rule is not an election communication.
+2 (19) "Election judge" means a person who is appointed pursuant to Title 13, chapter 4, part 1, to
+3 perform duties as specified by law.
+4 (20) "Election official" means an election administrator, election deputy, or election judge.
+5 (21) "Election worker" means an individual designated by an election official to perform election
+6 support duties.
+7 (22) (a) "Electioneering communication" means a paid communication that is publicly distributed by
+8 radio, television, cable, satellite, internet website, newspaper, periodical, billboard, mail, or any other
+9 distribution of printed materials, that is made within 60 days of the initiation of voting in an election, that does
+10 not support or oppose a candidate or ballot issue, that can be received by more than 100 recipients in the
+11 district voting on the candidate or ballot issue, and that:
+12 (i) refers to one or more clearly identified candidates in that election;
+13 (ii) depicts the name, image, likeness, or voice of one or more clearly identified candidates in that
+14 election; or
+15 (iii) refers to a political party, ballot issue, or other question submitted to the voters in that election.
+16 (b) The term does not mean:
+17 (i) a bona fide news story, commentary, blog, or editorial distributed through the facilities of any
+18 broadcasting station, newspaper, magazine, internet website, or other periodical publication of general
+19 circulation unless the facilities are owned or controlled by a candidate or political committee;
+20 (ii) a communication by any membership organization or corporation to its members, stockholders,
+21 or employees;
+22 (iii) a commercial communication that depicts a candidate's name, image, likeness, or voice only in
+23 the candidate's capacity as owner, operator, or employee of a business that existed prior to the candidacy;
+24 (iv) a communication that constitutes a candidate debate or forum or that solely promotes a
+25 candidate debate or forum and is made by or on behalf of the person sponsoring the debate or forum;
+26 (v) a communication not for distribution to the general public by a religious organization exempt
+27 from federal income tax when compliance with Title 13 would burden the organization's sincerely held religious
+28 beliefs or practices; or
+- 5 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (vi) a communication that the commissioner determines by rule is not an electioneering
+2 communication.
+3 (23) "Elector" means an individual qualified to vote under state law.
+4 (24) (a) "Expenditure" means a purchase, payment, distribution, loan, advance, promise, pledge, or
+5 gift of money or anything of value:
+6 (i) made by a candidate or political committee to support or oppose a candidate or a ballot issue;
+7 (ii) made by a candidate while the candidate is engaging in campaign activity to pay child-care
+8 expenses as provided in 13-37-220; or
+9 (iii) used or intended for use in making independent expenditures or in producing electioneering
+10 communications.
+11 (b) The term does not mean:
+12 (i) services, food, or lodging provided in a manner that they are not considered contributions as
+13 defined in this section;
+14 (ii) except as provided in subsection (24)(a)(ii), payments by a candidate for personal travel
+15 expenses, food, clothing, lodging, or personal necessities for the candidate and the candidate's family;
+16 (iii) the cost of any bona fide news story, commentary, blog, or editorial distributed through the
+17 facilities of any broadcasting station, newspaper, magazine, or other periodical publication of general
+18 circulation;
+19 (iv) the cost of any communication by any membership organization or corporation to its members
+20 or stockholders or employees;
+21 (v) the use of a person's real property for a fundraising reception or other political event; or
+22 (vi) the cost of a communication not for distribution to the general public by a religious organization
+23 exempt from federal income tax when compliance with Title 13 would burden the organization's sincerely held
+24 religious beliefs or practices.
+25 (c) This definition does not apply to Title 13, chapter 37, part 6.
+26 (25) "Federal election" means an election in even-numbered years in which an elector may vote for
+27 individuals for the office of president of the United States or for the United States congress.
+28 (26) "General election" means an election that is held for offices that first appear on a primary
+- 6 - LC 817
+
+70th Legislature 2027 LC 0817
+1 election ballot, unless the primary is canceled as authorized by law, and that is held on a date specified in 13-1-
+2 104.
+3 (27) "Inactive elector" means an individual who failed to respond to confirmation notices and whose
+4 name was placed on the inactive list pursuant to 13-2-220 or 13-19-313.
+5 (28) "Inactive list" means a list of inactive electors maintained pursuant to 13-2-220 or 13-19-313.
+6 (29) (a) "Incidental committee" means a political committee that is not specifically organized or
+7 operating for the primary purpose of supporting or opposing candidates or ballot issues but that may
+8 incidentally become a political committee by receiving a contribution or making an expenditure.
+9 (b) For the purpose of this subsection (29), the primary purpose is determined by the
+10 commissioner by rule and includes criteria such as the allocation of budget, staff, or members' activity or the
+11 statement of purpose or goal of the person or individuals that form the committee.
+12 (30) "Independent committee" means a political committee organized for the primary purpose of
+13 receiving contributions and making expenditures that is not controlled either directly or indirectly by a candidate
+14 and that does not coordinate with a candidate in conjunction with the making of expenditures except pursuant
+15 to the limits set forth in 13-37-216(1).
+16 (31) "Independent expenditure" means an expenditure for an election communication to support or
+17 oppose a candidate or ballot issue made at any time that is not coordinated with a candidate or ballot issue
+18 committee.
+19 (32) "Individual" means a human being.
+20 (33) "Legally registered elector" means an individual whose application for voter registration was
+21 accepted, processed, and verified as provided by law.
+22 (34) "Mail ballot election" means any election that is conducted under Title 13, chapter 19, by
+23 mailing ballots to all active electors.
+24 (35) "Overvote" means the number of selections made by an elector on a ballot is more than the
+25 maximum number allowed.
+26 (36) "Person" means an individual, corporation, association, firm, partnership, cooperative,
+27 committee, including a political committee, club, union, or other organization or group of individuals or a
+28 candidate as defined in this section.
+- 7 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (37) "Place of deposit" means a location designated by the election administrator pursuant to 13-19-
+2 307 for a mail ballot election conducted under Title 13, chapter 19.
+3 (38) (a) "Political committee" means a combination of two or more individuals or a person other than
+4 an individual who receives a contribution or makes an expenditure:
+5 (i) to support or oppose a candidate or a committee organized to support or oppose a candidate
+6 or a petition for nomination;
+7 (ii) to support or oppose a ballot issue or a committee organized to support or oppose a ballot
+8 issue; or
+9 (iii) to prepare or disseminate an election communication, an electioneering communication, or an
+10 independent expenditure.
+11 (b) Political committees include ballot issue committees, incidental committees, independent
+12 committees, and political party committees.
+13 (c) A candidate and the candidate's treasurer do not constitute a political committee.
+14 (d) A political committee is not formed when:
+15 (i) a combination of two or more individuals or a person other than an individual makes an election
+16 communication, an electioneering communication, or an independent expenditure of $250 or less; or
+17 (ii) two or more candidates make an election communication or an electioneering communication
+18 together in support of their own campaigns.
+19 (e) A joint fundraising committee is not a political committee.
+20 (39) "Political party committee" means a political committee formed by a political party organization
+21 and includes all county and city central committees.
+22 (40) "Political party organization" means a political organization that:
+23 (a) was represented on the official ballot in either of the two most recent statewide general
+24 elections; or
+25 (b) has met the petition requirements provided in Title 13, chapter 10, part 5.
+26 (41) "Political subdivision" means a county, consolidated municipal-county government,
+27 municipality, special purpose district, or any other unit of government, except school districts, having authority
+28 to hold an election.
+- 8 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (42) "Polling place election" means an election primarily conducted at polling places rather than by
+2 mail under the provisions of Title 13, chapter 19.
+3 (43) "Primary" or "primary election" means an election held on a date specified in 13-1-107 to
+4 nominate candidates for offices filled at a general election.
+5 (44) "Provisional ballot" means a ballot cast by an elector whose identity or eligibility to vote has not
+6 been verified as provided by law.
+7 (45) "Provisionally registered elector" means an individual whose application for voter registration
+8 was accepted but whose identity or eligibility has not yet been verified as provided by law.
+9 (46) "Public office" means a state, county, municipal, school, or other district office that is filled by
+10 the people at an election.
+11 (47) "Random-sample audit" means an audit involving a manual count of ballots from designated
+12 races and ballot issues in precincts selected through a random process as provided in 13-17-503 and 13-17-
+13 510.
+14 (48) "Registrar" means the county election administrator and any regularly appointed deputy or
+15 assistant election administrator.
+16 (49) "Regular ballot" means an official ballot that has been issued to an elector.
+17 (50) "Regular school election" means the school trustee election provided for in 20-20-105(1).
+18 (51) "Rejected ballot" means a ballot that has been cast but cannot be counted by law.
+19 (52) "Religious organization" means a house of worship with the major purpose of supporting
+20 religious activities, including but not limited to a church, mosque, shrine, synagogue, or temple. The organic
+21 documents of the organization must list a formal code of doctrine and discipline, and the organization must
+22 spend the majority of its money on religious activities such as regular religious services, educational
+23 preparation for its ministers, development and support of its ministers, membership development, outreach and
+24 support, and the production and distribution of religious literature developed by the organization.
+25 (53) "Replacement ballot" means a regular ballot issued by an election administrator or election
+26 judge to replace a regular ballot.
+27 (54) "Report of the canvass" means a report that contains the information required to be entered
+28 into the record at the canvass as provided in 13-15-404 and 13-15-506.
+- 9 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (55) "SAVE program" means the systematic alien verification for entitlements program, or any
+2 successor program, administered by the United States department of homeland security.
+3 (55) (56) "School election" has the meaning provided in 20-1-101.
+4 (56) (57) "School election filing officer" means the filing officer with whom the declarations for
+5 nomination for school district office were filed or with whom the school ballot issue was filed.
+6 (57) (58) "School recount board" means the board authorized pursuant to 20-20-420 to perform
+7 recount duties in school elections.
+8 (58) (59) "Signature envelope" means an envelope that contains a secrecy envelope and ballot
+9 and that is designed to:
+10 (a) allow election officials, upon examination of the outside of the envelope, to determine that the
+11 ballot is being submitted by someone who is in fact a qualified elector and who has not already voted; and
+12 (b) allow it to be used in the United States mail.
+13 (59) (60) "Special election" means an election held on a day other than the day specified for a
+14 primary election, general election, or regular school election.
+15 (60) (61) "Special purpose district" means an area with special boundaries created as authorized
+16 by law for a specialized and limited purpose.
+17 (61) (62) "Spoiled ballot" means a ballot that has been mistakenly marked, damaged, or altered.
+18 (62) (63) "Statewide voter registration list" means the centralized voter registration list
+19 established and maintained pursuant to 13-2-107 and 13-2-108.
+20 (63) (64) "Support or oppose", including any variations of the term, means:
+21 (a) using express words, including but not limited to "vote", "oppose", "support", "elect", "defeat", or
+22 "reject", that call for the nomination, election, or defeat of one or more clearly identified candidates, the election
+23 or defeat of one or more political parties, or the passage or defeat of one or more ballot issues submitted to
+24 voters in an election; or
+25 (b) otherwise referring to or depicting one or more clearly identified candidates, political parties, or
+26 ballot issues in a manner that is susceptible of no reasonable interpretation other than as a call for the
+27 nomination, election, or defeat of the candidate in an election, the election or defeat of the political party, or the
+28 passage or defeat of the ballot issue or other question submitted to the voters in an election.
+- 10 - LC 817
+
+70th Legislature 2027 LC 0817
+1
+2 (64) (65) "Undervote" means when the number of choices selected by an elector on a ballot is
+3 less than the maximum number allowed for that contest or when no selection is made for a single-choice
+4 contest.
+5 (65) (66) "Valid vote" means a vote that has been counted as valid or determined to be valid as
+6 provided in 13-15-206.
+7 (66) (67) "Voided ballot" means a ballot that has been marked "void" by an election
+8 administrator.
+9 (67) (68) "Voted ballot" means a ballot that is:
+10 (a) deposited in the ballot box at a polling place;
+11 (b) received at the election administrator's office; or
+12 (c) returned to a place of deposit.
+13 (68) (69) "Voter interface device" means a voting system that:
+14 (a) is accessible to electors with disabilities;
+15 (b) communicates voting instructions and ballot information to a voter;
+16 (c) allows the voter to select and vote for candidates and issues and to verify and change
+17 selections; and
+18 (d) produces a paper ballot that displays electors' choices so the elector can confirm the ballot's
+19 accuracy and that may be manually counted.
+20 (69) (70) "Voting system" or "system" means any machine, device, technology, or equipment
+21 used to automatically record, tabulate, or process the vote of an elector cast on a paper ballot."
+22
+23 Section 2. Section 13-2-108, MCA, is amended to read:
+24 "13-2-108. Rulemaking for statewide voter registration list. (1) The secretary of state shall adopt
+25 rules to implement the provisions of 42 U.S.C. 15483 and this chapter.
+26 (2) The rules must include but are not limited to:
+27 (a) a list of maintenance procedures, including new data entry, updates, registration transfers, use
+28 of the SAVE program as defined in 13-1-101, and other procedures for keeping information current and
+- 11 - LC 817
+
+70th Legislature 2027 LC 0817
+1 accurate;
+2 (b) proper maintenance and use of active and inactive lists;
+3 (c) proper maintenance and use of lists for legally registered electors and provisionally registered
+4 electors;
+5 (d) technical security of the statewide voter registration system;
+6 (e) information security with respect to keeping from general public distribution driver's license
+7 numbers, whole or partial social security numbers, and address information protected from general disclosure
+8 pursuant to 13-2-115; and
+9 (f) quality control measures for the system and system users.
+10 (3) The rules adopted by the secretary of state must reflect that an elector who was properly
+11 registered prior to January 1, 2003, is considered a legally registered elector."
+12
+13 Section 3. Section 13-2-220, MCA, is amended to read:
+14 "13-2-220. Maintenance of active and inactive voter registration lists for elections -- citizenship
+15 verification -- rules by secretary of state -- reporting requirements. (1) (a) The secretary of state shall
+16 conduct comparisons of the statewide voter registration list against the SAVE program, as defined in 13-1-101,
+17 at least twice each year, with at least one comparison occurring no later than 180 days prior to a primary or
+18 general election for federal office.
+19 (b) The secretary of state shall identify for followup individuals whose SAVE program response
+20 indicates:
+21 (i) that the individual is not a citizen of the United States;
+22 (ii) that the SAVE program is not able to verify citizenship; or
+23 (iii) that the SAVE program returns no determination on the individual.
+24 (c) Within 10 days after receiving a response identified under subsection (1)(b) from the SAVE
+25 program, the secretary of state shall transmit the individual's name and SAVE program response to the
+26 appropriate election administrator for the process provided in subsection (2).
+27 (2) (a) An election administrator who receives an individual's name and SAVE program response
+28 under subsection (1) shall follow up to verify whether the individual is a citizen of the United States as provided
+- 12 - LC 817
+
+70th Legislature 2027 LC 0817
+1 in this subsection (2).
+2 (b) Within 10 days after receipt of an individual's name and SAVE program response, the election
+3 administrator shall send the individual a notice by first-class mail to the individual's address of record that
+4 states:
+5 (i) that records indicate that the individual may not be a citizen of the United States;
+6 (ii) that the individual's voter registration remains active while the notice is pending;
+7 (iii) that the individual has 30 days after the date of the notice to confirm citizenship by providing
+8 evidence of citizenship in the manner prescribed by the secretary of state in rule; and
+9 (iv) that the individual's voter registration will be canceled if the individual does not provide
+10 evidence of citizenship within 30 days of the date of the notice or if the individual is shown to not be a citizen.
+11 (c) If the individual provides evidence of citizenship within 30 days of the date of the notice, the
+12 election administrator shall retain the registration and record the result in the statewide voter registration
+13 system.
+14 (d) The followup required in subsection (2)(a) is complete upon the earliest of the following:
+15 (i) the date the individual confirms in writing that they are not a citizen of the United States; or
+16 (ii) the date the 30-day period ends if the individual has not provided evidence of citizenship.
+17 (e) When the followup required in subsection (2)(a) is complete and the information received
+18 shows that the individual's voter registration should be canceled, the election administrator shall cancel the
+19 individual's voter registration.
+20 (f) As required by 52 U.S.C. 20507, an individual's voter registration may not be canceled under
+21 this section during the 90 days prior to a primary or general election for federal office. The election administrator
+22 shall complete the cancellation after the election. This subsection (2) does not prohibit cancellation at the
+23 written request of the individual.
+24 (g) An election administrator may not cancel an individual's voter registration based solely on a
+25 SAVE program response without completing the followup steps required in this subsection (2).
+26 (h) All data used for the procedures prescribed in this subsection (2) must be processed in a
+27 secure environment consistent with state and federal data privacy provisions. Personally identifiable information
+28 may not be disclosed publicly, except as provided by law.
+- 13 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (3) The rules adopted by the secretary of state under 13-2-108 must include the following
+2 procedures, at least one of which an election administrator shall follow annually:
+3 (a) compare the entire list of registered electors, including electors on the absentee ballot list,
+4 against the national change of address files and provide appropriate confirmation notice to those individuals
+5 whose addresses have apparently changed;
+6 (b) mail a nonforwardable, first-class, "return if undeliverable--address correction requested" notice
+7 to all registered electors, including electors on the absentee ballot list, of each jurisdiction to confirm their
+8 addresses and provide the appropriate confirmation notice to those individuals who return the notices;
+9 (c) mail a targeted mailing to electors, including electors on the absentee ballot list, who failed to
+10 vote in the preceding federal general election and to applicants who failed to provide required information on
+11 registration forms by:
+12 (i) sending the list of nonvoters a nonforwardable notice, followed by the appropriate forwardable
+13 confirmation notice to those electors who appear to have moved from their addresses of record;
+14 (ii) comparing the list of nonvoters against the national change of address files, followed by the
+15 appropriate confirmation notices to those electors who appear to have moved from their addresses of record;
+16 (iii) sending forwardable confirmation notices; or
+17 (iv) making a door-to-door canvass.
+18 (2) (4) (a) Any notices returned as undeliverable to the election administrator or any notices to which
+19 the elector fails to respond after the election administrator uses the procedures provided in subsection (1) must
+20 be followed within 30 days by an appropriate confirmation notice that is a forwardable, first-class, postage-paid,
+21 self-addressed, return notice.
+22 (b) If the elector fails to respond within 30 days of the final confirmation notice, after the 30th day,
+23 the election administrator shall move the elector to the inactive list and work with the secretary of state's office
+24 and the motor vehicle division in the department of justice to verify the elector's address.
+25 (c) If the election administrator is not able to verify the elector's address, the elector must be
+26 placed on the inactive list until they follow the procedure in 13-2-222 or 13-2-304, as applicable.
+27 (3) (5) A procedure used by an election administrator pursuant to this section must be completed at
+28 least 90 days before a primary or general election for federal office.
+- 14 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (4) (6) An elector's registration may be reactivated pursuant to 13-2-222 or may be canceled pursuant
+2 to 13-2-402.
+3 (5) (7) The secretary of state shall adopt rules to maintain applicants, including removing provisionally
+4 registered electors and electors found to be in violation of the citizenship requirement in 13-1-111(1)(d).
+5 (8) By September 1 of each year, the secretary of state shall provide a report to the state
+6 administration and veterans' affairs interim committee in accordance with 5-11-210 that includes the following:
+7 (a) the number of records checked against the SAVE program in the previous 12 months;
+8 (b) the number of individuals identified as possible noncitizens;
+9 (c) the number of individuals removed from the statewide voter registration list after investigation
+10 by an election administrator; and
+11 (d) any recommendations for statutory or administrative changes to ensure the accuracy of the
+12 statewide voter registration list."
+13
+14 Section 4. Section 13-2-221, MCA, is amended to read:
+15 "13-2-221. Agency-based registration -- reporting requirements. (1) Qualified individuals must be
+16 given the opportunity to register to vote when applying for or receiving services or assistance:
+17 (a) at an agency that provides public assistance;
+18 (b) at or through an agency that provides state-funded programs primarily engaged in providing
+19 services to persons with disabilities; or
+20 (c) at another agency designated by the secretary of state with the consent of the agency.
+21 (2) Agency-based registration sites must:
+22 (a) distribute application for voter registration forms with each application for services or
+23 assistance; and
+24 (b) assist an applicant in completing an application for voter registration form unless the applicant
+25 refuses assistance.
+26 (3) The completed application for voter registration form must be transmitted by the agency to the
+27 election administrator of the county of the elector's residence within the time period specified by Title 52,
+28 chapter 205, U.S.C.
+- 15 - LC 817
+
+70th Legislature 2027 LC 0817
+1 (4) (a) A state agency shall report to the secretary of state within 10 days after the agency receives
+2 information indicating that an individual is not a citizen of the United States or if the agency cannot verify the
+3 citizenship of an individual.
+4 (b) The report must include the individual's name, date of birth, any identifying number the agency
+5 holds, and the record on which the report is based.
+6 (c) This section does not require an agency to collect information that the agency does not
+7 otherwise hold.
+8 (5) (a) Upon receipt of a report under this section, the secretary of state shall compare the report
+9 with the statewide voter registration list and review each reported individual who is registered to vote, including
+10 by submitting the individual's name to the SAVE program.
+11 (b) The secretary of state shall process the individual's SAVE program response in the manner
+12 prescribed in 13-2-220.
+13 (6) Within 30 days after the end of each calendar quarter, each state agency shall submit to the
+14 secretary of state a written summary stating the number of reports the agency made under subsection (4)
+15 during the preceding quarter.
+16 (7) This section does not require or authorize a disclosure of information that is prohibited by
+17 federal law, including 7 U.S.C. 2020 and 42 U.S.C. 1396.
+18 (4) (8) As used in this section, "agency" means a state agency as defined in 2-4-102(2)(a) or an office
+19 of a city, county, consolidated city-county government, or town."
+20
+21 NEW SECTION. Section 5. Severability. If a part of [this act] is invalid, all valid parts that are
+22 severable from the invalid part remain in effect. If a part of [this act] is invalid in one or more of its applications,
+23 the part remains in effect in all valid applications that are severable from the invalid applications.
+24
+25 NEW SECTION. Section 6. Effective date. [This act] is effective on passage and approval.
+26 - END -
+- 16 - LC 817

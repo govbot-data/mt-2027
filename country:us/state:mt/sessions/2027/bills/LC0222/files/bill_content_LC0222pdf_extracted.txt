@@ -1,0 +1,164 @@
+Title: 
+Official Title: 
+Source: versions - LC0222.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0222.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT ESTABLISHING LAW ENFORCEMENT IDENTIFICATION AND
+5 ACCOUNTABILITY LAWS; PROVIDING LEGISLATIVE FINDINGS AND PURPOSE; PROVIDING
+6 APPLICABILITY; PROHIBITING CERTAIN LAW ENFORCEMENT OFFICERS FROM WEARING FACIAL
+7 COVERINGS WHILE PERFORMING PUBLIC-FACING LAW ENFORCEMENT ACTIVITIES; REQUIRING
+8 VISIBLE AGENCY AND UNIQUE IDENTIFICATION; PROVIDING EXCEPTIONS; REQUIRING LAW
+9 ENFORCEMENT AGENCY POLICIES AND TRAINING; PROVIDING ENFORCEMENT; REQUIRING THE
+10 MONTANA PUBLIC SAFETY OFFICERS AND STANDARDS COUNCIL TO ADOPT POLICIES; PROHIBITING
+11 UNMARKED LAW ENFORCEMENT VEHICLES WITH CERTAIN EXCEPTIONS; LIMITING THE EXERCISE
+12 OF PRIVILEGE AND IMMUNITY FOR A PERSON CONVICTED OF CERTAIN OFFENSES WHILE WEARING
+13 A FACIAL COVERING; PROVIDING DEFINITIONS; AND PROVIDING RULEMAKING AUTHORITY.”
+14
+15 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+16
+17 NEW SECTION. Section 1. Short title. [Sections 1 through 10] may be cited as the "Law
+18 Enforcement Identification and Accountability Act".
+19
+20 NEW SECTION. Section 2. Purpose -- applicability. (1) The legislature finds that a person subject
+21 to an arrest, search, seizure, detention, crowd-control measure, or other exercise of state or local government
+22 authority should ordinarily be able to recognize an officer as a public official and later identify the officer or the
+23 officer's agency for the purposes of a complaint, investigation, testimony, or judicial proceeding.
+24 (2) The purposes of [sections 1 through 10] are to promote public accountability, deter
+25 impersonation of law enforcement officers, and preserve public confidence while protecting officer safety and
+26 undercover and tactical operations.
+27 (3) (a) [Sections 1 through 9] apply only to a law enforcement officer who is exercising authority
+28 under state or local law.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0222.1
+1 (b) [Sections 1 through 9] do not apply to:
+2 (i) an officer or employee of the United States acting under federal authority;
+3 (ii) an officer or employee of a federally recognized tribal nation acting under tribal or federal
+4 authority; or
+5 (iii) an out-of-state officer acting solely under the law of another state.
+6 (4) If an officer holds more than one commission or source of authority, application of [sections 1
+7 through 10] is determined by the authority the officer is exercising during the activity at issue.
+8
+9 NEW SECTION. Section 3. Definitions. As used in [sections 1 through 10], the following definitions
+10 apply:
+11 (1) "Agency" means a department, bureau, office, or other entity of the state or a political
+12 subdivision that employs or appoints a law enforcement officer.
+13 (2) (a) "Facial covering" means an opaque mask, garment, helmet, hood, balaclava, or other item
+14 that covers or obscures enough of the face to materially impede recognition of the wearer.
+15 (b) The term does not include ordinary prescription eyewear or sunglasses that do not otherwise
+16 materially impede recognition.
+17 (3) (a) "Law enforcement officer" means:
+18 (i) a peace officer as defined in 46-1-202;
+19 (ii) a law enforcement officer or reserve officer as defined in 7-32-201 when authorized to perform
+20 law enforcement duties; or
+21 (iii) an agent as defined in 44-2-111.
+22 (b) The term does not include a federal officer, an officer or employee of a federally recognized
+23 tribal nation, or a person acting solely under federal or tribal authority.
+24 (4) "Law enforcement vehicle" means a vehicle used in the service of an agency.
+25 (5) "Public-facing law enforcement activity" means an activity in which an officer, while exercising
+26 or purporting to exercise authority under state or local law, interacts with or is readily observable by a member
+27 of the public and performs or assists with:
+28 (a) an arrest, detention, search, seizure, citation, traffic stop, service of process, or execution of a
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0222.1
+1 warrant;
+2 (b) patrol, crowd control, or enforcement of criminal or traffic laws; or
+3 (c) another activity involving a command backed by the officer's government authority.
+4 (6) "Unique identification number" means a badge number, employee number, or other
+5 alphanumeric identifier assigned by an agency that allows the agency to identify the officer without requiring
+6 public display of the officer's name.
+7
+8 NEW SECTION. Section 4. Facial covering prohibited -- identification required. (1) Except as
+9 provided in [section 5], a law enforcement officer may not knowingly wear a facial covering while performing a
+10 public-facing law enforcement activity.
+11 (2) While performing a public-facing law enforcement activity, a law enforcement officer shall
+12 display on the outermost garment, protective vest, or equipment worn by the officer:
+13 (a) the name or abbreviation of the officer's agency; and
+14 (b) the officer's unique identification number in a visible size and location.
+15 (3) An officer acting in a rapidly evolving emergency does not violate subsection (2) if compliance
+16 is temporarily impracticable and the officer complies as soon as reasonably practicable.
+17
+18 NEW SECTION. Section 5. Exceptions for facial coverings. (1) A law enforcement officer may
+19 wear a facial covering only to the extent and for the period necessary for:
+20 (a) an undercover or covert operation or a specialized tactical or similar operation when the facial
+21 covering is related to the mission or officer safety;
+22 (b) use of personal protective equipment for protection from environmental hazard or required by
+23 an occupational safety standard or medical guidance;
+24 (c) a reasonable accommodation required by the federal Americans with Disabilities Act of 1990 or
+25 the Montana Human Rights Act, Title 49, chapter 2; or
+26 (d) protection against a specific and articulable threat if the agency head or the agency head's
+27 designee makes a written determination that the threat is credible and that less restrictive protective measures
+28 are inadequate.
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0222.1
+1 (2) Except for the purpose of an undercover or covert operation, an officer wearing a facial
+2 covering under this section shall comply with the identification requirements in [section 4].
+3 (3) An exception under subsection (1)(d) expires after 90 days unless renewed in writing based on
+4 a continuing specific and articulable threat.
+5
+6 NEW SECTION. Section 6. Agency facial covering policy -- complaints -- training. (1) Each
+7 agency shall adopt and publicly post a written policy implementing [sections 1 through 7]. The policy must:
+8 (a) restate the prohibition and exceptions provided in [sections 4 and 5];
+9 (b) identify the official authorized to approve and review an exception under [section 5(1)(d)];
+10 (c) provide a process for receiving, investigating, and resolving reports of violations;
+11 (d) prohibit retaliation against a person who in good faith makes a report of a violation or provides
+12 information concerning a suspected violation; and
+13 (e) provide progressive corrective action for violations, including retraining for an initial nonwillful
+14 violation and discipline for a knowing or repeated violation.
+15 (2) An agency shall provide training concerning [sections 1 through 7] and the agency policy to
+16 each law enforcement officer before the officer performs a public-facing law enforcement activity after [the
+17 effective date of this act].
+18
+19 NEW SECTION. Section 7. Enforcement -- limitations. (1) An agency shall report to the Montana
+20 public safety officer standards and training council established in 2-15-2029 when a certified officer employed
+21 by that agency demonstrates a pattern of willful violations of [section 4]. The council may investigate the report
+22 and take action concerning the officer's certification as provided in 44-4-403.
+23 (2) A violation of [section 4] does not:
+24 (a) constitute official misconduct under 45-7-401 solely by reason of the violation;
+25 (b) create a private right of action or a claim for damages;
+26 (c) invalidate an otherwise lawful arrest, detention, search, seizure, citation, or prosecution;
+27 (d) require exclusion or suppression of evidence;
+28 (e) provide a defense to an offense involving assault on a peace officer, obstruction of a peace
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0222.1
+1 officer, or resisting arrest; and
+2 (f) alter any right, claim, defense, remedy, or immunity otherwise provided by state or federal law.
+3
+4 NEW SECTION. Section 8. Council duties -- rulemaking. The Montana public safety officer
+5 standards and training council shall adopt rules necessary to implement [sections 1 through 8]. The rules must:
+6 (1) provide a model agency policy;
+7 (2) establish standards for reporting and reviewing a demonstrated pattern of willful violations; and
+8 (3) preserve the exceptions and limitations provided in [sections 5 and 7].
+9
+10 NEW SECTION. Section 9. Required marking of law enforcement vehicles -- exception. (1) In
+11 addition to the requirements under 61-9-402 and except as provided in subsection (2), a law enforcement
+12 vehicle must be clearly marked with the name of the proper agency on each side of the vehicle in plain letters
+13 kept distinct and visible while performing a public-facing law enforcement activity.
+14 (2) Law enforcement vehicles may be unmarked when used for undercover or covert operations or
+15 confidential investigative purposes necessary to enforce the laws of this state and when marking would
+16 reasonably be expected to compromise an investigation.
+17
+18 NEW SECTION. Section 10. Limits of privilege -- offenses committed while wearing facial
+19 covering. Notwithstanding any other provision of law, a person who is convicted of an assault or assault-
+20 related offense, false imprisonment or unlawful restraint, false arrest, abuse of process or official misconduct, or
+21 malicious prosecution while wearing a facial covering during the commission of the offense may not be entitled
+22 to assert any privilege or immunity for the person's tortious conduct against a claim of civil liability and shall be
+23 liable to the individual harmed by the conduct for actual damages or statutory damages of not less than
+24 $10,000, whichever is greater.
+25
+26 NEW SECTION. Section 11. Codification instruction. [Sections 1 through 10] are intended to be
+27 codified as an integral part of Title 44, and the provisions of Title 44 apply to [sections 1 through 10].
+28 - END -
+- 5 - Authorized Print Version – ****

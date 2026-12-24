@@ -1,0 +1,363 @@
+Title: 
+Official Title: 
+Source: versions - LC0348.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0348.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT ALLOWING AN APPROPRIATOR TO CHANGE AN
+5 APPROPRIATION RIGHT FOR THE PURPOSES OF ENHANCING OR MAINTAINING INSTREAM FLOW IN
+6 ORDER TO BENEFIT A FISHERY; PROVIDING ADDITIONAL APPLICATION REQUIREMENTS FOR AN
+7 AUTHORIZATION TO CHANGE AN APPROPRIATION RIGHT TO INSTREAM FLOW FOR THE PURPOSES
+8 OF ENHANCING OR MAINTAINING INSTREAM FLOW; REQUIRING THE RESOLUTION OF ALL
+9 OBJECTIONS TO THE APPLICATION BEFORE APPROVAL; REQUIRING MEASUREMENT OF INSTREAM
+10 FLOW; AMENDING SECTIONS 85-2-102 AND 85-2-402, MCA; AND PROVIDING A DELAYED EFFECTIVE
+11 DATE.”
+12
+13 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+14
+15 NEW SECTION. Section 1. Change in appropriation right to enhance instream flow -- additional
+16 requirements. (1) An appropriator may change an appropriation right to an instream flow purpose of use and a
+17 defined place of use to protect, maintain, or enhance streamflows to benefit a fishery resource.
+18 (2) The department shall accept and process an application for a change in appropriation right
+19 from an appropriation to enhance instream flow under the provisions of 85-2-402 and this section. The
+20 application must:
+21 (a) include specific information on the length and location of the stream reach in which the
+22 streamflow is to be maintained or enhanced;
+23 (b) provide a detailed streamflow measuring plan that describes the point where and the manner in
+24 which the streamflow must be measured; and
+25 (c) evidence that the amount of water for the proposed use is needed to maintain or enhance
+26 instream flows to benefit the fishery.
+27 (3) The change in purpose of use or place of use must meet all criteria and process outlined in 85-
+28 2-307 through 85-2-309, 85-2-401, and 85-2-402 and the additional criteria and process described in
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 subsection (4) of this section to protect the rights of other appropriators from adverse impacts.
+2 (4) (a) The department may not approve a change in appropriation right until all objections to the
+3 application are resolved.
+4 (b) The maximum quantity of water that may be changed to instream flow is the amount historically
+5 diverted. However, only the amount historically consumed, or a smaller amount if specified by the department in
+6 the change in appropriation right authorization, may be used to protect, maintain, or enhance streamflows
+7 below the point of diversion that existed prior to the change in appropriation right.
+8 (c) The priority of an appropriation for a change in appropriation right under this section is the
+9 same as the priority of an appropriation of the right that is changed to an instream flow purpose.
+10 (d) The department shall approve the method of measurement of the water to maintain and
+11 enhance the instream flow. The appropriator shall pay all costs associated with installing devices or providing
+12 personnel to measure streamflows according to the measuring plan required under subsection (2)(b).
+13
+14 Section 2. Section 85-2-102, MCA, is amended to read:
+15 "85-2-102. Definitions. Unless the context requires otherwise, in this chapter, the following definitions
+16 apply:
+17 (1) "Appropriate" or "appropriation" means:
+18 (a) to divert, impound, or withdraw, including by stock for stock water, a quantity of water for a
+19 beneficial use;
+20 (b) in the case of a public agency, to reserve water in accordance with 85-2-316;
+21 (c) in the case of the department of fish, wildlife, and parks, to change an appropriation right to
+22 instream flow to protect, maintain, or enhance streamflows to benefit the fishery resource in accordance with
+23 85-2-436;
+24 (d) in the case of the United States department of agriculture, forest service:
+25 (i) instream flows and in situ use of water created in 85-20-1401, Article V; or
+26 (ii) to change an appropriation right to divert or withdraw water under subsection (1)(a) to instream
+27 flow to protect, maintain, or enhance streamflows in accordance with 85-2-320;
+28 (e) temporary changes or leases for instream flow to maintain or enhance instream flow to benefit
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 the fishery resource in accordance with 85-2-408;
+2 (f) a use of water for aquifer recharge or mitigation; or
+3 (g) a use of water for an aquifer storage and recovery project as provided in 85-2-368.
+4 (2) "Appropriation right" has the same meaning as "water right" as defined in this section.
+5 (3) "Aquifer recharge" means either the controlled subsurface addition of water directly to the
+6 aquifer or controlled application of water to the ground surface for the purpose of replenishing the aquifer to
+7 offset adverse effects resulting from net depletion of surface water.
+8 (4) "Aquifer storage and recovery project" means a project involving the use of an aquifer to
+9 temporarily store water through various means, including but not limited to injection, surface spreading and
+10 infiltration, drain fields, or another department-approved method. The stored water may be either pumped from
+11 the injection well or other wells for beneficial use or allowed to naturally drain away for a beneficial use.
+12 (5) "Beneficial use", unless otherwise provided, means:
+13 (a) a use of water for the benefit of the appropriator, other persons, or the public, including but not
+14 limited to agricultural, stock water, domestic, fish and wildlife, industrial, irrigation, mining, municipal, power,
+15 and recreational uses;
+16 (b) a use of water appropriated by the department for the state water leasing program under 85-2-
+17 141 and of water leased under a valid lease issued by the department under 85-2-141;
+18 (c) a use of water by the department of fish, wildlife, and parks through a change in an
+19 appropriation right for instream flow to protect, maintain, or enhance streamflows to benefit the fishery resource
+20 authorized under 85-2-320, [section 1], or 85-2-436;
+21 (d) a use of water through a temporary change in appropriation right or lease to enhance instream
+22 flow to benefit the fishery resource in accordance with 85-2-408;
+23 (e) a use of water through a temporary lease of an appropriation right approved by the department
+24 pursuant to 85-2-428;
+25 (f) a use of water for aquifer recharge or mitigation; or
+26 (g) a use of water for an aquifer storage and recovery project as provided in 85-2-368.
+27 (6) "Certificate" means a certificate of water right issued by the department.
+28 (7) (a) "Change in appropriation right" means a change in the place of diversion, the place of use,
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 the purpose of use, or the place of storage.
+2 (b) The term does not include a change in water use related to the method of irrigation.
+3 (8) "Commission" means the fish and wildlife commission provided for in 2-15-3402.
+4 (9) "Correct and complete" means that the information required to be submitted conforms to the
+5 standard of substantial credible information and that all of the necessary parts of the form requiring the
+6 information have been filled in with the required information for the department to begin evaluating the
+7 information.
+8 (10) "Declaration" means the declaration of an existing right filed with the department under section
+9 8, Chapter 452, Laws of 1973.
+10 (11) "Department" means the department of natural resources and conservation provided for in Title
+11 2, chapter 15, part 33.
+12 (12) "Developed spring" means any point where ground water emerges naturally, that has
+13 subsequently been physically altered, and from which ground water flows under natural pressures or is
+14 artificially withdrawn.
+15 (13) "Existing right" or "existing water right" means a right to the use of water that would be
+16 protected under the law as it existed prior to July 1, 1973. The term includes federal non-Indian and Indian
+17 reserved water rights created under federal law and water rights created under state law.
+18 (14) "Ground water" means any water that is beneath the ground surface.
+19 (15) "Late claim" means a claim to an existing right forfeited pursuant to the conclusive presumption
+20 of abandonment under 85-2-226.
+21 (16) "Mitigation" means the reallocation of surface water or ground water through a change in
+22 appropriation right or other means that does not result in surface water being introduced into an aquifer through
+23 aquifer recharge to offset adverse effects resulting from net depletion of surface water.
+24 (17) "Municipality" means an incorporated city or town organized and incorporated under Title 7,
+25 chapter 2.
+26 (18) (a) "National forest system lands" means all lands within Montana that are owned by the United
+27 States and administered by the secretary of agriculture through the forest service.
+28 (b) The term does not include any lands within the exterior boundaries of national forest system
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 units that are not owned by the United States and administered by the secretary of agriculture through the
+2 forest service.
+3 (19) "Nonconsumptive use" means a beneficial use of water that does not cause a reduction in the
+4 source of supply and in which substantially all of the water returns without delay to the source of supply,
+5 causing little or no disruption in stream conditions.
+6 (20) "Permit" means the permit to appropriate issued by the department under 85-2-301 through 85-
+7 2-303 and 85-2-306 through 85-2-314.
+8 (21) "Person" means an individual, association, partnership, corporation, state agency, political
+9 subdivision, the United States or any agency of the United States, or any other entity.
+10 (22) (a) "Political subdivision" means any county, incorporated city or town, public corporation, or
+11 district created pursuant to state law or other public body of the state empowered to appropriate water.
+12 (b) The term does not mean a private corporation, association, or group.
+13 (23) "Salvage" means to make water available for beneficial use from an existing valid appropriation
+14 through application of water-saving methods.
+15 (24) "State water reservation" means a water right created under state law after July 1, 1973, that
+16 reserves water for existing or future beneficial uses or that maintains a minimum flow, level, or quality of water
+17 throughout the year or at periods or for defined lengths of time.
+18 (25) "Stream depletion zone" means an area where hydrogeologic modeling concludes that as a
+19 result of a ground water withdrawal, the surface water would be depleted by a rate equal to at least 30% of the
+20 ground water withdrawn within 30 days after the first day a well or developed spring is pumped at a rate of 35
+21 gallons a minute.
+22 (26) "Substantial credible information" means probable, believable facts sufficient to support a
+23 reasonable legal theory upon which the department should proceed with the action requested by the person
+24 providing the information.
+25 (27) "Waste" means the unreasonable loss of water through the design or negligent operation of an
+26 appropriation or water distribution facility or the application of water to anything but a beneficial use.
+27 (28) "Water" means all water of the state, surface and subsurface, regardless of its character or
+28 manner of occurrence, including but not limited to geothermal water, diffuse surface water, and sewage
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 effluent.
+2 (29) "Water division" means a drainage basin as defined in 3-7-102.
+3 (30) "Water judge" means a judge as provided for in Title 3, chapter 7.
+4 (31) "Water master" means a master as provided for in Title 3, chapter 7.
+5 (32) (a) "Water right" means the right to appropriate water pursuant to an existing right, a permit, a
+6 certificate of water right, a state water reservation, or a compact.
+7 (b) The term does not include an authorized notice of intent to appropriate groundwater pursuant
+8 to 85-2-306.
+9 (33) "Watercourse" means any naturally occurring stream or river from which water is diverted for
+10 beneficial uses. It does not include ditches, culverts, or other constructed waterways.
+11 (34) "Well" means any artificial opening or excavation in the ground, however made, by which
+12 ground water is sought or can be obtained or through which it flows under natural pressures or is artificially
+13 withdrawn."
+14
+15 Section 3. Section 85-2-402, MCA, is amended to read:
+16 "85-2-402. Changes in appropriation rights -- definition. (1) (a) The right to make a change in
+17 appropriation right subject to the provisions of this section in an existing water right, a permit, or a state water
+18 reservation is recognized and confirmed. In a change in appropriation right proceeding under this section, there
+19 is no presumption that an applicant for a change in appropriation right cannot establish lack of adverse effect
+20 prior to the adjudication of other rights in the source of supply pursuant to this chapter. Except as provided in
+21 85-2-410 and 85-2-429, an appropriator may not make a change in an appropriation right without the approval
+22 of the department or, if applicable, of the legislature. An applicant shall submit a correct and complete
+23 application.
+24 (b) If an application involves a change in a point of diversion, conveyance, or place of use located
+25 on national forest system lands, the application is not correct and complete until the applicant has submitted
+26 proof to the department of any written special use authorization required by federal law for the proposed
+27 change in occupancy, use, or traverse of national forest system lands for the purpose of diversion,
+28 impoundment, storage, transportation, withdrawal, use, or distribution of water.
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 (c) The applicant is not required to prove a lack of adverse effect for any water right identified on a
+2 written consent to approval filed pursuant to subsection (16) in connection with an application.
+3 (2) Except as provided in subsections (4) through (6) and, if applicable, subject to subsections
+4 (1)(c) and (15), the department shall approve a change in appropriation right if the appropriator proves by a
+5 preponderance of evidence that the following criteria are met:
+6 (a) The proposed change in appropriation right will not adversely affect the use of the existing
+7 water rights of other persons or other perfected or planned uses or developments for which a permit or
+8 certificate has been issued or for which a state water reservation has been issued under part 3. For purposes of
+9 this section, adverse effects analysis is specific to the proposed change in appropriation right and a
+10 determination that water is not legally available pursuant to 85-2-311 does not necessarily mean that an
+11 adverse effect will occur.
+12 (b) The proposed means of diversion, construction, and operation of the appropriation works are
+13 adequate, except for:
+14 (i) a change in appropriation right for instream flow pursuant to 85-2-320, [section 1], or 85-2-436;
+15 (ii) a temporary change in appropriation right for instream flow pursuant to 85-2-408; or
+16 (iii) a change in appropriation right pursuant to 85-2-420 for mitigation or marketing for mitigation.
+17 (c) The proposed use of water is a beneficial use.
+18 (d) The applicant has a possessory interest, or the written consent of the person with the
+19 possessory interest, in the property where the water is to be put to beneficial use or, if the proposed change
+20 involves a point of diversion, conveyance, or place of use on national forest system lands, the applicant has any
+21 written special use authorization required by federal law to occupy, use, or traverse national forest system lands
+22 for the purpose of diversion, impoundment, storage, transportation, withdrawal, use, or distribution of water.
+23 This subsection (2)(d) does not apply to:
+24 (i) a change in appropriation right for instream flow pursuant to 85-2-320, [section 1], or 85-2-436;
+25 (ii) a temporary change in appropriation right for instream flow pursuant to 85-2-408; or
+26 (iii) a change in appropriation right pursuant to 85-2-420 for mitigation or marketing for mitigation.
+27 (e) If the change in appropriation right involves salvaged water, the proposed water-saving
+28 methods will salvage at least the amount of water asserted by the applicant.
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 (f) The water quality of an appropriator will not be adversely affected.
+2 (g) The ability of a discharge permitholder to satisfy effluent limitations of a permit issued in
+3 accordance with Title 75, chapter 5, part 4, will not be adversely affected.
+4 (3) The applicant is required to prove that the criteria in subsections (2)(f) and (2)(g) have been
+5 met only if a valid objection is filed. A valid objection must contain substantial credible information establishing
+6 to the satisfaction of the department that the criteria in subsection (2)(f) or (2)(g), as applicable, may not be met.
+7 (4) The department may not approve a change in purpose of use or place of use of an
+8 appropriation of 4,000 or more acre-feet of water a year and 5.5 or more cubic feet per second of water unless
+9 the appropriator proves by a preponderance of evidence that:
+10 (a) the criteria in subsection (2) are met; and
+11 (b) the proposed change in appropriation right is a reasonable use. A finding of reasonable use
+12 must be based on a consideration of:
+13 (i) the existing legal demands of water rights on the state water supply, as well as projected legal
+14 demands of water rights for future beneficial purposes, including municipal water supplies, irrigation systems,
+15 and minimum streamflows for the protection of existing water rights and aquatic life;
+16 (ii) the benefits to the applicant and the state;
+17 (iii) the effects on the quantity and quality of water for existing uses in the source of supply;
+18 (iv) the availability and feasibility of using low-quality water for the purpose for which application
+19 has been made;
+20 (v) the effects on private property rights by any creation of or contribution to saline seep; and
+21 (vi) the probable significant adverse environmental impacts of the proposed use of water as
+22 determined by the department pursuant to Title 75, chapter 1, or Title 75, chapter 20.
+23 (5) The department may not approve a change in purpose of use or place of use for a diversion
+24 that results in 4,000 or more acre-feet of water a year and 5.5 or more cubic feet per second of water being
+25 consumed unless:
+26 (a) the applicant proves by clear and convincing evidence and the department finds that the
+27 criteria in subsections (2) and (4) are met; and
+28 (b) for the withdrawal and transportation of appropriated water for out-of-state use, the department
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 then petitions the legislature and the legislature affirms the decision of the department after one or more public
+2 hearings.
+3 (6) The state of Montana has long recognized the importance of conserving its public waters and
+4 the necessity to maintain adequate water supplies for the state's water requirements, including requirements for
+5 federal non-Indian and Indian reserved water rights held by the United States for federal reserved lands and in
+6 trust for the various Indian tribes within the state's boundaries. Although the state of Montana also recognizes
+7 that, under appropriate conditions, the out-of-state transportation and use of its public waters are not in conflict
+8 with the public welfare of its citizens or the conservation of its waters, the following criteria must be met before
+9 out-of-state use may occur:
+10 (a) The department and, if applicable, the legislature may not approve a change in appropriation
+11 right for the withdrawal and transportation of appropriated water for use outside the state unless the
+12 appropriator proves by clear and convincing evidence and, if applicable, the legislature approves after one or
+13 more public hearings that:
+14 (i) depending on the volume of water diverted or consumed, the applicable criteria and
+15 procedures of subsection (2) or (4) are met;
+16 (ii) the proposed out-of-state use of water is not contrary to water conservation in Montana; and
+17 (iii) the proposed out-of-state use of water is not otherwise detrimental to the public welfare of the
+18 citizens of Montana.
+19 (b) In determining whether the appropriator has proved by clear and convincing evidence that the
+20 requirements of subsections (6)(a)(ii) and (6)(a)(iii) will be met, the department and, if applicable, the legislature
+21 shall consider the following factors:
+22 (i) whether there are present or projected water shortages within the state of Montana;
+23 (ii) whether the water that is the subject of the proposed change in appropriation might feasibly be
+24 transported to alleviate water shortages within the state of Montana;
+25 (iii) the supply and sources of water available to the applicant in the state where the applicant
+26 intends to use the water; and
+27 (iv) the existing legal demands of water rights placed on the applicant's supply in the state where
+28 the applicant intends to use the water.
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 (c) When applying for a change in appropriation right to withdraw and transport water for use
+2 outside the state, the applicant shall submit to and comply with the laws of the state of Montana governing the
+3 appropriation and use of water.
+4 (7) For any application for a change in appropriation right involving 4,000 or more acre-feet of
+5 water a year and 5.5 or more cubic feet per second of water, the department shall give notice of the proposed
+6 change in appropriation right in accordance with 85-2-307 and shall hold one or more hearings in accordance
+7 with 85-2-309 prior to its approval or denial of the proposed change in appropriation right. The department shall
+8 provide notice and may hold one or more hearings upon any other proposed change in appropriation right if it
+9 determines that the proposed change in appropriation right might adversely affect the rights of other persons,
+10 except for any water right for which a written consent to approval has been filed pursuant to subsection (16) in
+11 connection with the application.
+12 (8) The department or the legislature, if applicable, may approve a change in appropriation right
+13 subject to the terms, conditions, restrictions, and limitations that it considers necessary to satisfy the criteria of
+14 this section, including limitations on the time for completion of the change in appropriation right. The department
+15 may extend time limits specified in the change in appropriation right approval under the applicable criteria and
+16 procedures of 85-2-312.
+17 (9) (a) On actual application of water to the proposed beneficial use within the time allowed, the
+18 appropriator shall notify the department that the appropriation has been completed. The notification must
+19 contain a certified statement by a person with experience in the design, construction, or operation of
+20 appropriation works describing how the appropriation was completed. The department shall review the certified
+21 statement and may inspect the appropriation to verify whether the appropriation was completed in substantial
+22 accordance with the terms of the change in appropriation right.
+23 (b) For a change in appropriation right of an existing water right granted prior to issuance of a final
+24 decree in the basin where the existing water right is located, the department shall verify that the elements and
+25 conditions of the change in appropriation right are in substantial accordance with the elements of the existing
+26 water right as adjudicated in the final decree. If the notice of completion of the change in appropriation of an
+27 existing water right was verified prior to issuance of a final decree in the basin where the existing water right is
+28 located, the department shall verify that the elements and conditions of the change in appropriation right are in
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 substantial accordance with the elements of the existing water right as adjudicated in the final decree. The
+2 department verification is subject to any modifications to the final decree based on an appeal under 85-2-235.
+3 (c) For a change in appropriation right on a provisional permit granted before issuance of a final
+4 decree in the basin where the provisional permit is located, the department shall verify that the elements and
+5 conditions of the change in appropriation right are in substantial accordance with any modification or reduction
+6 of the provisional permit pursuant to 85-2-313. If the notice of completion for a change in appropriation right
+7 was verified by the department prior to an order reducing or modifying the provisional permit pursuant to 85-2-
+8 313, the department shall verify that the elements and conditions of the change in appropriation right are in
+9 substantial accordance with the reduction or modification of the provisional permit.
+10 (10) If a change in appropriation right is not completed as approved by the department or
+11 legislature, if the terms, conditions, restrictions, and limitations of the change in appropriation right approval are
+12 not complied with, or if the elements of the change in appropriation right are not in substantial accordance with
+13 the elements of the existing water right in the final decree or with the reduction or modification of the provisional
+14 permit pursuant to 85-2-313, the department may, after notice and opportunity for hearing, require the
+15 appropriator to show cause why the change in appropriation right approval should not be modified or revoked. If
+16 the appropriator fails to show sufficient cause, the department may modify or revoke the change in
+17 appropriation right approval.
+18 (11) The original of a change in appropriation right approval issued by the department must be sent
+19 to the applicant, and a duplicate must be kept in the office of the department in Helena.
+20 (12) A person holding an issued permit or change in appropriation right approval that has not been
+21 perfected may change the place of diversion, place of use, purpose of use, or place of storage by filing an
+22 application for change in appropriation right pursuant to this section.
+23 (13) A change in appropriation right contrary to the provisions of this section is invalid. An officer,
+24 agent, agency, or employee of the state may not knowingly permit, aid, or assist in any manner an unauthorized
+25 change in appropriation right. A person or corporation may not, directly or indirectly, personally or through an
+26 agent, officer, or employee, attempt to change an appropriation right except in accordance with this section.
+27 (14) The department may adopt rules to implement the provisions of this section.
+28 (15) The department shall accept and process an application for a change in appropriation right for
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0348.1
+1 instream flow to protect, maintain, or enhance streamflows pursuant to 85-2-320, [section 1], and this section
+2 and to benefit the fishery resource pursuant to 85-2-436 and this section.
+3 (16) The department may not conduct an adverse effects analysis on a water right if the water right
+4 holder files a written consent to approval of an application for a change in appropriation right."
+5
+6 NEW SECTION. Section 4. Codification instruction. [Section 1] is intended to be codified as an
+7 integral part of Title 85, chapter 2, part 4, and the provisions of Title 85, chapter 2, part 4, apply to [section 1].
+8
+9 NEW SECTION. Section 5. Effective date. [This act] is effective January 1, 2028.
+10 - END -
+- 12 - Authorized Print Version – ****
