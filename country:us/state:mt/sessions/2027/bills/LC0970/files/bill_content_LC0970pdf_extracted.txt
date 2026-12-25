@@ -1,0 +1,379 @@
+Title: 
+Official Title: 
+Source: versions - LC0970.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0970.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATED TO ALLOCATIONS AND GRANTS
+5 USED FOR PLUGGING OIL AND NATURAL GAS WELLS; PROVIDING DIRECTIONS TO THE BOARD OF
+6 OIL AND GAS CONSERVATION; PROVIDING GRANTS FOR PLUGGING MARGINAL OIL AND NATURAL
+7 GAS WELLS; REVISING A CERTAIN INVESTMENT FROM THE RESOURCE INDEMNITY TRUST;
+8 REVISING ALLOCATIONS FROM THE OIL AND GAS PRODUCTION DAMAGE MITIGATION ACCOUNT;
+9 ESTABLISHING REPORTING REQUIREMENTS FOR THE BOARD OF OIL AND GAS CONSERVATION;
+10 PROVIDING RULEMAKING AUTHORITY; AMENDING SECTIONS 15-36-331, 15-38-202, 15-38-302, AND 82-
+11 11-161, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+12
+13 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+14
+15 NEW SECTION. Section 1. Directions to board. (1) To the extent allowable under 42 U.S.C. 15907,
+16 the board may review available federal grants for plugging, remediating, and restoring orphaned wells, as
+17 defined in 42 U.S.C. 15907, or abandoned oil and gas wells. The board may apply for an individual grant and
+18 may take action to:
+19 (a) secure the full amount of Montana's formula grant before the application deadline of September
+20 30, 2028; and
+21 (b) maximize eligibility for annual performance grants, including certifying to the secretary of the
+22 interior the amount the state will expend during the fiscal year to plug, remediate, and reclaim orphaned wells or
+23 abandoned oil and gas wells.
+24 (2) The board shall create a priority ranking of orphaned wells and abandoned oil and gas wells,
+25 with the estimated costs of plugging those wells included in the board's working plan.
+26
+27 NEW SECTION. Section 2. Small operator cost-sharing account -- grants. (1) There is a small
+28 operator cost-sharing state special revenue account within the state special revenue fund established in 17-2-
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 102.
+2 (2) There must be deposited in the account:
+3 (a) funds collected pursuant to 82-11-161(2)(c); and
+4 (b) funds received pursuant to 15-36-331(2)(c) that the board transfers from the oil and gas
+5 production damage mitigation account for the purposes of this section, if the funds allocated pursuant to 82-11-
+6 161(2) are sufficient to pay the reasonable costs determined under 82-11-161(4).
+7 (3) Appropriations may be made from this account for grants for projects authorized by this
+8 section.
+9 (4) A project that proposes to plug a well determined to be marginal, idle, mechanically failed, or
+10 no longer useful for the purpose for which it was drilled or converted is eligible for a grant if:
+11 (a) an applicant equally shares project costs with a small, independent oil and gas operator;
+12 (b) the small, independent oil and gas operator is in good standing with the board and the
+13 requirements of this chapter. An operator is in good standing if the operator has no unresolved notices of
+14 violation, no unpaid penalties or fees, no bonding deficiencies, and is not subject to a board order.
+15 (c) the plugging project plan and cost estimate are approved by the board. The board may send an
+16 authorized agent to the well location to witness the plugging.
+17 (5) For a cost-sharing agreement between the applicant and a small, independent oil and gas
+18 operator:
+19 (a) the small, independent oil and gas operator may provide labor, equipment, and materials at a
+20 rate approved by the board; and
+21 (b) the applicant may pay only for cement, materials, and outside services.
+22 (6) The department shall administer grants for the purposes of this section, including adopting
+23 rules to:
+24 (a) prescribe the form and content of applications for grants;
+25 (b) describe the terms and conditions of making grants;
+26 (c) prescribe a monitoring program to evaluate the effectiveness of funded projects; and
+27 (d) develop any other procedures necessary to accomplish the objectives of this section.
+28 (7) For the purposes of this section, the following definitions apply:
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 (a) "Applicant" means a county government or a conservation district.
+2 (b) "Small, independent oil and gas operator" means a producer of less than 100,000 barrels of oil
+3 a year or 600 million cubic feet of natural gas a year.
+4
+5 Section 3. Section 15-36-331, MCA, is amended to read:
+6 "15-36-331. Distribution of taxes. (1) (a) For each calendar quarter, the department shall determine
+7 the amount of tax, late payment interest, and penalties collected under this part.
+8 (b) For the purposes of distribution of oil and natural gas production taxes to county and school
+9 district taxing units under 15-36-332 and to the state, the department shall determine the amount of oil and
+10 natural gas production taxes paid on production in the taxing unit.
+11 (2) (a) The amount of oil and natural gas production taxes collected for the percentage of privilege
+12 and license tax established by the board pursuant to 82-11-131 must be deposited, in accordance with the
+13 provisions of 17-2-124, in the account in the state special revenue fund for the purpose of paying expenses of
+14 the board, as provided in 82-11-135.
+15 (b) After the allocation provided for in subsection (2)(a), up to 0.08% of the tax collected pursuant
+16 to 15-36-304(7) must be deposited in the oil and gas natural resource distribution account established in 90-6-
+17 1001(1) for distribution pursuant to 15-36-332(7).
+18 (c) (i) Except as provided in subsection (2)(c)(ii), any funds remaining after the allocations provided
+19 for in subsections (2)(a) and (2)(b) must be deposited in the oil and gas production damage mitigation account
+20 as provided in 82-11-161.
+21 (ii) If the unobligated cash balance in the oil and gas production damage mitigation account equals
+22 or exceeds $10 million, then there is no deposit to the oil and gas production damage mitigation account, and
+23 the funds must remain in the board's expense account provided for in 82-11-135 as:
+24 (A) reserves for the board; or
+25 (B) for legislative transfer for purposes related to the impacts of oil and gas production plugging a
+26 well and either reclaiming or restoring, or both, a drill site or other drilling or producing area damaged by oil and
+27 gas operations if:
+28 (I) the board determines that the well, sump, hole, drill site, or drilling or producing area has been
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 abandoned and the responsible person cannot be identified or located; or
+2 (II) the responsible person fails or refuses to properly plug, reclaim, or restore the well, sump, hole,
+3 drill site, or drilling or producing area within a reasonable time after demand by the board.
+4 (3) (a) For each tax year, the amount of oil and natural gas production taxes determined under
+5 subsection (1)(b) is allocated to each county according to the following schedule:
+Big Horn 45.05%
+Blaine 58.39%
+Carbon 48.27%
+Chouteau 58.14%
+Custer 69.53%
+Daniels 50.81%
+Dawson 47.79%
+Fallon 41.78%
+Fergus 69.18%
+Garfield 45.96%
+Glacier 58.83%
+Golden Valley 58.37%
+Hill 64.51%
+Liberty 57.94%
+McCone 49.92%
+Musselshell 48.64%
+Petroleum 48.04%
+Phillips 54.02%
+Pondera 54.26%
+Powder River 60.9%
+Prairie 40.38%
+Richland 47.47%
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+Roosevelt 45.71%
+Rosebud 39.33%
+Sheridan 47.99%
+Stillwater 53.51%
+Sweet Grass 61.24%
+Teton 46.1%
+Toole 57.61%
+Valley 51.43%
+Wibaux 49.16%
+Yellowstone 46.74%
+All other counties 50.15%
+1 (b) The oil and natural gas production taxes allocated to each county must be deposited in the
+2 state special revenue fund and transferred to each county for distribution, as provided in 15-36-332.
+3 (4) The department shall, in accordance with the provisions of 17-2-124, distribute the state portion
+4 of oil and natural gas production taxes remaining after the distributions pursuant to subsections (2) and (3) as
+5 follows:
+6 (a) 2.16% to the natural resources projects state special revenue account established in 15-38-
+7 302;
+8 (b) 2.02% to the natural resources operations state special revenue account established in 15-38-
+9 301;
+10 (c) 2.95% to the orphan share account established in 75-10-743;
+11 (d) 2.65% to the state special revenue fund to be appropriated to the Montana university system
+12 for the purposes of the state tax levy as provided in 15-10-109; and
+13 (e) all remaining proceeds to the state general fund.
+14 (5) A payment required pursuant to this section may be withheld if, for more than 90 days, a local
+15 government fails to:
+16 (a) file a financial report required by 15-1-504;
+17 (b) remit any amounts collected on behalf of the state as required by 15-1-504; or
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 (c) remit any other amounts owed to the state or another taxing jurisdiction."
+2
+3 Section 4. Section 15-38-202, MCA, is amended to read:
+4 "15-38-202. Investment of resource indemnity trust fund -- expenditure -- minimum balance. (1)
+5 All money paid into the resource indemnity trust fund must be invested at the discretion of the board of
+6 investments. Only the net earnings, excluding unrealized gains and losses, may be appropriated and expended
+7 until the fund balance, excluding unrealized gains and losses, reaches $100 million. After the fund balance
+8 reaches $100 million, all net earnings, excluding unrealized gains and losses, and all receipts may be
+9 appropriated by the legislature and expended, provided that the fund balance, excluding unrealized gains and
+10 losses, may never be less than $100 million.
+11 (2) (a) At the beginning of each fiscal year, there is allocated from the interest income of the
+12 resource indemnity trust fund:
+13 (i) $3.2 million to be deposited in the natural resources projects state special revenue account,
+14 established in 15-38-302, for the purpose of making grants;
+15 (ii) $300,000 to be deposited in the ground water assessment account established in 85-2-905;
+16 (iii) $500,000 to the department of fish, wildlife, and parks for the purposes of 87-1-283. The future
+17 fisheries review panel shall approve and fund qualified mineral reclamation projects before other types of
+18 qualified projects.
+19 (b) At the beginning of each biennium, there is allocated from the interest income of the resource
+20 indemnity trust fund:
+21 (i) $650,000 $850,000 to be deposited in the oil and gas production damage mitigation account
+22 pursuant to the conditions of 82-11-161;
+23 (ii) $500,000 to be deposited in the water storage state special revenue account created by 85-1-
+24 631; and
+25 (iii) $175,000 to be deposited in the environmental contingency account established in 75-1-1101.
+26 (c) The remainder of the interest income is allocated as follows:
+27 (i) Sixty-five percent of the interest income of the resource indemnity trust fund must be allocated
+28 to the natural resources operations state special revenue account established in 15-38-301.
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 (ii) Twenty-six percent of the interest income of the resource indemnity trust fund must be
+2 allocated to the hazardous waste/CERCLA special revenue account provided for in 75-10-621.
+3 (iii) Nine percent of the interest income of the resource indemnity trust fund must be allocated to
+4 the environmental quality protection fund provided for in 75-10-704.
+5 (3) Any formal budget document prepared by the legislature or the executive branch that proposes
+6 to appropriate funds other than as provided for by the allocations in subsection (2) must specify the amount of
+7 money from each allocation that is proposed to be diverted and the proposed use of the diverted funds. A
+8 formal budget document includes a printed and publicly distributed budget proposal or recommendation, an
+9 introduced bill, or a bill developed during the legislative appropriation process or otherwise during a legislative
+10 session."
+11
+12 Section 5. Section 15-38-302, MCA, is amended to read:
+13 "15-38-302. Natural resources projects state special revenue account created -- revenue
+14 allocated -- limitations on appropriations from account. (1) There is a natural resources projects state
+15 special revenue account within the state special revenue fund established in 17-2-102.
+16 (2) There must be paid into the natural resources projects state special revenue:
+17 (a) the interest income of the resource indemnity trust fund under the provisions of 15-38-202;
+18 (b) the resource indemnity and ground water assessment tax under the provisions of 15-38-106;
+19 (c) the oil and natural gas production tax as provided in 15-36-331, except for the amount of oil
+20 and natural gas production taxes collected for the percentage of privilege and license tax pursuant to 82-11-
+21 131;
+22 (d) the excess of the coal severance tax proceeds allocated by 85-1-603 to the renewable
+23 resource loan debt service fund above debt service requirements as provided in and subject to the conditions of
+24 85-1-619; and
+25 (e) 10% of the interest earned from the Montana water development state special revenue account
+26 established in 85-1-320 to be used for water storage pilot projects and dam inspections required under 85-15-
+27 213.
+28 (3) Appropriations may be made from the natural resources projects state special revenue account
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 for grants and loans for designated projects and the activities authorized in 85-1-602 and 90-2-1102.
+2 (4) The account retains its own interest."
+3
+4 Section 6. Section 82-11-161, MCA, is amended to read:
+5 "82-11-161. (Temporary) Oil and gas production damage mitigation account -- statutory
+6 appropriation -- report. (1) There is an oil and gas production damage mitigation account within the state
+7 special revenue fund established in 17-2-102. The oil and gas production damage mitigation account is
+8 controlled by the board.
+9 (2) (a) At the beginning of each biennium, there must be allocated to the oil and gas production
+10 damage mitigation account $650,000 $850,000 from the interest income of the resource indemnity trust fund.,
+11 except that if If at the beginning of a biennium the unobligated cash balance in the oil and gas production
+12 damage mitigation account:
+13 (i) equals or exceeds $1 $2 million, no allocation will be made; or
+14 (ii) is less than $1 million, then an amount less than or equal to the difference between the
+15 unobligated cash balance and $1 million, but not more than $650,000, must be allocated to the oil and gas
+16 production damage mitigation account from the interest income of the resource indemnity trust fund.
+17 (b) (i) For the purposes of this subsection (2), the unobligated balance is calculated as the amount
+18 of allocations made under this subsection (2) since July 1, 2027, minus the sum of:
+19 (A) the amount of allocations expended from the account since July 1, 2027; and
+20 (B) the amount of allocations obligated from the account but not yet expended.
+21 (ii) The amount received pursuant to 15-36-331(2)(c) or 82-11-136 may not be counted,
+22 considered, or included in determining the unobligated balance, and expenditures or obligations of those funds
+23 may not be charged against allocations made under this subsection (2).
+24 (iii) The unobligated balance may not be less than zero.
+25 (iv) The board may not alter the unobligated balance to reduce, delay, offset, or prevent the use of
+26 the allocation pursuant to this subsection (2).
+27 (v) The board shall account for allocations made pursuant to this subsection (2) separately from
+28 funds received from other sources.
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 (b) (c) If $650,000 $850,000 is not allocated pursuant to subsection (2)(a), the remainder must be
+2 deposited in the natural resources projects state special revenue account established in 15-38-302 small
+3 operator cost-sharing account provided for in [section 2] for the purpose of making grants.
+4 (3) In addition to the allocation provided in subsection (2), there must be deposited in the oil and
+5 gas production damage mitigation account all funds received by the board pursuant to 15-36-331(2)(c) and 82-
+6 11-136.
+7 (4) (a) If a sufficient balance exists in the account, funds are statutorily appropriated, as provided in
+8 17-7-502, from the oil and gas production damage mitigation account, upon the authorization of the board, to
+9 pay the reasonable costs of properly plugging a well and either reclaiming or restoring, or both, a drill site or
+10 other drilling or producing area damaged by oil and gas operations if:
+11 (i) the board determines that the well, sump, hole, drill site, or drilling or producing area has been
+12 abandoned and the responsible person cannot be identified or located; or if
+13 (ii) the responsible person fails or refuses to properly plug, reclaim, or restore the well, sump, hole,
+14 drill site, or drilling or producing area within a reasonable time after demand by the board.
+15 (b) The responsible person shall, however, pay costs to the extent of that person's available
+16 resources and is subsequently liable to fully reimburse the account or is subject to a lien on property as
+17 provided in 82-11-164 for costs expended from the account to properly plug, reclaim, or restore the well, sump,
+18 hole, drill site, or drilling or producing area and to mitigate any damage for which the person is responsible.
+19 (c) When paying costs pursuant to subsection (4)(a), the board shall first expend funds allocated to
+20 the account pursuant to subsection (2).
+21 (d) If funds allocated under subsection (2) are insufficient to pay the costs pursuant to subsection
+22 (4)(a), the board shall use funds received pursuant to 15-36-331(2)(c) to pay the costs before transferring any
+23 funds to the small operator cost-sharing account under [section 2(2)(b)].
+24 (5) Interest from funds in the oil and gas production damage mitigation account accrues to that
+25 account.
+26 (6) The board shall report to the environmental quality council and the legislative finance
+27 committee annually in accordance with 5-11-210 on:
+28 (a) orphaned wells and abandoned oil and gas wells plugged, reclaimed, or restored and the costs
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 of plugging, reclaiming, or restoring those wells;
+2 (b) federal grants available, applied for, received, and used pursuant to [section 1] and the reason
+3 for not applying for an available federal grant;
+4 (c) a priority ranking of orphaned wells and abandoned oil and gas wells with estimated costs of
+5 plugging the wells that are included in the board's working plan;
+6 (d) the account balance at the end of the fiscal year, including the balance by source, deposits by
+7 source, and the total amount expended and obligated; and
+8 (e) the unobligated balance calculated pursuant to subsection (2)(b).
+9 (7) Before January 1, 2031, the environmental quality council and the legislative finance committee
+10 shall review the annual reports submitted pursuant to subsection (6) and make recommendations in
+11 accordance with 5-11-210 to the legislature about the use of the oil and gas production damage mitigation
+12 account.
+13 82-11-161. (Effective on occurrence of contingency) Oil and gas production damage mitigation
+14 account -- statutory appropriation -- report. (1) There is an oil and gas production damage mitigation
+15 account within the state special revenue fund established in 17-2-102. The oil and gas production damage
+16 mitigation account is controlled by the board.
+17 (2) (a) At the beginning of each biennium, there must be allocated to the oil and gas production
+18 damage mitigation account $650,000 $850,000 from the interest income of the resource indemnity trust fund.,
+19 except that if If at the beginning of a biennium the unobligated cash balance in the oil and gas production
+20 damage mitigation account:
+21 (i) equals or exceeds $1 $2 million, no allocation will be made; or
+22 (ii) is less than $1 million, then an amount less than or equal to the difference between the
+23 unobligated cash balance and $1 million, but not more than $650,000, must be allocated to the oil and gas
+24 production damage mitigation account from the interest income of the resource indemnity trust fund.
+25 (b) (i) For the purposes of this subsection (2), the unobligated balance is calculated as the amount
+26 of allocations made under this subsection (2) since July 1, 2027, minus the sum of:
+27 (A) the amount of allocations expended from the account since July 1, 2027; and
+28 (B) the amount of allocations obligated from the account but not yet expended.
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 (ii) The amount received pursuant to 15-36-331(2)(c) or 82-11-136 may not be counted,
+2 considered, or included in determining the unobligated balance, and expenditures or obligations of those funds
+3 may not be charged against allocations made under this subsection (2).
+4 (iii) The unobligated balance may not be less than zero.
+5 (iv) The board may not alter the unobligated balance to reduce, delay, offset, or prevent the use of
+6 the allocation pursuant to this subsection (2).
+7 (v) The board shall account for allocations made pursuant to this subsection (2) separately from
+8 funds received from other sources.
+9 (b) (c) If $650,000 $850,000 is not allocated pursuant to subsection (2)(a), the remainder must be
+10 deposited in the natural resources projects state special revenue account established in 15-38-302 small
+11 operator cost-sharing account provided for in [section 2] for the purpose of making grants.
+12 (3) In addition to the allocation provided in subsection (2), there must be deposited in the oil and
+13 gas production damage mitigation account all funds received by the board pursuant to 15-36-331(2)(c) and 82-
+14 11-136(1).
+15 (4) (a) If a sufficient balance exists in the account, funds are statutorily appropriated, as provided in
+16 17-7-502, from the oil and gas production damage mitigation account, upon the authorization of the board, to
+17 pay the reasonable costs of properly plugging a well and either reclaiming or restoring, or both, a drill site or
+18 other drilling or producing area damaged by oil and gas operations if:
+19 (i) the board determines that the well, sump, hole, drill site, or drilling or producing area has been
+20 abandoned and the responsible person cannot be identified or located; or
+21 (ii) if the responsible person fails or refuses to properly plug, reclaim, or restore the well, sump,
+22 hole, drill site, or drilling or producing area within a reasonable time after demand by the board.
+23 (b) However, the The responsible person shall pay costs to the extent of that person's available
+24 resources and is subsequently liable to fully reimburse the account or is subject to a lien on property as
+25 provided in 82-11-164 for costs expended from the account to properly plug, reclaim, or restore the well, sump,
+26 hole, drill site, or drilling or producing area and to mitigate any damage for which the person is responsible.
+27 (c) When paying costs pursuant to subsection (4)(a), the board shall first expend funds allocated to
+28 the account pursuant to subsection (2).
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0970.1
+1 (d) If funds allocated under subsection (2) are insufficient to pay the costs pursuant to subsection
+2 (4)(a), the board shall use funds received pursuant to 15-36-331(2)(c) to pay the costs before transferring any
+3 funds to the small operator cost-sharing account under [section 2(2)(b)].
+4 (5) Interest from funds in the oil and gas production damage mitigation account accrues to that
+5 account.
+6 (6) The board shall report to the environmental quality council and the legislative finance
+7 committee annually in accordance with 5-11-210 on:
+8 (a) orphaned wells and abandoned oil and gas wells plugged, reclaimed, or restored and the costs
+9 of plugging, reclaiming, or restoring those wells;
+10 (b) federal grants available, applied for, received, and used pursuant to [section 1] and the reason
+11 for not applying for an available federal grant;
+12 (c) a priority ranking of orphaned wells and abandoned oil and gas wells with estimated costs of
+13 plugging the wells that are included in the board's working plan;
+14 (d) the account balance at the end of the fiscal year, including the balance by source, deposits by
+15 source, and the total amount expended and obligated; and
+16 (e) the unobligated balance calculated pursuant to subsection (2)(b).
+17 (7) Before January 1, 2031, the environmental quality council and the legislative finance committee
+18 shall review the annual reports submitted pursuant to subsection (6) and make recommendations in
+19 accordance with 5-11-210 to the legislature about the use of the oil and gas production damage mitigation
+20 account."
+21
+22 NEW SECTION. Section 7. Codification instruction. [Sections 1 and 2] are intended to be codified
+23 as an integral part of Title 82, chapter 11, part 1, and the provisions of Title 82, chapter 11, part 1, apply to
+24 [sections 1 and 2].
+25
+26 NEW SECTION. Section 8. Effective date. [This act] is effective on passage and approval.
+27 - END -
+- 12 - Authorized Print Version – ****

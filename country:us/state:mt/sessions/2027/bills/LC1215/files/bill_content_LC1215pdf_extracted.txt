@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - LC1215.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1215.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROHIBITING STATE PARTICIPATION IN THE ENFORCEMENT
+5 OF CERTAIN FEDERAL RESTRICTIONS ON AMMUNITION SALES; PROVIDING LEGISLATIVE FINDINGS;
+6 REVISING THE DEFINITION OF "FEDERAL BAN" TO INCLUDE RESTRICTIONS ON AMMUNITION SALES
+7 AND SHIPMENTS; PROVIDING AN EXCEPTION FOR CERTAIN FEDERAL LAW ENFORCEMENT
+8 COOPERATION; AND AMENDING SECTIONS 45-8-367 AND 45-8-368, MCA.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11
+12 NEW SECTION. Section 1. Legislative findings -- federal restrictions on ammunition sales. The
+13 legislature finds that:
+14 (1) lawful access to ammunition is essential to the exercise of the right to keep and bear arms and
+15 supports hunting, recreational shooting, competitive shooting, and personal defense;
+16 (2) online ammunition sales provide an important means for Montana residents, particularly those
+17 living in rural communities, to obtain ammunition that may not be readily available through local retailers;
+18 (3) federal proposals requiring face-to-face ammunition transactions, dealer licensing, restrictions
+19 on ammunition shipments, and reporting of ammunition purchases could impose substantial burdens on lawful
+20 purchasers and sellers;
+21 (4) H.R. 7166, introduced in the 119th congress as the "Stop Online Ammunition Sales Act of
+22 2026", represents an unconstitutional infringement on the right to keep and bear arms and an unwarranted
+23 expansion of federal authority and should be opposed;
+24 (5) the state has an interest in protecting lawful ammunition commerce and preserving its authority
+25 to determine whether state personnel and resources are used to implement federal regulatory programs; and
+26 (6) it is the intent of the legislature to prohibit the use of state and local personnel and resources to
+27 enforce federal restrictions on lawful ammunition sales, including online purchases and shipments, to the extent
+28 permitted by the United States constitution.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1215.1
+1
+2 Section 2. Section 45-8-367, MCA, is amended to read:
+3 "45-8-367. Definitions. As used in 45-8-365 through 45-8-368, the following definitions apply:
+4 (1) "Federal ban" means a federal law, executive order, rule, regulation that is enacted, adopted,
+5 or becomes effective on or after January 1, 2021, or a new and more restrictive interpretation of a law that
+6 existed on January 1, 2021, that:
+7 (a) infringes upon, calls in question, or prohibits, restricts, or requires individual licensure for or
+8 registration of the purchase, ownership, possession, transfer, or use of any firearm, ammunition, any magazine
+9 or other ammunition feeding device, or other firearm accessory.;
+10 (b) prohibits or restricts the online purchase, sale, shipment, or delivery of ammunition;
+11 (c) requires licensing of ammunition dealers or face-to-face transactions or identification
+12 verification for ammunition sales or transfers; or
+13 (d) imposes recordkeeping or reporting requirements relating to ammunition sales or transfers.
+14 (2) "Firearm" means any self-loading rifle, pistol, revolver, or shotgun or any manually loaded rifle,
+15 pistol, revolver, or shotgun.
+16 (3) "Peace officer" has the meaning provided in 45-2-101, except that 45-8-365 through 45-8-368
+17 do not apply to federal employees.
+18 (4) "Political subdivision" means a city, town, county, consolidated government, or other political
+19 subdivision of the state."
+20
+21 Section 3. Section 45-8-368, MCA, is amended to read:
+22 "45-8-368. Prohibition of enforcement. (1) A peace officer, state employee, or employee of a
+23 political subdivision is prohibited from enforcing, assisting in the enforcement of, or otherwise cooperating in the
+24 enforcement of a federal ban on firearms, magazines, or ammunition and is also prohibited from participating in
+25 any federal enforcement action implementing a federal ban on firearms, magazines, or ammunition.
+26 (2) An employee of the state or a political subdivision may not expend public funds or allocate
+27 public resources for the enforcement of a federal ban on firearms, magazines, or ammunition.
+28 (3) Nothing in this section may be construed to prohibit or otherwise limit a peace officer, state
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1215.1
+1 employee, or employee of a political subdivision from cooperating, communicating, or collaborating with a
+2 federal agency if the primary purpose is not:
+3 (a) law enforcement activity related to a federal ban; or
+4 (b) the investigation of a violation of a federal ban.
+5 (4) This section does not prohibit a peace officer, state employee, or employee of a political
+6 subdivision from cooperating with a federal agency when the primary purpose of the cooperation is to
+7 investigate or enforce a federal prohibition on the purchase, receipt, or possession of ammunition by a person
+8 prohibited by federal law from purchasing, receiving, or possessing ammunition."
+9
+10 NEW SECTION. Section 4. Codification instruction. [Section 1] is intended to be codified as an
+11 integral part of Title 45, chapter 8, part 3, and the provisions of Title 45, chapter 8, part 3, apply to [section 1].
+12 - END -
+- 3 - Authorized Print Version – ****

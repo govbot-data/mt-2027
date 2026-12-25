@@ -1,0 +1,35 @@
+Title: 
+Official Title: 
+Source: versions - LC2578.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2578.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATED TO GAME PRESERVES;
+5 ELIMINATING THE PROHIBITION AGAINST CARRYING OR DISCHARGING FIREARMS WITHIN A GAME
+6 PRESERVE; ELIMINATING PERMITS FOR CARRYING FIREARMS WITHIN A GAME PRESERVE; AND
+7 AMENDING SECTION 87-5-401, MCA.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 87-5-401, MCA, is amended to read:
+12 "87-5-401. Creation of game preserves and general provisions. (1) There are game preserves
+13 within the state for the better protection of all the game animals and birds within their limits. Except as otherwise
+14 provided in this part, no person may, within the limits of a game preserve created by the legislature or by the
+15 commission, hunt for, trap, capture, kill, or take game animals, fur-bearing animals, or birds of any kind. Within
+16 the limits of a preserve, a person may not carry or discharge firearms, create any unusual disturbance tending
+17 to frighten or drive away any of the game animals or birds, or chase them with dogs. The commission may
+18 declare any preserve open to the trapping of fur-bearing animals during the regular open season.
+19 (2) Permits to capture animals or birds for the purpose of propagation or for scientific purposes, to
+20 trap fur-bearing animals, or to destroy mountain lions, wolves, foxes, coyotes, wildcats, lynx, or other predatory
+21 animals or birds, or to carry firearms may be issued by the director upon the payment of the fee and in
+22 accordance with rules established for the preserve by the commission."
+23 - END -
+- 1 - Authorized Print Version – ****

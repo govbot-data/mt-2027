@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - LC2556.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2556.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT SUBMITTING TO THE QUALIFIED ELECTORS OF MONTANA AN
+5 AMENDMENT TO ARTICLE IX, SECTION 7, OF THE MONTANA CONSTITUTION ESTABLISHING THE
+6 RIGHT TO HUNT, FISH, AND HARVEST WILDLIFE USING TRADITIONAL METHODS; PROVIDING FOR
+7 THE REGULATION OF THESE RIGHTS; ESTABLISHING HUNTING AND FISHING AS A PREFERRED
+8 MEANS OF WILDLIFE MANAGEMENT; PRESERVING PROPERTY RIGHTS; AND PROVIDING AN
+9 EFFECTIVE DATE.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 Section 1. Article IX, section 7, of The Constitution of the State of Montana is amended to read:
+14 "Section 7. Preservation of harvest heritage hunting, fishing, and wildlife harvest rights. The
+15 opportunity to harvest wild fish and wild game animals is a heritage that shall forever be preserved to the
+16 individual citizens of the state and does not create a right to trespass on private property or diminution of other
+17 private rights. The right to hunt, fish, and harvest wildlife is a valued part of Montana's heritage and shall forever
+18 be preserved for the public good. The people have the right to hunt, fish, and harvest wildlife, including the right
+19 to use traditional methods. This right is subject only to laws enacted by the legislature and rules adopted under
+20 legislative authority to promote wildlife conservation and management or to preserve the future of hunting and
+21 fishing. Hunting and fishing shall be a preferred means of managing and controlling wildlife in Montana. This
+22 section does not limit the application of any law or provision of this constitution relating to trespass or property
+23 rights."
+24
+25 NEW SECTION. Section 2. Two-thirds vote required. Because [section 1] is a legislative proposal
+26 to amend the constitution, Article XIV, section 8, of the Montana constitution requires an affirmative roll call vote
+27 of two-thirds of all the members of the legislature, whether one or more bodies, for passage.
+28
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2556.1
+1 NEW SECTION. Section 3. Effective date. [This act] is effective on approval by the electorate.
+2
+3 NEW SECTION. Section 4. Submission to electorate. [This act] shall be submitted to the qualified
+4 electors of Montana at the general election to be held in November 2028 by printing on the ballot the full title of
+5 [this act] and the following:
+6 ☐ YES on Constitutional Amendment ____.
+7 ☐ NO on Constitutional Amendment ____.
+8 - END -
+- 2 - Authorized Print Version – ****
