@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0697",
-  "title": "Generally revise property tax laws",
+  "title": "Provide for 4-year reappraisal cycle for class four property",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Rule Making",
     "Taxation",
     "Taxation--Property"
   ],
