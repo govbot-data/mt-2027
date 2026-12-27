@@ -119,6 +119,16 @@
       "_processing": {
         "log_file_created": "2026-12-19T12:12:03Z"
       }
+    },
+    {
+      "description": "(S) Hearing - (S) Local Government",
+      "date": "2026-12-26T17:52:36+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-27T13:07:30Z"
+      }
     }
   ],
   "sponsorships": [
@@ -181,7 +191,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:12:03Z",
+    "logs_latest_update": "2026-12-27T13:07:30Z",
     "text_extraction_latest_update": "2026-12-19T12:13:06.624078Z",
     "text_extraction_from_logs_update": "2026-12-19T12:12:03Z"
   }
