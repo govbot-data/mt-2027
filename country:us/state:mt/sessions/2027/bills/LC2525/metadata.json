@@ -119,6 +119,11 @@
   "_processing": {
     "logs_latest_update": "2026-12-27T13:07:31Z",
     "text_extraction_latest_update": "2026-12-18T12:49:24.942455Z",
-    "text_extraction_from_logs_update": "2026-12-18T12:48:18Z"
+    "text_extraction_from_logs_update": "2026-12-18T12:48:18Z",
+    "text_extraction_unavailable": {
+      "reason": "download_failed",
+      "checked_at": "2026-12-27T13:21:35.212022Z",
+      "from_logs_update": "2026-12-27T13:07:31Z"
+    }
   }
 }
