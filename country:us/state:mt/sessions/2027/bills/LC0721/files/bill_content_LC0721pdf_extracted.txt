@@ -1,0 +1,416 @@
+Title: 
+Official Title: 
+Source: versions - LC0721.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0721.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REPEALING THE WATER POLLUTION CONTROL ADVISORY
+5 COUNCIL; PROVIDING PUBLIC PARTICIPATION REQUIREMENTS; PROVIDING RULEMAKING
+6 AUTHORITY; AMENDING SECTIONS 75-5-103, 75-5-106, AND 75-5-307, MCA; REPEALING SECTIONS 2-
+7 15-2107 AND 75-5-221, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+8
+9 WHEREAS, repeal of the Water Pollution Control Advisory Council will improve water quality
+10 governance while preserving public participation through existing statutory requirements for notice and
+11 comment under the Montana Administrative Procedure Act; and
+12 WHEREAS, the Legislature finds that consultation with technical experts and interested stakeholders
+13 can be effectively accomplished through existing rulemaking requirements and related public comment
+14 opportunities without the need to maintain the Water Pollution Control Advisory Council; and
+15 WHEREAS, the Water Pollution Control Advisory Council was created before the development of
+16 modern public participation tools, including electronic notice, websites, and email, which now facilitate broad
+17 and timely public engagement in department rulemaking and other water quality related decisions under the
+18 Montana Water Quality Act; and
+19 WHEREAS, the Montana Administrative Procedure Act and the Montana Water Quality Act establish
+20 robust and transparent procedures for public notice, comment, and participation in rulemaking, ensuring that
+21 interested persons, including technical experts and stakeholders, have a meaningful opportunity to provide
+22 input on department proposals.
+23
+24 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+25
+26 Section 1. Section 75-5-103, MCA, is amended to read:
+27 "75-5-103. (Temporary) Definitions. Unless the context requires otherwise, in this chapter the
+28 following definitions apply:
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 (1) "Associated supporting infrastructure" means:
+2 (a) electric transmission and distribution facilities;
+3 (b) pipeline facilities;
+4 (c) aboveground ponds and reservoirs and underground storage reservoirs;
+5 (d) rail transportation;
+6 (e) aqueducts and diversion dams;
+7 (f) devices or equipment associated with the delivery of an energy form or product produced at an
+8 energy development project; or
+9 (g) other supporting infrastructure, as defined by department rule, that is necessary for an energy
+10 development project.
+11 (2) "Board" means the board of environmental review provided for in 2-15-3502.
+12 (3) "Contamination" means impairment of the quality of state waters by sewage, industrial wastes,
+13 or other wastes, creating a hazard to human health.
+14 (4) "Council" means the water pollution control advisory council provided for in 2-15-2107.
+15 (5) (4) (a) "Currently available data" means data that is readily available to the department at the time
+16 a decision is made, including information supporting its previous lists of water bodies that are threatened or
+17 impaired.
+18 (b) The term does not mean new data to be obtained as a result of department efforts.
+19 (6) (5) "Degradation" means a change in water quality that lowers the quality of high-quality waters for
+20 a parameter. The term does not include those changes in water quality determined to be nonsignificant
+21 pursuant to 75-5-301(5)(c).
+22 (7) (6) "Department" means the department of environmental quality provided for in 2-15-3501.
+23 (8) (7) "Disposal system" means a system for disposing of sewage, industrial, or other wastes and
+24 includes sewage systems and treatment works.
+25 (9) (8) "Effluent standard" means a restriction or prohibition on quantities, rates, and concentrations of
+26 chemical, physical, biological, and other constituents that are discharged into state waters.
+27 (10) (9) "Energy development project" means each plant, unit, or other development and associated
+28 developments, including any associated supporting infrastructure, designed for or capable of:
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 (a) generating electricity;
+2 (b) producing gas derived from coal;
+3 (c) producing liquid hydrocarbon products;
+4 (d) refining crude oil or natural gas;
+5 (e) producing alcohol to be blended for ethanol-blended gasoline and that are eligible for a tax
+6 incentive pursuant to Title 15, chapter 70, part 5; or
+7 (f) transmitting electricity through an electric transmission line with a design capacity of equal to or
+8 greater than 50 kilovolts.
+9 (11) (10) "Existing uses" means those uses actually attained in state waters on or after July 1,
+10 1971, whether or not those uses are included in the water quality standards.
+11 (12) (11) "High-quality waters" means all state waters, except:
+12 (a) ground water classified as of January 1, 1995, within the "III" or "IV" classifications established
+13 by the department's classification rules; and
+14 (b) surface waters that:
+15 (i) are not capable of supporting any one of the designated uses for their classification; or
+16 (ii) have zero flow or surface expression for more than 270 days during most years.
+17 (13) (12) "Impaired water body" means a water body or stream segment for which sufficient
+18 credible data shows that the water body or stream segment is failing to achieve compliance with applicable
+19 water quality standards.
+20 (14) (13) "Industrial waste" means a waste substance from the process of business or industry
+21 or from the development of any natural resource, together with any sewage that may be present.
+22 (15) (14) "Interested person" means a person who has a real property interest, a water right, or
+23 an economic interest that is or may be directly and adversely affected by the department's preliminary decision
+24 regarding degradation of state waters, pursuant to 75-5-303. The term includes a person who has requested a
+25 feasibility allowance.
+26 (16) (15) "Load allocation" means the portion of a receiving water's loading capacity that is
+27 allocated to one of its existing or future nonpoint sources or to natural background sources.
+28 (17) (16) "Loading capacity" means the mass of a pollutant that a water body can assimilate
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 without a violation of water quality standards. For pollutants that cannot be measured in terms of mass, it
+2 means the maximum change that can occur from the best practicable condition in a surface water without
+3 causing a violation of the surface water quality standards.
+4 (18) (17) "Local department of health" means the staff, including health officers, employed by a
+5 county, city, city-county, or district board of health.
+6 (19) (18) "Metal parameters" includes but is not limited to aluminum, antimony, arsenic,
+7 beryllium, barium, cadmium, chromium, copper, fluoride, iron, lead, manganese, mercury, nickel, selenium,
+8 silver, thallium, and zinc.
+9 (20) (19) "Mixing zone" means an area established in a permit or final decision on
+10 nondegradation issued by the department where water quality standards may be exceeded, subject to
+11 conditions that are imposed by the department and that are consistent with the rules adopted by the
+12 department.
+13 (21) (20) "Other wastes" means garbage, municipal refuse, decayed wood, sawdust, shavings,
+14 bark, lime, sand, ashes, offal, night soil, oil, grease, tar, heat, chemicals, dead animals, sediment, wrecked or
+15 discarded equipment, radioactive materials, solid waste, and all other substances that may pollute state waters.
+16 (22) (21) "Outstanding resource waters" means:
+17 (a) state surface waters located wholly within the boundaries of areas designated as national parks
+18 or national wilderness areas as of October 1, 1995; or
+19 (b) other surface waters or ground waters classified by the department under the provisions of 75-
+20 5-316 and approved by the legislature.
+21 (23) (22) "Owner or operator" means a person who owns, leases, operates, controls, or
+22 supervises a point source.
+23 (24) (23) "Parameter" means a physical, biological, or chemical property of state water when a
+24 value of that property affects the quality of the state water.
+25 (25) (24) "Person" means the state, a political subdivision of the state, institution, firm,
+26 corporation, partnership, individual, or other entity and includes persons resident in Canada.
+27 (26) (25) "Point source" means a discernible, confined, and discrete conveyance, including but
+28 not limited to any pipe, ditch, channel, tunnel, conduit, well, discrete fissure, container, rolling stock, or vessel or
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 other floating craft, from which pollutants are or may be discharged.
+2 (27) (26) (a) "Pollution" means:
+3 (i) contamination or other alteration of the physical, chemical, or biological properties of state
+4 waters that exceeds that permitted by Montana water quality standards, including but not limited to standards
+5 relating to change in temperature, taste, color, turbidity, or odor; or
+6 (ii) the discharge, seepage, drainage, infiltration, or flow of liquid, gaseous, solid, radioactive, or
+7 other substance into state water that will or is likely to create a nuisance or render the waters harmful,
+8 detrimental, or injurious to public health, recreation, safety, or welfare, to livestock, or to wild animals, birds,
+9 fish, or other wildlife.
+10 (b) The term does not include:
+11 (i) a discharge, seepage, drainage, infiltration, or flow that is authorized under the pollution
+12 discharge permit rules adopted by the department under this chapter;
+13 (ii) activities conducted under this chapter that comply with the conditions imposed by the
+14 department in short-term authorizations pursuant to 75-5-308;
+15 (iii) contamination of ground water within the boundaries of an underground mine using in situ coal
+16 gasification and operating in accordance with a permit issued under 82-4-221.
+17 (c) Contamination referred to in subsection (27)(b)(iii) (26)(b)(iii) does not require a mixing zone.
+18 (28) (27) "Sewage" means water-carried waste products from residences, public buildings,
+19 institutions, or other buildings, including discharge from human beings or animals, together with ground water
+20 infiltration and surface water present.
+21 (29) (28) "Sewage system" means a device for collecting or conducting sewage, industrial
+22 wastes, or other wastes to an ultimate disposal point.
+23 (30) (29) "Standard of performance" means a standard adopted by the department for the
+24 control of the discharge of pollutants that reflects the greatest degree of effluent reduction achievable through
+25 application of the best available demonstrated control technology, processes, operating methods, or other
+26 alternatives, including, when practicable, a standard permitting no discharge of pollutants.
+27 (31) (30) (a) "State waters" means a body of water, irrigation system, or drainage system, either
+28 surface or underground.
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 (b) The term does not apply to:
+2 (i) ponds or lagoons used solely for treating, transporting, or impounding pollutants; or
+3 (ii) irrigation waters or land application disposal waters when the waters are used up within the
+4 irrigation or land application disposal system and the waters are not returned to state waters.
+5 (32) (31) "Sufficient credible data" means chemical, physical, or biological monitoring data, alone
+6 or in combination with narrative information, that supports a finding as to whether a water body is achieving
+7 compliance with applicable water quality standards.
+8 (33) (32) "Threatened water body" means a water body or stream segment for which sufficient
+9 credible data and calculated increases in loads show that the water body or stream segment is fully supporting
+10 its designated uses but threatened for a particular designated use because of:
+11 (a) proposed sources that are not subject to pollution prevention or control actions required by a
+12 discharge permit, the nondegradation provisions, or reasonable land, soil, and water conservation practices; or
+13 (b) documented adverse pollution trends.
+14 (34) (33) "Total maximum daily load" or "TMDL" means the sum of the individual waste load
+15 allocations for point sources and load allocations for both nonpoint sources and natural background sources
+16 established at a level necessary to achieve compliance with applicable surface water quality standards.
+17 (35) (34) "Treatment works" means works, including sewage lagoons, installed for treating or
+18 holding sewage, industrial wastes, or other wastes.
+19 (36) (35) "Waste load allocation" means the portion of a receiving water's loading capacity that is
+20 allocated to one of its existing or future point sources.
+21 (37) (36) "Water quality protection practices" means those activities, prohibitions, maintenance
+22 procedures, or other management practices applied to point and nonpoint sources designed to protect,
+23 maintain, and improve the quality of state waters. Water quality protection practices include but are not limited
+24 to treatment requirements, standards of performance, effluent standards, and operating procedures and
+25 practices to control site runoff, spillage or leaks, sludge or water disposal, or drainage from material storage.
+26 (38) (37) "Water well" means an excavation that is drilled, cored, bored, washed, driven, dug,
+27 jetted, or otherwise constructed and intended for the location, diversion, artificial recharge, or acquisition of
+28 ground water.
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 (39) (38) "Watershed advisory group" means a group of individuals who wish to participate in an
+2 advisory capacity in revising and reprioritizing the list of water bodies developed under 75-5-702 and in the
+3 development of TMDLs under 75-5-703, including those groups or individuals requested by the department to
+4 participate in an advisory capacity as provided in 75-5-704.
+5 75-5-103. (Effective on occurrence of contingency) Definitions. Unless the context requires
+6 otherwise, in this chapter the following definitions apply:
+7 (1) "Associated supporting infrastructure" means:
+8 (a) electric transmission and distribution facilities;
+9 (b) pipeline facilities;
+10 (c) aboveground ponds and reservoirs and underground storage reservoirs;
+11 (d) rail transportation;
+12 (e) aqueducts and diversion dams;
+13 (f) devices or equipment associated with the delivery of an energy form or product produced at an
+14 energy development project; or
+15 (g) other supporting infrastructure, as defined by department rule, that is necessary for an energy
+16 development project.
+17 (2) "Board" means the board of environmental review provided for in 2-15-3502.
+18 (3) "Contamination" means impairment of the quality of state waters by sewage, industrial wastes,
+19 or other wastes, creating a hazard to human health.
+20 (4) "Council" means the water pollution control advisory council provided for in 2-15-2107.
+21 (5) (4) (a) "Currently available data" means data that is readily available to the department at the time
+22 a decision is made, including information supporting its previous lists of water bodies that are threatened or
+23 impaired.
+24 (b) The term does not mean new data to be obtained as a result of department efforts.
+25 (6) (5) "Degradation" means a change in water quality that lowers the quality of high-quality waters for
+26 a parameter. The term does not include those changes in water quality determined to be nonsignificant
+27 pursuant to 75-5-301(5)(c).
+28 (7) (6) "Department" means the department of environmental quality provided for in 2-15-3501.
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 (8) (7) "Disposal system" means a system for disposing of sewage, industrial, or other wastes and
+2 includes sewage systems and treatment works.
+3 (9) (8) "Effluent standard" means a restriction or prohibition on quantities, rates, and concentrations of
+4 chemical, physical, biological, and other constituents that are discharged into state waters.
+5 (10) (9) "Energy development project" means each plant, unit, or other development and associated
+6 developments, including any associated supporting infrastructure, designed for or capable of:
+7 (a) generating electricity;
+8 (b) producing gas derived from coal;
+9 (c) producing liquid hydrocarbon products;
+10 (d) refining crude oil or natural gas;
+11 (e) producing alcohol to be blended for ethanol-blended gasoline and that are eligible for a tax
+12 incentive pursuant to Title 15, chapter 70, part 5; or
+13 (f) transmitting electricity through an electric transmission line with a design capacity of equal to or
+14 greater than 50 kilovolts.
+15 (11) (10) "Existing uses" means those uses actually attained in state waters on or after July 1,
+16 1971, whether or not those uses are included in the water quality standards.
+17 (12) (11) "High-quality waters" means all state waters, except:
+18 (a) ground water classified as of January 1, 1995, within the "III" or "IV" classifications established
+19 by the department's classification rules; and
+20 (b) surface waters that:
+21 (i) are not capable of supporting any one of the designated uses for their classification; or
+22 (ii) have zero flow or surface expression for more than 270 days during most years.
+23 (13) (12) "Impaired water body" means a water body or stream segment for which sufficient
+24 credible data shows that the water body or stream segment is failing to achieve compliance with applicable
+25 water quality standards.
+26 (14) (13) "Industrial waste" means a waste substance from the process of business or industry
+27 or from the development of any natural resource, together with any sewage that may be present.
+28 (15) (14) "Interested person" means a person who has a real property interest, a water right, or
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 an economic interest that is or may be directly and adversely affected by the department's preliminary decision
+2 regarding degradation of state waters, pursuant to 75-5-303. The term includes a person who has requested a
+3 feasibility allowance.
+4 (16) (15) "Load allocation" means the portion of a receiving water's loading capacity that is
+5 allocated to one of its existing or future nonpoint sources or to natural background sources.
+6 (17) (16) "Loading capacity" means the mass of a pollutant that a water body can assimilate
+7 without a violation of water quality standards. For pollutants that cannot be measured in terms of mass, it
+8 means the maximum change that can occur from the best practicable condition in a surface water without
+9 causing a violation of the surface water quality standards.
+10 (18) (17) "Local department of health" means the staff, including health officers, employed by a
+11 county, city, city-county, or district board of health.
+12 (19) (18) "Metal parameters" includes but is not limited to aluminum, antimony, arsenic,
+13 beryllium, barium, cadmium, chromium, copper, fluoride, iron, lead, manganese, mercury, nickel, selenium,
+14 silver, thallium, and zinc.
+15 (20) (19) "Mixing zone" means an area established in a permit or final decision on
+16 nondegradation issued by the department where water quality standards may be exceeded, subject to
+17 conditions that are imposed by the department and that are consistent with the rules adopted by the
+18 department.
+19 (21) (20) "Other wastes" means garbage, municipal refuse, decayed wood, sawdust, shavings,
+20 bark, lime, sand, ashes, offal, night soil, oil, grease, tar, heat, chemicals, dead animals, sediment, wrecked or
+21 discarded equipment, radioactive materials, solid waste, and all other substances that may pollute state waters.
+22 (22) (21) "Outstanding resource waters" means:
+23 (a) state surface waters located wholly within the boundaries of areas designated as national parks
+24 or national wilderness areas as of October 1, 1995; or
+25 (b) other surface waters or ground waters classified by the department under the provisions of 75-
+26 5-316 and approved by the legislature.
+27 (23) (22) "Owner or operator" means a person who owns, leases, operates, controls, or
+28 supervises a point source.
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 (24) (23) "Parameter" means a physical, biological, or chemical property of state water when a
+2 value of that property affects the quality of the state water.
+3 (25) (24) "Person" means the state, a political subdivision of the state, institution, firm,
+4 corporation, partnership, individual, or other entity and includes persons resident in Canada.
+5 (26) (25) "Point source" means a discernible, confined, and discrete conveyance, including but
+6 not limited to any pipe, ditch, channel, tunnel, conduit, well, discrete fissure, container, rolling stock, or vessel or
+7 other floating craft, from which pollutants are or may be discharged.
+8 (27) (26) (a) "Pollution" means:
+9 (i) contamination or other alteration of the physical, chemical, or biological properties of state
+10 waters that exceeds that permitted by Montana water quality standards, including but not limited to standards
+11 relating to change in temperature, taste, color, turbidity, or odor; or
+12 (ii) the discharge, seepage, drainage, infiltration, or flow of liquid, gaseous, solid, radioactive, or
+13 other substance into state water that will or is likely to create a nuisance or render the waters harmful,
+14 detrimental, or injurious to public health, recreation, safety, or welfare, to livestock, or to wild animals, birds,
+15 fish, or other wildlife.
+16 (b) The term does not include:
+17 (i) a discharge, seepage, drainage, infiltration, or flow that is authorized under the pollution
+18 discharge permit rules adopted by the department under this chapter;
+19 (ii) activities conducted under this chapter that comply with the conditions imposed by the
+20 department in short-term authorizations pursuant to 75-5-308;
+21 (iii) contamination of ground water within the boundaries of a geologic storage reservoir, as defined
+22 in 82-11-101, by a carbon dioxide injection well in accordance with a permit issued pursuant to Title 82, chapter
+23 11, part 1;
+24 (iv) contamination of ground water within the boundaries of an underground mine using in situ coal
+25 gasification and operating in accordance with a permit issued under 82-4-221;
+26 (c) Contamination referred to in subsections (27)(b)(iii) (26)(b)(iii) and (27)(b)(iv) (26)(b)(iv) does
+27 not require a mixing zone.
+28 (28) (27) "Sewage" means water-carried waste products from residences, public buildings,
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 institutions, or other buildings, including discharge from human beings or animals, together with ground water
+2 infiltration and surface water present.
+3 (29) (28) "Sewage system" means a device for collecting or conducting sewage, industrial
+4 wastes, or other wastes to an ultimate disposal point.
+5 (30) (29) "Standard of performance" means a standard adopted by the department for the
+6 control of the discharge of pollutants that reflects the greatest degree of effluent reduction achievable through
+7 application of the best available demonstrated control technology, processes, operating methods, or other
+8 alternatives, including, when practicable, a standard permitting no discharge of pollutants.
+9 (31) (30) (a) "State waters" means a body of water, irrigation system, or drainage system, either
+10 surface or underground.
+11 (b) The term does not apply to:
+12 (i) ponds or lagoons used solely for treating, transporting, or impounding pollutants; or
+13 (ii) irrigation waters or land application disposal waters when the waters are used up within the
+14 irrigation or land application disposal system and the waters are not returned to state waters.
+15 (32) (31) "Sufficient credible data" means chemical, physical, or biological monitoring data, alone
+16 or in combination with narrative information, that supports a finding as to whether a water body is achieving
+17 compliance with applicable water quality standards.
+18 (33) (32) "Threatened water body" means a water body or stream segment for which sufficient
+19 credible data and calculated increases in loads show that the water body or stream segment is fully supporting
+20 its designated uses but threatened for a particular designated use because of:
+21 (a) proposed sources that are not subject to pollution prevention or control actions required by a
+22 discharge permit, the nondegradation provisions, or reasonable land, soil, and water conservation practices; or
+23 (b) documented adverse pollution trends.
+24 (34) (33) "Total maximum daily load" or "TMDL" means the sum of the individual waste load
+25 allocations for point sources and load allocations for both nonpoint sources and natural background sources
+26 established at a level necessary to achieve compliance with applicable surface water quality standards.
+27 (35) (34) "Treatment works" means works, including sewage lagoons, installed for treating or
+28 holding sewage, industrial wastes, or other wastes.
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 (36) (35) "Waste load allocation" means the portion of a receiving water's loading capacity that is
+2 allocated to one of its existing or future point sources.
+3 (37) (36) "Water quality protection practices" means those activities, prohibitions, maintenance
+4 procedures, or other management practices applied to point and nonpoint sources designed to protect,
+5 maintain, and improve the quality of state waters. Water quality protection practices include but are not limited
+6 to treatment requirements, standards of performance, effluent standards, and operating procedures and
+7 practices to control site runoff, spillage or leaks, sludge or water disposal, or drainage from material storage.
+8 (38) (37) "Water well" means an excavation that is drilled, cored, bored, washed, driven, dug,
+9 jetted, or otherwise constructed and intended for the location, diversion, artificial recharge, or acquisition of
+10 ground water.
+11 (39) (38) "Watershed advisory group" means a group of individuals who wish to participate in an
+12 advisory capacity in revising and reprioritizing the list of water bodies developed under 75-5-702 and in the
+13 development of TMDLs under 75-5-703, including those groups or individuals requested by the department to
+14 participate in an advisory capacity as provided in 75-5-704."
+15
+16 Section 2. Section 75-5-106, MCA, is amended to read:
+17 "75-5-106. Interagency cooperation -- enforcement authorization. (1) The council, the board and
+18 the department may require the use of records of all state agencies and may seek the assistance of the
+19 agencies. When the department's review of a permit application submitted under another chapter or title is
+20 required or requested, the department shall coordinate the review under this chapter with the review conducted
+21 by the agency or unit under the other chapter, following the time schedule for that review. State, county, and
+22 municipal officers and employees, including sanitarians and other employees of local departments of health,
+23 shall cooperate with the council, the board and the department in furthering the purposes of this chapter, so far
+24 as is practicable and consistent with their other duties.
+25 (2) The department may authorize a local water quality district established according to the
+26 provisions of Title 7, chapter 13, part 45, to enforce the provisions of this chapter and rules adopted under this
+27 chapter on a case-by-case basis. If a local water quality district requests the authorization, the local water
+28 quality district shall present appropriate documentation to the department that a person is violating permit
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 requirements established by the department or may be causing pollution, as defined in 75-5-103, of state
+2 waters or placing or causing to be placed wastes in a location where they are likely to cause pollution of state
+3 waters. The department may adopt rules regarding the granting of enforcement authority to local water quality
+4 districts."
+5
+6 Section 3. Section 75-5-307, MCA, is amended to read:
+7 "75-5-307. Hearings required for classification, formulation of standards, and rulemaking. (1)
+8 (a) Before streams are classified or standards established or modified or rules made, revoked, or modified, the
+9 department shall hold a public hearing. Notice of the hearing specifying the waters concerned and the
+10 classification, standards, or modification of them and any rules proposed to be made, revoked, or modified must
+11 be published at least once a week for 3 consecutive weeks in a daily newspaper of general circulation in the
+12 area affected. Notice must be mailed directly to persons the department believes may be affected by the
+13 proposed action. The council must be given not less than 30 days prior to first publication to comment on the
+14 proposed action.
+15 (b) Rulemaking concerning the classification of state waters or related standards established under
+16 this chapter must also be conducted in accordance with the Montana Administrative Procedures Act in Title 2,
+17 chapter 4, including applicable requirements for public notice and comment.
+18 (2) At a hearing held under this section, the department shall give all interested persons
+19 reasonable opportunity to submit data, views, or arguments, orally or in writing. The department may make
+20 rules for the orderly conduct of the hearing but need not require compliance with the rules of evidence or
+21 procedure applicable to hearings held under 75-5-611."
+22
+23 NEW SECTION. Section 4. Repealer. The following sections of the Montana Code Annotated are
+24 repealed:
+25 2-15-2107. Water pollution control advisory council.
+26 75-5-221. Water pollution control advisory council -- general.
+27
+28 NEW SECTION. Section 5. Effective date. [This act] is effective on passage and approval.
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0721.1
+1 - END -
+- 14 - Authorized Print Version – ****

@@ -1,0 +1,98 @@
+Title: 
+Official Title: 
+Source: versions - LC1237.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1237.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT ESTABLISHING MONTANA DAY; PROVIDING FOR FREE
+5 RECREATION ACCESS ON CERTAIN STATE LANDS ON MONTANA DAY; AND AMENDING SECTIONS 77-
+6 1-801 AND 87-2-201, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 NEW SECTION. Section 1. Montana day. (1) There is established Montana day.
+11 (2) Montana day is April 6 of each year.
+12 (3) On Montana day:
+13 (a) residents of the state are encouraged to enjoy the great outdoors through free recreational
+14 access, reflect on the history of the state, and celebrate with state pride; and
+15 (b) local communities, schools, businesses, and other entities throughout the state are encouraged
+16 to coordinate proclamations, events, and celebrations of Montana pride and the outdoors.
+17 (4) The governor may recognize and encourage the observance and exercises described in this
+18 section.
+19
+20 NEW SECTION. Section 2. Free recreation day. Each year on Montana day, a person may use
+21 lands owned or controlled by the department without obtaining a conservation license pursuant to this part as
+22 long as the person does so in accordance with any other law or regulation of the department in effect on that
+23 day.
+24
+25 NEW SECTION. Section 3. Free recreation day. (1) Each year on Montana day, a person may
+26 engage in general recreational use of state lands, as those terms are defined in 77-1-101, without obtaining a
+27 recreational use license pursuant to this part as long as the person does so in accordance with any other law or
+28 regulation of the department or department of fish, wildlife, and parks in effect on that day.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1237.1
+1 (2) The free recreation access provided in subsection (1) does not apply to state trust lands as
+2 defined in 77-1-101.
+3
+4 Section 4. Section 77-1-801, MCA, is amended to read:
+5 "77-1-801. (Temporary) Recreational use license required to use state lands for general
+6 recreational purposes -- penalty -- exemption. (1) Except as provided in [section 3] and subsection (2) of this
+7 section, a person 12 years of age or older shall obtain an annual recreational use license pursuant to 77-1-802
+8 to use state lands, as defined in 77-1-101, for general recreational purposes.
+9 (2) If the department and the department of fish, wildlife, and parks consent to and sign an
+10 agreement for general recreational use pursuant to 77-1-815, a person is only required to obtain a conservation
+11 license for general recreational use of legally accessible state trust land.
+12 (3) A person shall, on the request of a peace officer or fish and game warden, present for
+13 inspection the person's conservation license.
+14 (4) A person found in violation of this section pertaining to the use of state trust land:
+15 (a) for a first offense, shall be given a warning;
+16 (b) for a second offense, is guilty of a misdemeanor and shall be fined not less than twice the cost
+17 of a conservation license; and
+18 (c) for a third offense, is guilty of a misdemeanor and shall be fined not more than $500. (Void on
+19 occurrence of contingency--sec. 8, Ch. 596, L. 2003.)
+20 77-1-801. (Effective on occurrence of contingency) Recreational use license required to use
+21 state lands for general recreational purposes -- penalty. (1) Except as provided in [section 3], A a person 12
+22 years of age or older shall obtain an annual recreational use license pursuant to 77-1-802 to use state lands, as
+23 defined in 77-1-101, for general recreational purposes.
+24 (2) A person shall, upon the request of a peace officer or fish and game warden, present for
+25 inspection the person's recreational use license.
+26 (3) A person found in violation of subsection (1) or (2) pertaining to the use of state trust land:
+27 (a) for first offense, shall be given a warning;
+28 (b) for second offense, is guilty of a misdemeanor and shall be fined not less than twice the cost of
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1237.1
+1 a recreational use license; and
+2 (c) for a third offense, is guilty of a misdemeanor and shall be fined not more than $500."
+3
+4 Section 5. Section 87-2-201, MCA, is amended to read:
+5 "87-2-201. Conservation license required and prerequisite for other licenses. (1) Except as
+6 provided in [section 2], 87-2-803(6), and 87-2-815, it is unlawful for any person to engage in any of the following
+7 without first having purchased a conservation license as provided in this part:
+8 (a) purchase or apply for a hunting, fishing, nonresident wildlife management area shed hunting, or
+9 trapping license;
+10 (b) use lands owned or controlled by the department; or
+11 (c) engage in general recreational use as defined in 77-1-101 on state trust land pursuant to an
+12 agreement established under 77-1-815.
+13 (2) If the department of natural resources and conservation and the department enter into an
+14 agreement pursuant to 77-1-815, the department shall submit every other legislative session a report to the
+15 legislature in accordance with 5-11-210 that documents the number of conservation licenses sold and revenue
+16 received pursuant to this section. The first report shall be provided to the legislature by January 1, 2027."
+17
+18 NEW SECTION. Section 6. Codification instruction. (1) [Section 1] is intended to be codified as an
+19 integral part of Title 1, chapter 1, part 2, and the provisions of Title 1, chapter 1, part 2, apply to [section 1].
+20 (2) [Section 2] is intended to be codified as an integral part of Title 87, chapter 2, part 2, and the
+21 provisions of Title 87, chapter 2, part 2, apply to [section 2].
+22 (3) [Section 3] is intended to be codified as an integral part of Title 77, chapter 1, part 8, and the
+23 provisions of Title 77, chapter 1, part 8, apply to [section 3].
+24 - END -
+- 3 - Authorized Print Version – ****

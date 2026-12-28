@@ -1,0 +1,109 @@
+Title: 
+Official Title: 
+Source: versions - LC1045.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1045.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATED TO THE RETURN OF EVIDENCE NO
+5 LONGER NEEDED IN A CRIMINAL CASE; REQUIRING A LAW ENFORCEMENT AGENCY TO RETURN
+6 EVIDENCE TO A CLAIMING OWNER UNLESS CERTAIN CONDITIONS ARE MET; PROVIDING THAT
+7 OWNERS ARE ENTITLED TO ATTORNEY FEES WHEN THE OWNER FILES A PETITION TO FORCE
+8 RETURN OF EVIDENCE; REQUIRING THAT AN ENTITY SEIZING OR HOLDING EVIDENCE RETURN THE
+9 EVIDENCE IN THE CONDITION IN WHICH IT WAS SEIZED; LIMITING GOVERNMENTAL LIABILITY FOR
+10 CERTAIN ACTIONS RELATED TO RETURN OF EVIDENCE; AND AMENDING SECTIONS 46-5-307, 46-5-
+11 311, AND 46-5-312, MCA.”
+12
+13 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+14
+15 Section 1. Section 46-5-307, MCA, is amended to read:
+16 "46-5-307. Petition for destruction, disposal, or use of evidence -- limitation on liability. (1) For
+17 a case filed in district court, the prosecutor may file a petition with the court alleging that there exist certain
+18 items held as evidence either by the law enforcement agency or the court and that the items no longer have
+19 any evidentiary value. The petition must include:
+20 (a) the name and title of the petitioner;
+21 (b) the items of evidence sought to be destroyed, disposed of, or used, including a specific
+22 description of each that may be attached to the petition by separate inventory;
+23 (c) when the items were seized;
+24 (d) whether the items constitute contraband, which for the purposes of 46-5-306 through 46-5-309
+25 means any property that is unlawful to produce or possess;
+26 (e) whether the items relate to a filed case and, if so, the court and cause number of the case and
+27 its procedural status;
+28 (f) whether, in those instances in which the items are not contraband, an effort has been made to
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1045.1
+1 return the items to the apparent owner and the results of the effort;
+2 (g) an allegation to the effect that any criminal prosecutions involving the items of evidence have
+3 been completed and no appeals are pending or that no criminal charges have been filed or are presently
+4 contemplated; and
+5 (h) the petitioner's intentions relative to disposition of the items.
+6 (2) If the petition required under subsection (1) requests the destruction or use of contraband, it
+7 must describe how destruction is to be accomplished or how the contraband has training or law enforcement
+8 value and its contemplated use by a law enforcement agency.
+9 (3) The petitioner shall provide a victim of the offense with a copy of the petition required under
+10 subsection (1) at the victim's last-known address and shall advise the court whether the victim wishes to be
+11 heard on the petition. It is the duty of the victim to provide the law enforcement agency, court, or prosecuting
+12 attorney's office with the victim's current contact information.
+13 (4) (a) For a case filed in a court of limited jurisdiction, the owner of property seized in connection
+14 with a criminal charge shall contact the prosecuting attorney's office within 6 months of the conclusion of the
+15 case, including appeal, to claim the property.
+16 (b) An owner who fails to contact the prosecuting attorney's office within 6 months after the
+17 conclusion of the case surrenders the property to the seizing or holding agency and forfeits any right to the
+18 property.
+19 (c) (i) If an owner claiming property demonstrates proof of ownership and Unless the seizing or
+20 holding agency has actual knowledge that the property is not owned by the person claiming ownership and if
+21 the prosecuting attorney determines the property is no longer needed for the prosecution of the case, the
+22 property must be returned to the claiming owner.
+23 (ii) If the property is not returned to the claiming owner pursuant to subsection (4)(c)(i), the
+24 claiming owner is entitled to reasonable attorney fees in a successful action filed under 46-5-312.
+25 (iii) The seizing or holding agency is not liable in a civil action for returning property unless the
+26 seizing or holding agency has actual knowledge that the property does not belong to the person."
+27
+28 Section 2. Section 46-5-311, MCA, is amended to read:
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1045.1
+1 "46-5-311. Custody and disposition -- seizure without search warrant -- condition of evidence --
+2 limitations of liability. (1) Evidence or contraband lawfully seized without a warrant may be retained in the
+3 custody of the officer making the seizure for a time sufficient to complete an investigation.
+4 (2) Notice of the seizure and a receipt for the evidence or contraband seized must be given to the
+5 person from whose possession the evidence or contraband was taken and to the owner of the evidence or
+6 contraband if the owner is reasonably ascertainable. The failure to give a receipt may not render the evidence
+7 seized inadmissible at trial.
+8 (3) A seizing or holding agency shall return the evidence in the condition in which it was seized. A
+9 seizing or holding agency is not liable for damage to evidence seized with or without a warrant when the
+10 evidence is in the agency's or officer's custody.
+11 (4) The seizing or holding agency is not liable in a civil action for returning evidence unless the
+12 seizing or holding agency has actual knowledge that the evidence does not belong to the person."
+13
+14 Section 3. Section 46-5-312, MCA, is amended to read:
+15 "46-5-312. Return of property seized -- right to possess -- attorney fees. (1) A person claiming
+16 the right to possession of property seized as evidence may apply to the judge for its return. The judge shall give
+17 written notice as the judge considers adequate to the prosecutor and all persons who have or may have an
+18 interest in the property and shall hold a hearing to determine the right to possession.
+19 (2) If the right to possession is established, the judge shall order the property, other than
+20 contraband, returned if:
+21 (a) the property is not needed as evidence;
+22 (b) the property is needed and satisfactory arrangements can be made for its return for
+23 subsequent use as evidence; or
+24 (c) all proceedings in which the property might be required have been completed.
+25 (3) A person claiming the right to possession of property seized as evidence who files a successful
+26 petition under the provisions of this section is entitled to reasonable attorney fees."
+27
+28 NEW SECTION. Section 4. Two-thirds vote required. Because [section 1(4)(c)(iii) and section 2]
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1045.1
+1 limit governmental liability, Article II, section 18, of the Montana constitution requires a vote of two-thirds of the
+2 members of each house of the legislature for passage. If [this act] is not approved by at least two-thirds of the
+3 members of each house, then [section 1(4)(c)(iii) and section 2] are void.
+4 - END -
+- 4 - Authorized Print Version – ****
