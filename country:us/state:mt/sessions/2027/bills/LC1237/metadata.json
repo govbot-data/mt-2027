@@ -154,12 +154,7 @@
   },
   "_processing": {
     "logs_latest_update": "2026-12-28T16:25:01Z",
-    "text_extraction_latest_update": "2026-12-24T13:51:57.284857Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:50:05Z",
-    "text_extraction_unavailable": {
-      "reason": "download_failed",
-      "checked_at": "2026-12-27T13:28:07.589025Z",
-      "from_logs_update": "2026-12-27T13:07:30Z"
-    }
+    "text_extraction_latest_update": "2026-12-28T16:25:56.426845Z",
+    "text_extraction_from_logs_update": "2026-12-28T16:25:01Z"
   }
 }
