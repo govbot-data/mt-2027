@@ -8,6 +8,7 @@
   ],
   "subject": [
     "Revenue, State",
+    "Rule Making",
     "State Government",
     "Tobacco"
   ],
@@ -48,6 +49,16 @@
       "_processing": {
         "log_file_created": "2026-12-22T14:12:41Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Input/Proofing",
+      "date": "2026-12-27T16:58:36+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-28T16:25:01Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -72,7 +83,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T14:12:41Z",
+    "logs_latest_update": "2026-12-28T16:25:01Z",
     "text_extraction_latest_update": "2026-12-22T14:13:47.989833Z",
     "text_extraction_from_logs_update": "2026-12-22T14:12:41Z"
   }

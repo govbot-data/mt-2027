@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2842",
-  "title": "Require professional and driver's license tests to be administered in English",
+  "title": "Require tests for licensure or certification to be administered in English",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -30,6 +30,16 @@
       "_processing": {
         "log_file_created": "2026-12-05T15:28:38Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-28T15:49:36+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-28T16:25:01Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -54,7 +64,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T15:28:38Z",
+    "logs_latest_update": "2026-12-28T16:25:01Z",
     "text_extraction_latest_update": "2026-12-12T22:18:08.660222Z",
     "text_extraction_from_logs_update": "2026-12-05T15:28:38Z"
   }
