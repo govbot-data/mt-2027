@@ -1,0 +1,28 @@
+Title: 
+Official Title: 
+Source: versions - LC3160.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC3160.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROVIDING FOR FUND TRANSFERS TO THE HIGHWAY
+5 RESTRICTED ACCOUNT; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+6
+7 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+8
+9 NEW SECTION. Section 1. Transfer of funds. The state treasurer shall transfer the following
+10 amounts from the general fund to the highway restricted account provided for in 15-70-126:
+11 (1) $25 million no later than June 30, 2027;
+12 (2) $50 million no later than June 30, 2028; and
+13 (3) $50 million no later than June 30, 2029.
+14
+15 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+16 - END -
+- 1 - Authorized Print Version – ****
