@@ -1,13 +1,15 @@
 {
   "legislative_session": "2027",
   "identifier": "LC3947",
-  "title": "Generally revising property tax law",
+  "title": "Revise disabled veteran property tax assistance",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
     "Military Affairs",
+    "Revenue, Local",
+    "Revenue, State",
     "Taxation",
     "Taxation--Property"
   ],
@@ -38,6 +40,16 @@
       "_processing": {
         "log_file_created": "2026-12-27T13:07:32Z"
       }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-12-28T23:27:38+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T15:01:56Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -62,7 +74,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-27T13:07:32Z",
+    "logs_latest_update": "2026-12-29T15:01:56Z",
     "text_extraction_latest_update": "2026-12-27T13:15:03.056079Z",
     "text_extraction_from_logs_update": "2026-12-27T13:07:32Z"
   }

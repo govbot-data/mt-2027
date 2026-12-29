@@ -134,6 +134,16 @@
       "_processing": {
         "log_file_created": "2026-12-25T13:40:36Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) Taxation",
+      "date": "2026-12-28T21:48:39+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T15:01:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -196,7 +206,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-25T13:40:36Z",
+    "logs_latest_update": "2026-12-29T15:01:56Z",
     "text_extraction_latest_update": "2026-12-25T13:41:12.720655Z",
     "text_extraction_from_logs_update": "2026-12-25T13:40:36Z"
   }

@@ -73,6 +73,16 @@
       "_processing": {
         "log_file_created": "2026-12-28T16:25:01Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Assembly",
+      "date": "2026-12-29T00:26:47+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T15:01:57Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -109,7 +119,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-28T16:25:01Z",
+    "logs_latest_update": "2026-12-29T15:01:57Z",
     "text_extraction_latest_update": "2026-12-28T16:25:49.806388Z",
     "text_extraction_from_logs_update": "2026-12-28T16:25:01Z"
   }

@@ -121,6 +121,16 @@
       "_processing": {
         "log_file_created": "2026-12-22T14:12:40Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) Transportation",
+      "date": "2026-12-28T20:20:04+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T15:01:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -183,7 +193,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T14:12:40Z",
+    "logs_latest_update": "2026-12-29T15:01:56Z",
     "text_extraction_latest_update": "2026-12-22T14:13:49.288593Z",
     "text_extraction_from_logs_update": "2026-12-22T14:12:40Z"
   }

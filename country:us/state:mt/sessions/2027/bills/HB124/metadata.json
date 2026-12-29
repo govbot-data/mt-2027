@@ -107,6 +107,18 @@
       "_processing": {
         "log_file_created": "2026-12-15T01:44:27Z"
       }
+    },
+    {
+      "description": "(H) Referred to Committee - (H) Business and Labor",
+      "date": "2026-12-28T16:23:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T15:01:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -169,7 +181,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-15T01:44:27Z",
+    "logs_latest_update": "2026-12-29T15:01:56Z",
     "text_extraction_latest_update": "2026-12-15T01:48:51.407837Z",
     "text_extraction_from_logs_update": "2026-12-15T01:44:27Z"
   }

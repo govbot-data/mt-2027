@@ -119,6 +119,16 @@
       "_processing": {
         "log_file_created": "2026-12-22T14:12:41Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) State Administration",
+      "date": "2026-12-28T17:44:36+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T15:01:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -180,7 +190,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T14:12:41Z",
+    "logs_latest_update": "2026-12-29T15:01:58Z",
     "text_extraction_latest_update": "2026-12-22T14:13:51.636729Z",
     "text_extraction_from_logs_update": "2026-12-22T14:12:41Z"
   }
