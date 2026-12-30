@@ -1,0 +1,123 @@
+Title: 
+Official Title: 
+Source: versions - LC0704.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC 0704
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+(Primary Sponsor)
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROVIDING LEGISLATIVE FINDINGS; PROVIDING THAT STATE
+5 LANDS ARE AVAILABLE FOR COMMUNITY SHOOTING RANGES; CREATING A PROCESS ALLOWING
+6 THE SALE OF CERTAIN STATE LANDS AT A NOMINAL RATE; AMENDING SECTIONS 20-25-307 AND 77-
+7 1-204, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 NEW SECTION. Section 1. Legislative findings. (1) Article II, section 12, of the Montana
+12 constitution reserves to the people the right to keep and bear arms.
+13 (2) The safe and proficient use of firearms is an important component of the meaningful exercise of
+14 that constitutional right.
+15 (3) Community shooting ranges provide places where citizens may acquire, practice, and maintain
+16 firearms proficiency, including the safe handling and use of firearms.
+17 (4) The establishment and maintenance of community shooting ranges therefore serves a
+18 compelling public purpose recognized by the Montana constitution.
+19 (5) Making suitable state lands available for community shooting ranges advances that public
+20 purpose.
+21 (6) The legislature finds that section 11 of THE Enabling Act of February 22, 1889, originally
+22 established a minimum sale price of $10 AN acre for certain lands granted to the state, demonstrating that
+23 CONGRESS expressly contemplated legislative regulation of the economic terms governing the disposition of
+24 state lands.
+25 (7) Article X, SECTION 11(2), of the Montana CONSTITUTION provides that the full market value of
+26 public land may be established by law.
+27
+28 NEW SECTION. Section 2. Shooting ranges. For each county or for each 30,000 in population of a
+- 1 - LC 704
+
+70th Legislature 2027 LC 0704
+1 county, the department shall designate one section of state land that is suitable in terrain, access, and proximity
+2 to population to be identified for potential use as a community shooting range.
+3
+4 Section 3. Section 20-25-307, MCA, is amended to read:
+5 "20-25-307. Disposition of land. (1) The board of regents may sell, exchange, and lease land and
+6 grant easements and licenses on land that is held or administered by the board of regents or the system and
+7 that is held by the state for the use and benefit of the board of regents or the system.
+8 (2) The board of regents may not grant an estate or interest in land that was granted to the state in
+9 trust for the support and benefit of the system.
+10 (3) In Except as provided in 77-1-204, in disposing of any estate or interest in land pursuant to
+11 subsection (1) of this section, the board of regents shall obtain consideration that equals or exceeds the full
+12 market value of the land. For sales and exchanges, full market value must be determined by the board of
+13 regents after an appraisal by a certified or licensed appraiser. If the appraiser determines that the valuation is
+14 not complicated and estimates, based on available data, that the full market value of the property is $10,000 or
+15 less, the board of regents may use a restricted or limited appraisal.
+16 (4) Before approving an exchange of land, the board of regents shall give the public notice of the
+17 proposed exchange and an opportunity to comment. The board of regents shall, upon request of any person,
+18 hold a public hearing in the area where the state land to be conveyed is located. Subject to subsection (6), the
+19 board of regents may, after review of the comments, approve the exchange if it determines that the exchange is
+20 in the best interests of the system.
+21 (5) Prior to the sale of land, the board of regents shall prepare a request for proposals to purchase
+22 the land and publish public notice of the sale once a week for 4 consecutive weeks in a newspaper of general
+23 circulation published in the county where the land is situated. If a newspaper is not published in that county,
+24 notice must be published in any newspaper of general circulation in that county. The notice must describe the
+25 land to be sold, the appraised value of the land, the procedure by which persons may obtain the request for
+26 proposals, the terms and conditions of sale, and the criteria upon which each proposal will be evaluated. The
+27 sale procedure must provide reasonable opportunity for members of the public to submit proposals to purchase
+28 the land. The board of regents may sell the land only if it determines that the sale is in the best interests of the
+- 2 - LC 704
+
+70th Legislature 2027 LC 0704
+1 system. If the board of regents sells the land, the sale must be to the offeror whose proposal the board
+2 determines to be the most advantageous to the system, taking into consideration the price and the other
+3 evaluation criteria listed in the request for proposals.
+4 (6) (a) The board of regents may sell or exchange the land only if the board of regents first:
+5 (i) requests and obtains the written concurrence of the board of land commissioners;
+6 (ii) provides proof that no use restrictions, encumbrances, or other conditions have been placed by
+7 the board of regents on the land proposed for sale or exchange that prevent the state from obtaining full market
+8 value for the land, taking into consideration the price and the other evaluation criteria listed in the request for
+9 proposals;
+10 (iii) complies with the requirements of the Montana Environmental Policy Act provided in Title 75,
+11 chapter 1, parts 1 through 3; and
+12 (iv) complies with the requirements of Montana antiquities laws provided in Title 22, chapter 3, part
+13 4.
+14 (b) The board of land commissioners may refuse to concur if it determines that:
+15 (i) the sale or exchange does not return to the state full market value;
+16 (ii) the evaluation criteria in the request for proposals or the sale procedure and proposal selection
+17 process did not provide the public with a reasonable opportunity to submit proposals to purchase the land or to
+18 have reasonable proposals selected;
+19 (iii) the sale or exchange is not in the best interests of the state; or
+20 (iv) the system has not complied with the requirements of subsections (6)(a)(ii) through (6)(a)(iv).
+21 (7) After obtaining written concurrence of the board of land commissioners required in subsection
+22 (6), the board of regents shall convey the land by deed, executed by the presiding officer of the board or other
+23 person designated by the board, without covenants of warranty."
+24
+25 Section 4. Section 77-1-204, MCA, is amended to read:
+26 "77-1-204. Power to sell, lease, or exchange certain state trust lands. (1) The board is authorized
+27 to lease state trust lands for uses other than agriculture, grazing, timber harvest, or mineral production under
+28 terms and conditions that best fulfill the duties of the board as specified in 77-1-202 and 77-1-203. The lease
+- 3 - LC 704
+
+70th Legislature 2027 LC 0704
+1 period for these leases, except for power and school site leases, may not be for longer than 99 years.
+2 (2) The board may sell, exchange, or lease lands under its jurisdiction by virtue of 77-1-214 when,
+3 in the board's judgment, it is advantageous to the state to do so in the highest orderly development and
+4 management of state trust land. The sale, lease, or exchange may not be contrary to the terms of any contract
+5 that the board has entered into.
+6 (3) The board may sell or lease, grant easement, or issue a long-term special use permit over
+7 lands under its jurisdiction, and, in exchange for a nominal price of not less than $10 an acre, to establish
+8 shooting ranges under 87-1-277 that meet the criteria for public access and other conditions required by 87-1-
+9 278(2) and (4) through (7). The board may exercise preference for an entity with a documented history of
+10 successful shooting range operation."
+11
+12 NEW SECTION. Section 5. Codification instruction. [Sections 1 and 2] are intended to be codified
+13 as an integral part of Title 77, chapter 1, part 4, and the provisions of Title 77, chapter 1, part 4, apply to
+14 [sections 1 and 2].
+15
+16 NEW SECTION. Section 6. Effective date. [This act] is effective on passage and approval.
+17 - END -
+- 4 - LC 704

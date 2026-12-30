@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - LC1936.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1936.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING THE RIGHT TO COMPUTE ACT; CLARIFYING STATE
+5 AND LOCAL GOVERNMENT AUTHORITY TO PROTECT PUBLIC HEALTH, SAFETY, AND WELFARE;
+6 AMENDING SECTION 2-10-204, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A
+7 RETROACTIVE APPLICABILITY DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 2-10-204, MCA, is amended to read:
+12 "2-10-204. Right to compute. (1) Government actions that restrict the ability to privately own or make
+13 use of computational resources for lawful purposes, which infringes on citizens' fundamental rights to property
+14 and free expression, must be limited to those demonstrably necessary and narrowly tailored to fulfill a
+15 compelling government interest.
+16 (2) The limitations provided in 2-10-202 and subsection (1) of this section do not apply to:
+17 (a) the exercise of a local government's lawful authority to protect public health, safety, and
+18 welfare; or
+19 (b) the enactment, administration, or enforcement of state laws protecting public health, safety,
+20 and welfare, including but not limited to:
+21 (i) the Clean Air Act of Montana, provided for in Title 75, chapter 2, parts 1 through 4;
+22 (ii) water quality laws provided for in Title 75, chapter 5; and
+23 (iii) laws governing the regulation of public utilities provided for in Title 69."
+24
+25 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+26
+27 NEW SECTION. Section 3. Retroactive applicability. [This act] applies retroactively, within the
+28 meaning of 1-2-109, to actions taken by state and local governments on or after January 1, 2026.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1936.1
+1 - END -
+- 2 - Authorized Print Version – ****

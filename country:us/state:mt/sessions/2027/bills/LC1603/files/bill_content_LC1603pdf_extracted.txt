@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - LC1603.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1603.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT SUBMITTING TO THE QUALIFIED ELECTORS OF MONTANA AN
+5 AMENDMENT TO ARTICLE IV, SECTION 8, OF THE MONTANA CONSTITUTION TO REVISE LEGISLATIVE
+6 TERM LIMITS TO REQUIRE A 2-YEAR BREAK IN SERVICE AFTER 16 SUCCESSIVE YEARS AS A
+7 LEGISLATOR; AND PROVIDING AN EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Article IV, section 8, of The Constitution of the State of Montana is amended to read:
+12 "Section 8. Limitation on terms of office. (1) The secretary of state or other authorized official
+13 shall not certify a candidate's nomination or election to, or print or cause to be printed on any ballot the name of
+14 a candidate for, one of the following offices if, at the end of the current term of that office, the candidate will
+15 have served in that office or had he not resigned or been recalled would have served in that office:
+16 (a) 8 or more years in any 16-year period as governor, lieutenant governor, secretary of state,
+17 state auditor, attorney general, or superintendent of public instruction;
+18 (b) 8 or more years in any 16-year period as a state representative;
+19 (c) 8 or more years in any 16-year period as a state senator;
+20 (d) 6 or more years in any 12-year period as a member of the U.S. house of representatives; and
+21 (e) 12 or more years in any 24-year period as a member of the U.S. senate.
+22 (2) For the purposes of subsections (1)(b) and (1)(c), if a candidate has served as a state
+23 representative, a state senator, or a combination of the two for 16 successive years, the candidate may not be
+24 placed on the ballot for state legislative office until 2 years have passed after the 16 successive years of
+25 service.
+26 (3) When computing time served for purposes of subsection (1), the provisions of subsection (1)
+27 do not apply to time served in terms that end during or prior to January 1993.
+28 (4) When computing time served for the purposes of subsection (2), the provisions of subsection
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1603.1
+1 (2) do not apply to time served in terms that end during or prior to January 2029.
+2 (3) (5) Nothing contained herein shall preclude an otherwise qualified candidate from being certified
+3 as nominated or elected by virtue of write-in votes cast for said candidate."
+4
+5 NEW SECTION. Section 2. Two-thirds vote required. Because [section 1] is a legislative proposal
+6 to amend the constitution, Article XIV, section 8, of the Montana constitution requires an affirmative roll call vote
+7 of two-thirds of all the members of the legislature, whether one or more bodies, for passage.
+8
+9 NEW SECTION. Section 3. Effective date. [This act] is effective on approval by the electorate.
+10
+11 NEW SECTION. Section 4. Submission to electorate. [This act] shall be submitted to the qualified
+12 electors of Montana at the general election to be held in November 2028 by printing on the ballot the full title of
+13 [this act] and the following:
+14 ☐ YES on Constitutional Amendment ____.
+15 ☐ NO on Constitutional Amendment ____.
+16 - END -
+- 2 - Authorized Print Version – ****

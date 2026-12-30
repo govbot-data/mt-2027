@@ -1,0 +1,323 @@
+Title: 
+Official Title: 
+Source: versions - LC1082.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1082.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROHIBITING STATE AND LOCAL GOVERNMENT USE OF
+5 PUBLIC RESOURCES FOR EMPLOYER SPONSORSHIP; PROHIBITING PUBLIC K-12 SCHOOL USE OF
+6 PUBLIC RESOURCES FOR EMPLOYER SPONSORSHIP; EXEMPTING PUBLIC HIGHER EDUCATION;
+7 PROVIDING THAT THE PROPOSED ACT BE SUBMITTED TO THE QUALIFIED ELECTORS OF MONTANA;
+8 AMENDING SECTIONS 7-1-111, 20-7-451, 49-2-303, 49-2-308, 49-2-403, 49-3-201, AND 49-3-206, MCA;
+9 AND PROVIDING AN EFFECTIVE DATE.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 NEW SECTION. Section 1. Definitions. As used in [sections 1 and 2], the following definitions apply:
+14 (1) (a) "Employer sponsorship" means preparing, signing, filing, or furnishing, directly or through
+15 an agent and regardless of who submits it, any petition, application, request, registration, attestation, letter,
+16 training plan, or other paper or electronic record that a federal immigration program requires from a hiring or
+17 employing entity as a condition of obtaining, extending, amending, or maintaining an individual's immigration
+18 status or work authorization for employment with that entity. The term includes but is not limited to:
+19 (i) filing a labor condition application for H-1B, H-1B1, or E-3 employment;
+20 (ii) seeking temporary labor certification for H-2A or H-2B employment;
+21 (iii) petitioning for a worker in H-3, L-1, O-1, O-2, P-1, P-2, P-3, Q-1, or R-1 status;
+22 (iv) furnishing an immigration support letter for a TN professional;
+23 (v) signing a training plan, placement agreement, or other required employer document for J-1
+24 exchange visitor employment, F-1 curricular practical training, or an F-1 optional practical training extension in
+25 science, technology, engineering, or mathematics; and
+26 (vi) filing an immigrant worker petition, seeking permanent labor certification, or signing an
+27 immigration confirmation of a bona fide job offer.
+28 (b) The term does not include the verification of an existing work authorization or the issuance of a
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 standard job offer requiring no immigration-specific statement or certification.
+2 (2) "Governmental entity" has the same meaning as provided in 2-9-101. The term includes any
+3 instrumentality of the governmental entity.
+4 (3) "Public resources" means state or local funds, public money, compensated employee time, or
+5 publicly funded contracted services.
+6 (4) "School employer" means a school district, public charter school, community choice school, full
+7 service education cooperative pursuant to 20-7-451, or other governmental entity when employing personnel
+8 for a public elementary or secondary school it operates.
+9
+10 NEW SECTION. Section 2. Prohibition on employer sponsorship and use of public resources --
+11 exemptions. (1) A governmental entity, including a local government unit with self-government powers, or a
+12 school employer may not engage in employer sponsorship for an individual.
+13 (2) A governmental entity, including a local government unit with self-government powers, or a
+14 school employer may not expend, obligate, or use public resources, directly or indirectly, for employer
+15 sponsorship or to initiate, facilitate, pay, or reimburse any fee or cost associated with employer sponsorship.
+16 (3) Subsections (1) and (2) do not apply if the individual was employed by the governmental entity
+17 or school employer or submitted an application for employment with that governmental entity or school
+18 employer before [the effective date of this act].
+19 (4) This section does not apply to the board of regents of higher education, the office of the
+20 commissioner of higher education, the Montana university system, or a community college district.
+21
+22 NEW SECTION. Section 3. Public elementary and secondary school employment -- prohibition
+23 on employer sponsorship and use of public resources -- exemptions. (1) In accordance with [section 2], a
+24 school employer may not expend, obligate, or use public resources, directly or indirectly, for employer
+25 sponsorship or to initiate, facilitate, pay, or reimburse any fee or cost associated with employer sponsorship.
+26 (2) This section does not apply to:
+27 (a) an individual who was employed by the school employer or who submitted an application for
+28 employment with that school employer before [the effective date of this act]; or
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 (b) the board of regents of higher education, the office of the commissioner of higher education,
+2 the Montana university system, or a community college district.
+3 (3) For the purposes of this section, the terms "employer sponsorship" and "school employer" have
+4 the same meaning as provided in [section 1].
+5
+6 NEW SECTION. Section 4. Employer sponsorship prohibited. In accordance with the provisions of
+7 [section 2], a local government may not engage in employer sponsorship, as defined in [section 1], for an
+8 individual.
+9
+10 Section 5. Section 7-1-111, MCA, is amended to read:
+11 "7-1-111. Powers denied. A local government unit with self-government powers is prohibited from
+12 exercising the following:
+13 (1) any power that applies to or affects any private or civil relationship, except as an incident to the
+14 exercise of an independent self-government power;
+15 (2) any power that applies to or affects the provisions of [section 4], 7-33-4128, or Title 39, except
+16 that subject to those provisions, it may exercise any power of a public employer with regard to its employees;
+17 (3) any power that applies to or affects the public school system, except that a local unit may
+18 impose an assessment reasonably related to the cost of any service or special benefit provided by the unit and
+19 shall exercise any power that it is required by law to exercise regarding the public school system;
+20 (4) any power that prohibits the grant or denial of a certificate of compliance or a certificate of
+21 public convenience and necessity pursuant to Title 69, chapter 12;
+22 (5) any power that establishes a rate or price otherwise determined by a state agency;
+23 (6) any power that applies to or affects any determination of the department of environmental
+24 quality with regard to any mining plan, permit, or contract;
+25 (7) any power that applies to or affects any determination by the department of environmental
+26 quality with regard to a certificate of compliance;
+27 (8) any power that defines as an offense conduct made criminal by state statute, that defines an
+28 offense as a felony, or that fixes the penalty or sentence for a misdemeanor in excess of a fine of $500, 6
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 months' imprisonment, or both, except as specifically authorized by statute;
+2 (9) any power that applies to or affects the right to keep or bear arms;
+3 (10) any power that applies to or affects a public employee's pension or retirement rights as
+4 established by state law, except that a local government may establish additional pension or retirement
+5 systems;
+6 (11) any power that applies to or affects the standards of professional or occupational competence
+7 established pursuant to Title 37 as prerequisites to the carrying on of a profession or occupation;
+8 (12) except as provided in 7-3-1105, 7-3-1222, 7-21-3214, or 7-31-4110, any power that applies to
+9 or affects Title 75, chapter 7, part 1, or Title 87;
+10 (13) (a) any power that applies to or affects landlords, as defined in 70-24-103 and 70-33-103, when
+11 that power is intended to license landlords or to regulate their activities with regard to tenants beyond what is
+12 provided in Title 70, chapters 24, 25, and 33; or
+13 (b) any power to deviate from or add to the exclusive application of the provisions of:
+14 (i) the Montana Residential Landlord and Tenant Act of 1977, Title 70, chapter 24;
+15 (ii) residential tenants' security deposit law in Title 70, chapter 25; or
+16 (iii) the Montana Residential Mobile Home Lot Rental Act, Title 70, chapter 33.
+17 (14) subject to 7-32-4304, any power to enact ordinances prohibiting or penalizing vagrancy;
+18 (15) subject to 80-10-110, any power to regulate the registration, packaging, labeling, sale, storage,
+19 distribution, use, or application of commercial fertilizers or soil amendments, except that a local government
+20 may enter into a cooperative agreement with the department of agriculture concerning the use and application
+21 of commercial fertilizers or soil amendments. This subsection is not intended to prevent or restrict a local
+22 government from adopting or implementing zoning regulations or fire codes governing the physical location or
+23 siting of fertilizer manufacturing, storage, and sales facilities.
+24 (16) subject to 80-5-136(10), any power to regulate the cultivation, harvesting, production,
+25 processing, sale, storage, transportation, distribution, possession, use, and planting of agricultural seeds or
+26 vegetable seeds as defined in 80-5-120. This subsection is not intended to prevent or restrict a local
+27 government from adopting or implementing zoning regulations or building codes governing the physical location
+28 or siting of agricultural or vegetable seed production, processing, storage, sales, marketing, transportation, or
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 distribution facilities.
+2 (17) any power that prohibits the operation of a mobile amateur radio station from a motor vehicle,
+3 including while the vehicle is in motion, that is operated by a person who holds an unrevoked and unexpired
+4 official amateur radio station license and operator's license, "technician" or higher class, issued by the federal
+5 communications commission of the United States;
+6 (18) subject to 76-2-240 and 76-2-340, any power that prevents the erection of an amateur radio
+7 antenna at heights and dimensions sufficient to accommodate amateur radio service communications by a
+8 person who holds an unrevoked and unexpired official amateur radio station license and operator's license,
+9 "technician" or higher class, issued by the federal communications commission of the United States;
+10 (19) any power to require a fee and a permit for the movement of a vehicle, combination of vehicles,
+11 load, object, or other thing of a size exceeding the maximum specified in 61-10-101 through 61-10-104 on a
+12 highway that is under the jurisdiction of an entity other than the local government unit;
+13 (20) any power to enact an ordinance governing the private use of an unmanned aerial vehicle in
+14 relation to a wildfire;
+15 (21) any power as prohibited in 7-1-121(2) affecting, applying to, or regulating the use, disposition,
+16 sale, prohibitions, fees, charges, or taxes on auxiliary containers, as defined in 7-1-121(4);
+17 (22) any power that provides for fees, taxation, or penalties based on carbon or carbon use in
+18 accordance with 7-1-116;
+19 (23) any power to require an employer, other than the local government unit itself, to provide an
+20 employee or class of employees with a wage or employment benefit that is not required by state or federal law;
+21 (24) any power to enact an ordinance prohibited in 7-5-103 or a resolution prohibited in 7-5-121 and
+22 any power to bring a retributive action against a private business owner as prohibited in 7-5-103(2)(d)(iv) and 7-
+23 5-121(2)(c)(iv);
+24 (25) any power to prohibit the sale of alternative nicotine products or vapor products as provided in
+25 16-11-313(1);
+26 (26) any power to control the amount of rent charged for private residential or commercial property.
+27 Private residential property does not include property in which the local government unit has a property interest
+28 or in which the local government unit has an interest through a housing authority.
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 (27) any power to require additional licensing when the state is the original issuer of the license;
+2 (28) any power to prohibit or impede the connection or reconnection of an electric, natural gas,
+3 propane, or other energy or utility service provided by a public utility, municipal utility, cooperative utility, or
+4 other energy or fuel provider;
+5 (29) any power to prohibit the purchase or use of any fuel derived from petroleum, including but not
+6 limited to methane, propane, gasoline, and diesel fuel, or the installation or use of any vehicles, vessels, tools,
+7 or commercial and residential appliances that burn or transport petroleum fuels;
+8 (30) any power to require that buildings be constructed to have solar panels or wiring, batteries, or
+9 other equipment for solar panels or electric vehicles; or
+10 (31) any power related to an extreme risk protection order pursuant to 7-1-118."
+11
+12 Section 6. Section 20-7-451, MCA, is amended to read:
+13 "20-7-451. Authorization to create full service education cooperatives. (1) A school district may
+14 contract with one or more other school districts to establish a cooperative to perform any or all education
+15 administrative services, activities, and undertakings that the school district entering into the contract is
+16 authorized by law to perform. The cooperative contract must be authorized by the boards of trustees of the
+17 districts entering into the contract.
+18 (2) A Except as provided in [section 3], a cooperative contract may allow money allocated to a
+19 cooperative to be expended for:
+20 (a) recruitment of professionals or employees for the cooperative; and
+21 (b) facility rental and supportive services, including but not limited to janitorial and communication
+22 services."
+23
+24 Section 7. Section 49-2-303, MCA, is amended to read:
+25 "49-2-303. Discrimination in employment. (1) It is an unlawful discriminatory practice for:
+26 (a) an employer to refuse employment to a person, to bar a person from employment, or to
+27 discriminate against a person in compensation or in a term, condition, or privilege of employment because of
+28 race, creed, religion, color, or national origin or because of age, physical or mental disability, marital status, or
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 sex when the reasonable demands of the position do not require an age, physical or mental disability, marital
+2 status, or sex distinction;
+3 (b) a labor organization or joint labor management committee controlling apprenticeship to exclude
+4 or expel any person from its membership or from an apprenticeship or training program or to discriminate in any
+5 way against a member of or an applicant to the labor organization or an employer or employee because of
+6 race, creed, religion, color, or national origin or because of age, physical or mental disability, marital status, or
+7 sex when the reasonable demands of the program do not require an age, physical or mental disability, marital
+8 status, or sex distinction;
+9 (c) an employer or employment agency to print or circulate or cause to be printed or circulated a
+10 statement, advertisement, or publication or to use an employment application that expresses, directly or
+11 indirectly, a limitation, specification, or discrimination as to sex, marital status, age, physical or mental disability,
+12 race, creed, religion, color, or national origin or an intent to make the limitation, unless based upon a bona fide
+13 occupational qualification;
+14 (d) an employment agency to fail or refuse to refer for employment, to classify, or otherwise to
+15 discriminate against any individual because of sex, marital status, age, physical or mental disability, race,
+16 creed, religion, color, or national origin, unless based upon a bona fide occupational qualification.
+17 (2) The exceptions permitted in subsection (1) based on bona fide occupational qualifications must
+18 be strictly construed.
+19 (3) Compliance with 2-2-302 and 2-2-303, which prohibit nepotism in public agencies, may not be
+20 construed as a violation of this section.
+21 (4) The application of a hiring preference, as provided for in 2-18-111 and 18-1-110, may not be
+22 construed to be a violation of this section.
+23 (5) It is not a violation of the prohibition against marital status discrimination in this section:
+24 (a) for an employer or labor organization to provide greater or additional contributions to a bona
+25 fide group insurance plan for employees with dependents than to those employees without dependents or with
+26 fewer dependents; or
+27 (b) for an employer to employ or offer to employ a person who is qualified for the position and to
+28 also employ or offer to employ the person's spouse.
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 (6) The provisions of this chapter do not apply to a business or enterprise on or near an Indian
+2 reservation with respect to any publicly announced employment practice of the business or enterprise required
+3 by a contract or other agreement under which preferential treatment may be given to an individual based on the
+4 individual's status as an Indian living on or near a reservation.
+5 (7) Compliance with [sections 1 and 2] may not be construed as a violation of this section."
+6
+7 Section 8. Section 49-2-308, MCA, is amended to read:
+8 "49-2-308. Discrimination by the state. (1) It is an unlawful discriminatory practice for the state or
+9 any of its political subdivisions:
+10 (a) to refuse, withhold from, or deny to a person any local, state, or federal funds, services, goods,
+11 facilities, advantages, or privileges because of race, creed, religion, sex, marital status, color, age, physical or
+12 mental disability, or national origin, unless based on reasonable grounds;
+13 (b) to publish, circulate, issue, display, post, or mail a written or printed communication, notice, or
+14 advertisement which states or implies that any local, state, or federal funds, services, goods, facilities,
+15 advantages, or privileges of the office or agency will be refused, withheld from, or denied to a person of a
+16 certain race, creed, religion, sex, marital status, color, age, physical or mental disability, or national origin or
+17 that the patronage of a person of a particular race, creed, religion, sex, marital status, color, age, or national
+18 origin or possessing a physical or mental disability is unwelcome or not desired or solicited, unless based on
+19 reasonable grounds;
+20 (c) to refuse employment to a person, to bar a person from employment, or to discriminate against
+21 a person in compensation or in a term, condition, or privilege of employment because of that person's political
+22 beliefs. However, this prohibition does not apply to policymaking positions on the immediate staff of an elected
+23 officer of the executive branch provided for in Article VI, section 1, of the Montana constitution, to the
+24 appointment by the governor of a director of a principal department provided for in Article VI, section 7, of the
+25 Montana constitution, or to the immediate staff of the majority and minority leadership of the Montana
+26 legislature.
+27 (2) This section does not prevent the nonarbitrary consideration in adoption proceedings of
+28 relevant information concerning the factors listed in subsection (1).
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 (3) Compliance with [sections 1 and 2] may not be construed as a violation of this section."
+2
+3 Section 9. Section 49-2-403, MCA, is amended to read:
+4 "49-2-403. Specific limits on justification. (1) Except as permitted in 49-2-303(3) through (6) (7)
+5 and 49-3-201(5), sex, marital status, age, physical or mental disability, race, creed, religion, color, or national
+6 origin may not comprise justification for discrimination except for the legally demonstrable purpose of correcting
+7 a previous discriminatory practice.
+8 (2) Age or mental disability may represent a legitimate discriminatory criterion in credit transactions
+9 only as it relates to a person's capacity to make or be bound by contracts or other obligations."
+10
+11 Section 10. Section 49-3-201, MCA, is amended to read:
+12 "49-3-201. Employment of state and local government personnel. (1) State and local government
+13 officials and supervisory personnel shall recruit, appoint, assign, train, evaluate, and promote personnel on the
+14 basis of merit and qualifications without regard to race, color, religion, creed, political ideas, sex, age, marital
+15 status, physical or mental disability, or national origin.
+16 (2) All state and local governmental agencies shall:
+17 (a) promulgate written directives to carry out this policy and to guarantee equal employment
+18 opportunities at all levels of state and local government;
+19 (b) regularly review their personnel practices to ensure compliance; and
+20 (c) conduct continuing orientation and training programs with emphasis on human relations and
+21 fair employment practices.
+22 (3) The department of administration shall ensure that the entire examination process, including
+23 appraisal of qualifications, is free from bias.
+24 (4) Appointing authorities shall exercise care to ensure utilization of minority group persons.
+25 (5) Compliance with 2-2-302 and 2-2-303, which prohibit nepotism in public agencies, may not be
+26 construed as a violation of this section.
+27 (6) Compliance with [sections 1 and 2] may not be construed as a violation of this section.
+28 (6) (7) For the purposes of this section, employment does not refer to or include services provided by
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 an individual working under an independent contractor exemption certificate issued under 39-71-417."
+2
+3 Section 11. Section 49-3-206, MCA, is amended to read:
+4 "49-3-206. Distribution of governmental funds. (1) Race, color, religion, creed, political ideas, sex,
+5 age, marital status, physical or mental disability, or national origin may not be considered as limiting factors with
+6 regard to applicants' qualifications for benefits authorized by law in state or locally administered programs
+7 involving the distribution of funds; nor may state agencies provide grants, loans, or other financial assistance to
+8 public agencies, private institutions, or organizations which that engage in discriminatory practices.
+9 (2) Compliance with [sections 1 and 2] may not be construed as a violation of this section."
+10
+11 NEW SECTION. Section 12. Codification instruction. (1) [Sections 1 and 2] are intended to be
+12 codified as a new chapter in Title 2, and the provisions of Title 2 apply to [sections 1 and 2].
+13 (2) [Section 3] is intended to be codified as an integral part of Title 20, chapter 1, part 2, and the
+14 provisions of Title 20, chapter 1, part 2, apply to [section 3].
+15 (3) [Section 4] is intended to be codified as an integral part of Title 7, chapter 1, part 1, and the
+16 provisions of Title 7, chapter 1, part 1, apply to [section 4].
+17
+18 NEW SECTION. Section 13. Severability. If a part of [this act] is invalid, all valid parts that are
+19 severable from the invalid part remain in effect. If a part of [this act] is invalid in one or more of its applications,
+20 the part remains in effect in all valid applications that are severable from the invalid applications.
+21
+22 NEW SECTION. Section 14. Effective date. [This act] is effective October 1, 2027.
+23
+24 NEW SECTION. Section 15. Submission to electorate. [This act] shall be submitted to the qualified
+25 electors of Montana at the general election to be held in November 2028 by printing on the ballot the full title of
+26 [this act] and the following:
+27 ☐ YES on Legislative Referendum ____.
+28 ☐ NO on Legislative Referendum ____.
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1082.1
+1 - END -
+- 11 - Authorized Print Version – ****
