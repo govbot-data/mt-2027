@@ -1,13 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC0690",
-  "title": "Generally revise milk laws",
+  "title": "Authorize emergency declaration for milk supply threats",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
-    "Agriculture"
+    "Agriculture",
+    "Rule Making"
   ],
   "abstracts": [],
   "other_titles": [],

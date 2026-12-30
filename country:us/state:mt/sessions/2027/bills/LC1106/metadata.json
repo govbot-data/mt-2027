@@ -1,12 +1,16 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1106",
-  "title": "Generally revise tax laws",
+  "title": "Revise laws for approval of bond elections and mill levy elections",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Bond Issues, Public",
+    "Education - School Finance",
+    "Elections",
+    "Local Finance",
     "Taxation"
   ],
   "abstracts": [],

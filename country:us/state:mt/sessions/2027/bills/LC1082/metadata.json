@@ -71,11 +71,33 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:57Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Input/Proofing",
+      "date": "2026-12-29T20:39:39+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T14:10:37Z"
+      }
     }
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC1082.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17042066",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -95,7 +117,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:57Z",
+    "logs_latest_update": "2026-12-30T14:10:37Z",
     "text_extraction_latest_update": "2026-12-29T15:03:15.615753Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:57Z"
   }

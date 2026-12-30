@@ -599,6 +599,16 @@
     "name": "2027 Regular Session",
     "session_id": "2027"
   },
+  "HB208": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
+  "HB209": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
   "HB21": {
     "date_folder": "2027-2027",
     "name": "2027 Regular Session",
@@ -24069,6 +24079,16 @@
     "name": "2027 Regular Session",
     "session_id": "2027"
   },
+  "LC4681": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
+  "LC4682": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
   "SB1": {
     "date_folder": "2027-2027",
     "name": "2027 Regular Session",
@@ -24384,7 +24404,32 @@
     "name": "2027 Regular Session",
     "session_id": "2027"
   },
+  "SB156": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
+  "SB157": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
+  "SB158": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
+  "SB159": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
   "SB16": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
+  "SB160": {
     "date_folder": "2027-2027",
     "name": "2027 Regular Session",
     "session_id": "2027"
@@ -24875,6 +24920,11 @@
     "session_id": "2027"
   },
   "SR3": {
+    "date_folder": "2027-2027",
+    "name": "2027 Regular Session",
+    "session_id": "2027"
+  },
+  "SR4": {
     "date_folder": "2027-2027",
     "name": "2027 Regular Session",
     "session_id": "2027"
