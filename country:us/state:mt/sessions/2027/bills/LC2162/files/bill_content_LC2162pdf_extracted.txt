@@ -1,0 +1,125 @@
+Title: 
+Official Title: 
+Source: versions - LC2162.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2162.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS RELATED TO WETLANDS
+5 PROTECTION; REVISING THE DUTIES OF THE WETLANDS PROTECTION ADVISORY COUNCIL;
+6 PROVIDING FOR COMPENSATION OF MEMBERS; ESTABLISHING A WETLAND HABITAT PROJECT
+7 GRANT PROGRAM; PROVIDING FOR PROJECT ELIGIBILITY, REVIEW, AND APPROVAL; AUTHORIZING
+8 EXPENDITURES FOR ADDITIONAL DEPARTMENT EMPLOYEES; PROVIDING FOR THE PROTECTION
+9 OF WATER RIGHTS AND PRIVATE PROPERTY RIGHTS; ESTABLISHING REPORTING REQUIREMENTS;
+10 ESTABLISHING A PROJECT REVIEW PANEL; REQUIRING THE DEPARTMENT TO PRESENT PROPOSED
+11 WATERFOWL HUNTING REGULATIONS TO THE ADVISORY COUNCIL FOR REVIEW AND COMMENT;
+12 PROVIDING AN APPROPRIATION; PROVIDING RULEMAKING AUTHORITY; AMENDING SECTION 2-15-
+13 3405, MCA; PROVIDING FOR CONTINGENT VOIDNESS; AND PROVIDING AN EFFECTIVE DATE.”
+14
+15 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+16
+17 Section 1. Section 2-15-3405, MCA, is amended to read:
+18 "2-15-3405. Appointment of wetlands protection advisory council -- duties -- grant program --
+19 rulemaking. (1) The director of fish, wildlife, and parks shall appoint an advisory council pursuant to 2-15-122
+20 to review proposals developed by the department of fish, wildlife, and parks or other entities or individuals that
+21 involve the use of money received by the department under 87-2-411 for the protection, conservation, and
+22 development of wetlands in Montana.
+23 (2) The director shall appoint seven members to the advisory council who represent Montana
+24 migratory game bird hunters, nonconsumptive users of wildlife, and the agricultural industry, including one
+25 member from each administrative region described in 2-15-3402.
+26 (3) Members shall serve staggered, 6-year terms beginning October 1, 2023, and must be
+27 appointed so that no more than three appointments expire in any 1 year. To implement staggered terms, the
+28 director may specify a shorter length of term for initial members.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2162.1
+1 (4) Each member of the council is entitled to receive compensation as provided in 2-15-122 and
+2 travel expenses as provided in 2-18-501 through 2-18-503 for each day spent on official council business.
+3 Council members who conduct official council business in their city of residence are entitled to receive a midday
+4 meal allowance as provided in 2-18-502.
+5 (5) To implement this section, the department may expend revenue received pursuant to 87-2-411
+6 to pay for council member compensation and expenses and to pay for up to two additional full-time employees.
+7 (6) The council shall assist the department in protecting, conserving, enhancing, and developing
+8 wetland habitat for the benefit of wildlife, particularly migratory birds, and the residents and visitors of Montana.
+9 Habitat eligible for funding under this section includes:
+10 (a) existing and drained wetlands;
+11 (b) created wetlands;
+12 (c) riparian systems; and
+13 (d) wetland-associated uplands.
+14 (7) (a) The department shall establish and implement a wetland habitat project grant program
+15 using revenue received pursuant to 87-2-411.
+16 (b) The program must be open to the department, other state agencies, local governments, federal
+17 agencies, conservation districts, nongovernment organizations, private landowners, and other interested
+18 citizens.
+19 (c) The department, in consultation with the council, shall establish an annual or semiannual
+20 application process based on the availability of funds. Grants may be awarded annually or semiannually.
+21 (d) To be eligible for funding, a project must be developed and presented to the project review
+22 panel established in subsection (9) by an eligible applicant.
+23 (e) The department may adopt rules governing grant application procedures, project scoring
+24 criteria, grant awards, and administration of the grant program.
+25 (8) (a) Project applications must be evaluated and ranked by a three-member scoring team
+26 consisting of:
+27 (i) the department's wetlands habitat coordinator;
+28 (ii) the department's state waterfowl biologist; and
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2162.1
+1 (iii) the presiding officer of the council or another council member designated by the presiding
+2 officer.
+3 (b) The scoring team shall use a scoring matrix to evaluate and rank project applications and shall
+4 forward the ranked applications to the project review panel established in subsection (9).
+5 (9) (a) The department shall establish a project review panel consisting of:
+6 (i) the seven members of the council;
+7 (ii) the department's wetlands habitat coordinator; and
+8 (iii) the department's habitat supervisor.
+9 (b) The project review panel shall:
+10 (i) review project applications evaluated and ranked by the scoring team;
+11 (ii) determine which projects are eligible for funding under this section;
+12 (iii) require applicants to present proposed projects to the panel;
+13 (iv) approve or reject proposed projects from the scoring team's list of projects ranked from the
+14 highest to the lowest score; and
+15 (v) forward to the department a list of recommended projects ranked from the highest to the lowest
+16 score.
+17 (10) The department shall, through a public hearing process and with the approval of the fish and
+18 wildlife commission, prioritize and fund projects recommended by the project review panel. Emphasis must be
+19 given to projects that enhance the historic habitat of migratory birds and other wetland-dependent wildlife. The
+20 department shall administer the program to promote the long-term enhancement of wetlands and associated
+21 riparian lands.
+22 (11) (a) A project conducted under this section may not restrict or interfere with the exercise of any
+23 water rights or property rights of a property owner.
+24 (b) Completion of a project on private property does not create a right of public access to the
+25 property unless the right is voluntarily granted by the property owner.
+26 (c) Public access to private property for wildlife viewing and hunting must be a criterion used in
+27 scoring project applications.
+28 (12) (a) The department shall report annually to the council on the activities and expenditures of the
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2162.1
+1 grant program.
+2 (b) The department shall report to each regular session of the legislature, in accordance with 5-11-
+3 210, concerning program activities undertaken during the preceding biennium, including providing:
+4 (i) copies of reports made to the council pursuant to subsection (12)(a); and
+5 (ii) any recommendations concerning the operation of the program.
+6 (13) The department shall annually present to the council, for review and comment, the proposed
+7 waterfowl hunting regulations, season structure, and bag limits for the upcoming waterfowl hunting season."
+8
+9 NEW SECTION. Section 2. Appropriations. (1) There is appropriated $450,000 from the state
+10 special revenue account provided for in 87-2-411 to the department of fish, wildlife, and parks for the biennium
+11 beginning July 1, 2027, for the purposes of implementing [section 1].
+12 (2) It is the intent of the legislature that the appropriation be included in the department's base
+13 budget for the biennium beginning July 1, 2029.
+14
+15 NEW SECTION. Section 3. Contingent voidness. If [this act] does not include an appropriation prior
+16 to being transmitted to the governor or if the appropriation in [section 2] is vetoed and the veto is not
+17 overridden, then [this act] is void.
+18
+19 NEW SECTION. Section 4. Effective date. [This act] is effective July 1, 2027.
+20 - END -
+- 4 - Authorized Print Version – ****

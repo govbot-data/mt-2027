@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - LC2757.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2757.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING MOBILE HOME LOT RENTAL LAWS; ALLOWING NO
+5 MORE THAN ONE RENT INCREASE IN A 12-MONTH PERIOD; AND AMENDING SECTION 70-33-201,
+6 MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 70-33-201, MCA, is amended to read:
+11 "70-33-201. Rental agreements. (1) A landlord and a tenant may include in a rental agreement terms
+12 and conditions not prohibited by this chapter or other rule or law.
+13 (2) Unless the rental agreement provides otherwise:
+14 (a) the tenant shall pay as rent the rental value for the use and occupancy of the lot as determined
+15 by the landlord;
+16 (b) rent is payable at the landlord's address or using electronic funds transfer to an account
+17 designated for the payment of rent by the landlord;
+18 (c) periodic rent is payable at the beginning of a term that is a month or less and otherwise in
+19 equal monthly installments at the beginning of each month;
+20 (d) rent is uniformly apportionable from day to day;
+21 (e) the tenancy is from month to month; and
+22 (f) if either party terminates the rental agreement without cause prior to the expiration date of the
+23 lease term, the aggrieved party is entitled to monetary damages up to 1 month's rent or an amount that is
+24 agreed on in the rental agreement, which may not exceed 1 month's rent. Landlords shall follow 70-33-426(2)
+25 and are entitled to rent from defaulting tenants up to the date a new tenancy starts or the date the rental
+26 agreement term expires.
+27 (3) The amount of rent the tenant shall pay under subsection (2)(a) may be increased no more
+28 than one time in any 12-month period, regardless of the length of tenancy agreed on in the rental agreement.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2757.1
+1 An increase in the amount of rent that does not comply with this subsection (3) is subject to the penalties
+2 provided in 70-33-402.
+3 (3) (4) Rent is payable without demand or notice at the time and place agreed upon by the parties or
+4 as provided by subsection (2).
+5 (4) (5) A landlord may not charge an additional fee based on rent payment type except to recoup an
+6 electronic bank fee incurred for electronic payment."
+7 - END -
+- 2 - Authorized Print Version – ****
