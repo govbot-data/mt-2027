@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1867",
-  "title": "Generally revise privacy laws",
+  "title": "Prohibit the recording or storage of verbal interaction with artificial intelligence",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -53,6 +53,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-28T06:43:36Z",
     "text_extraction_latest_update": "2026-12-12T22:18:00.826032Z",
-    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
+    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z",
+    "content_latest_update": "2026-12-31T14:26:14Z"
   }
 }

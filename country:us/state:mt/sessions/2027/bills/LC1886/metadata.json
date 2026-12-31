@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1886",
-  "title": "Generally revise transportation law",
+  "title": "Prohibit toll roads",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -25,6 +25,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-30T21:43:23+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:14Z"
       }
     }
   ],
@@ -50,8 +60,9 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2026-12-31T14:26:14Z",
     "text_extraction_latest_update": "2026-12-12T22:17:53.544515Z",
-    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
+    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z",
+    "content_latest_update": "2026-12-31T14:26:14Z"
   }
 }

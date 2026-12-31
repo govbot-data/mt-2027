@@ -112,6 +112,18 @@
       "_processing": {
         "log_file_created": "2026-12-17T13:09:33Z"
       }
+    },
+    {
+      "description": "(S) Referred to Committee - (S) Public Health, Welfare and Safety",
+      "date": "2026-12-30T22:55:24+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:15Z"
+      }
     }
   ],
   "sponsorships": [
@@ -174,7 +186,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T13:09:33Z",
+    "logs_latest_update": "2026-12-31T14:26:15Z",
     "text_extraction_latest_update": "2026-12-17T13:16:33.016207Z",
     "text_extraction_from_logs_update": "2026-12-17T13:09:33Z"
   }

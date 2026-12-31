@@ -8,7 +8,8 @@
   ],
   "subject": [
     "Criminal Procedure",
-    "Law Enforcement"
+    "Law Enforcement",
+    "Minors"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -57,6 +58,26 @@
       "_processing": {
         "log_file_created": "2026-12-30T14:10:37Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-30T16:35:53+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:13Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Input/Proofing",
+      "date": "2026-12-30T22:35:03+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:13Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -81,8 +102,9 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-30T14:10:37Z",
+    "logs_latest_update": "2026-12-31T14:26:13Z",
     "text_extraction_latest_update": "2026-12-30T14:11:41.767851Z",
-    "text_extraction_from_logs_update": "2026-12-30T14:10:37Z"
+    "text_extraction_from_logs_update": "2026-12-30T14:10:37Z",
+    "content_latest_update": "2026-12-31T14:26:13Z"
   }
 }

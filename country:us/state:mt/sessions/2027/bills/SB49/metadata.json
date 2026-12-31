@@ -109,7 +109,7 @@
       }
     },
     {
-      "description": "(S) Referred to Committee - (S) Energy and Telecommunications",
+      "description": "(S) Referred to Committee - (S) Energy, Technology and Federal Relations",
       "date": "2026-12-18T16:41:38+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -121,7 +121,7 @@
       }
     },
     {
-      "description": "(S) Hearing - (S) Energy and Telecommunications",
+      "description": "(S) Hearing - (S) Energy, Technology and Federal Relations",
       "date": "2026-12-18T20:30:28+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -190,7 +190,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:12:03Z",
+    "logs_latest_update": "2026-12-31T14:26:13Z",
     "text_extraction_latest_update": "2026-12-19T12:12:54.852602Z",
     "text_extraction_from_logs_update": "2026-12-19T12:12:03Z"
   }

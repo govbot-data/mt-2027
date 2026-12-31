@@ -62,7 +62,19 @@
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC1489.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17042077",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -84,6 +96,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-19T12:12:02Z",
     "text_extraction_latest_update": "2026-12-19T12:13:03.406457Z",
-    "text_extraction_from_logs_update": "2026-12-19T12:12:02Z"
+    "text_extraction_from_logs_update": "2026-12-19T12:12:02Z",
+    "content_latest_update": "2026-12-31T14:26:15Z"
   }
 }

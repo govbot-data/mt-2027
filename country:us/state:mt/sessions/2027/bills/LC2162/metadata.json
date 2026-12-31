@@ -65,7 +65,19 @@
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC2162.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17039573",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -87,6 +99,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T13:09:33Z",
     "text_extraction_latest_update": "2026-12-17T13:12:59.007254Z",
-    "text_extraction_from_logs_update": "2026-12-17T13:09:33Z"
+    "text_extraction_from_logs_update": "2026-12-17T13:09:33Z",
+    "content_latest_update": "2026-12-31T14:26:13Z"
   }
 }

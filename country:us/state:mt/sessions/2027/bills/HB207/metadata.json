@@ -128,6 +128,18 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:57Z"
       }
+    },
+    {
+      "description": "(H) Referred to Committee - (H) Judiciary",
+      "date": "2026-12-30T20:02:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -190,7 +202,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:57Z",
+    "logs_latest_update": "2026-12-31T14:26:13Z",
     "text_extraction_latest_update": "2026-12-29T15:03:35.306046Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:57Z"
   }

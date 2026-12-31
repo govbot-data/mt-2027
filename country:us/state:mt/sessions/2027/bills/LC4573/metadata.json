@@ -61,7 +61,19 @@
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC4573.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17039572",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -83,6 +95,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-19T12:12:03Z",
     "text_extraction_latest_update": "2026-12-19T12:13:26.116514Z",
-    "text_extraction_from_logs_update": "2026-12-19T12:12:03Z"
+    "text_extraction_from_logs_update": "2026-12-19T12:12:03Z",
+    "content_latest_update": "2026-12-31T14:26:15Z"
   }
 }

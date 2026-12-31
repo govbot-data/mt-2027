@@ -140,6 +140,16 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:57Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) Judiciary",
+      "date": "2026-12-30T19:16:29+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -202,7 +212,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:57Z",
+    "logs_latest_update": "2026-12-31T14:26:14Z",
     "text_extraction_latest_update": "2026-12-29T15:04:39.676222Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:57Z"
   }

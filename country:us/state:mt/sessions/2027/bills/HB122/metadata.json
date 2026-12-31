@@ -120,6 +120,16 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:56Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) Natural Resources",
+      "date": "2026-12-30T20:10:23+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -182,7 +192,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:56Z",
+    "logs_latest_update": "2026-12-31T14:26:13Z",
     "text_extraction_latest_update": "2026-12-29T15:04:12.464223Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:56Z"
   }

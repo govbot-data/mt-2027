@@ -111,7 +111,7 @@
       }
     },
     {
-      "description": "(S) Referred to Committee - (S) Energy and Telecommunications",
+      "description": "(S) Referred to Committee - (S) Energy, Technology and Federal Relations",
       "date": "2026-12-18T16:26:45+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -123,13 +123,23 @@
       }
     },
     {
-      "description": "(S) Hearing - (S) Energy and Telecommunications",
+      "description": "(S) Hearing - (S) Energy, Technology and Federal Relations",
       "date": "2026-12-18T20:28:12+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-19T12:12:02Z"
+      }
+    },
+    {
+      "description": "(S) Bill Withdrawn",
+      "date": "2026-12-31T00:28:03+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:14Z"
       }
     }
   ],
@@ -192,7 +202,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:12:02Z",
+    "logs_latest_update": "2026-12-31T14:26:14Z",
     "text_extraction_latest_update": "2026-12-19T12:12:54.469482Z",
     "text_extraction_from_logs_update": "2026-12-19T12:12:02Z"
   }

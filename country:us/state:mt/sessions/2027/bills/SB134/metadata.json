@@ -139,6 +139,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T14:12:42Z"
       }
+    },
+    {
+      "description": "(S) Referred to Committee - (S) Legislative Administration",
+      "date": "2026-12-31T00:15:03+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T14:26:15Z"
+      }
     }
   ],
   "sponsorships": [
@@ -200,7 +212,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T14:12:42Z",
+    "logs_latest_update": "2026-12-31T14:26:15Z",
     "text_extraction_latest_update": "2026-12-22T14:14:01.816657Z",
     "text_extraction_from_logs_update": "2026-12-22T14:12:42Z"
   }
