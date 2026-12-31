@@ -1,0 +1,462 @@
+Title: 
+Official Title: 
+Source: versions - LC0243.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0243.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATED TO CONSUMER DATA PRIVACY;
+5 ESTABLISHING LIMITATIONS ON THE COLLECTION, PROCESSING, AND RETENTION OF PRECISE
+6 GEOLOCATION DATA; REQUIRING CONTROLLERS TO INFORM CONSUMERS OF PRECISE
+7 GEOLOCATION DATA COLLECTION; PROHIBITING THE USE OF PRECISE GEOLOCATION DATA FOR
+8 BEHAVIORAL PROFILING, TARGETED ADVERTISING, AND TRACKING VISITS TO SENSITIVE
+9 LOCATIONS; PROHIBITING THE PURCHASE, SALE, TRADE, LEASE, LICENSING, OR RESALE OF
+10 PRECISE GEOLOCATION DATA; PROVIDING FOR THE DELETION OF CERTAIN PRECISE
+11 GEOLOCATION DATA; PROVIDING RULEMAKING AUTHORITY; AND AMENDING SECTIONS 30-14-2802,
+12 30-14-2803, AND 30-14-2812, MCA.”
+13
+14 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+15
+16 NEW SECTION. Section 1. Precise geolocation data -- duties of controllers. (1) (a) A controller
+17 that collects a consumer's precise geolocation data shall prominently display, at or before the point of collection,
+18 a notice that informs the consumer that the consumer's precise geolocation data is being collected
+19 (b) A controller that collects a consumer's precise geolocation data shall, in a publicly accessible
+20 notice, inform consumers of the following:
+21 (i) the fact that the consumer's precise geolocation data is being collected;
+22 (ii) the type of precise geolocation data collected, including the precision of the data;
+23 (iii) the goods or services requested by the consumer for which the controller is collecting,
+24 processing, or disclosing the precise geolocation data and a description of how the controller or processor will
+25 process the precise geolocation data to carry out those purposes;
+26 (iv) whether the controller is collecting, processing, or disclosing precise geolocation data to
+27 prevent or respond to security incidents, fraud, harassment, malicious or deceptive activities, or any illegal
+28 activity and a description of how the controller will process the precise geolocation data to carry out those
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 purposes; and
+2 (v) any disclosures of the precise geolocation data necessary to provide the goods and services
+3 requested by the consumer and the identities of the third parties to whom the precise geolocation data is
+4 disclosed.
+5 (2) A controller may not:
+6 (a) collect or process precise geolocation data except as strictly necessary to provide or maintain a
+7 specific product or service requested by the consumer;
+8 (b) retain precise geolocation data longer than strictly necessary to provide or maintain a specific
+9 product or service requested by the consumer or longer than 1 year after the consumer's last intentional
+10 interaction with the controller, whichever is earlier;
+11 (c) sell, trade, lease, license, repurpose, or otherwise make available precise geolocation data to a
+12 third party, except as strictly necessary to provide or maintain a specific product or service requested by the
+13 consumer, and under no circumstances for the purposes of targeted advertising or profiling; or
+14 (d) except as strictly necessary to provide or maintain a specific product or service requested by
+15 the consumer, use precise geolocation data to develop or maintain a profile of a consumer.
+16 (3) (a) Notwithstanding subsection (2), a controller or processor may collect or process precise
+17 geolocation data that is strictly necessary to prevent or respond to security incidents, fraud, harassment,
+18 malicious or deceptive activities, or any illegal activity targeted at the consumer, the controller, or the processor
+19 to investigate, report, or prosecute those responsible for any of those actions.
+20 (b) Precise geolocation data collected and processed under this subsection (3) must not be
+21 retained for longer than 90 days except as required by law and must not be used for any other purpose.
+22 (c) A controller that collects a consumer's precise geolocation data on a continuous or recurring
+23 basis shall provide the consumer with a signal for the entire duration of the collection.
+24 (d) For the purposes of this subsection (3), "signal" means a persistent visual, audible, or other
+25 indicator provided through the device's user interface or operating system that informs the consumer in real
+26 time that the consumer's precise geolocation data is being collected.
+27
+28 NEW SECTION. Section 2. Sensitive locations -- geofencing. (1) A controller or processor may not
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 collect, process, retain, use, sell, license, disclose, or otherwise make available precise geolocation data for the
+2 purpose of identifying, inferring, tracking, or profiling a consumer's past or present visit to, presence at, or travel
+3 to or from a sensitive location.
+4 (2) A controller or processor may not establish, maintain, or use a geofence around a sensitive
+5 location for the purpose of:
+6 (a) identifying or tracking a consumer who visits, is present at, or travels to or from the sensitive
+7 location;
+8 (b) collecting precise geolocation data or other personal data concerning a consumer based on the
+9 consumer's presence at or proximity to the sensitive location;
+10 (c) inferring a consumer's health condition, treatment, religious beliefs, personal circumstances, or
+11 other sensitive characteristics; or
+12 (d) targeting a consumer with advertising, marketing, or other communications based on the
+13 consumer's presence at or proximity to the sensitive location.
+14 (3) The attorney general may adopt rules to implement the provisions of this section.
+15
+16 NEW SECTION. Section 3. Sale and acquisition of precise geolocation data -- prohibition --
+17 deletion of acquired data. (1) A person may not:
+18 (a) sell, trade, lease, or license a consumer's precise geolocation data to a third party or otherwise
+19 make the data available to a third party for monetary or other valuable considerations; or
+20 (b) purchase, trade for, lease, license, or otherwise acquire a consumer's precise geolocation data
+21 from a person other than the consumer for monetary or other valuable consideration if the person knows or
+22 reasonably should know that the data is associated with a consumer.
+23 (2) The prohibitions in subsection (1) apply regardless of whether:
+24 (a) the precise geolocation data was collected within or outside this state;
+25 (b) the person that provides or acquires the data is located within or outside this state; or
+26 (c) the data is obtained from a controller, a data broker, an application, a software development kit,
+27 or another source.
+28 (3) Subsection (1) does not apply to:
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (a) the collection of precise geolocation data by a controller directly from a consumer in
+2 compliance with [section 1];
+3 (b) the disclosure or transfer of precise geolocation data to a third party as an asset that is part of a
+4 merger, acquisition, bankruptcy, or other transaction in which the third party assumes control of all or part of the
+5 controller's assets, if the third party processes the data only in compliance with [sections 1 through 4] and for
+6 the purposes disclosed to the consumer at the time of collection; or
+7 (c) an activity described in [section 1(3)] or [section 4(3)].
+8 (4) A processor may process precise geolocation data on behalf of a controller only pursuant to a
+9 written contract and only if the processor:
+10 (a) processes the data solely for the specific purposes authorized by the controller;
+11 (b) does not sell, disclose, license, or otherwise make the data available to another person;
+12 (c) does not use the data for any independent purpose; and
+13 (d) deletes or returns the data on completion of the authorized processing or at the direction of the
+14 controller, unless retention is required by state or federal law.
+15 (5) A person may not retain, process, or use precise geolocation data acquired in violation of this
+16 section. A person that possesses the data shall delete it and any profiles, inferences, or other data derived from
+17 it that identify or are reasonably linkable to a consumer, unless retention is required by state or federal law.
+18 Data retained under this subsection may be used only to comply with the state or federal law that required the
+19 data to be retained.
+20 (6) (a) Within 90 days after [the effective date of this act], a person that possesses a consumer's
+21 precise geolocation data that the person acquired from a person other than the consumer for monetary or other
+22 valuable consideration shall delete the data and any profiles, inferences, or other data derived from it that
+23 identify or are reasonably linkable to a consumer.
+24 (b) Subsection (6)(a) does not apply to data acquired in a manner described in subsection (3)(b) or
+25 (3)(c) or to data the person is required to retain by state of federal law. Data retained under this subsection
+26 (6)(b) may be used only to comply with the state or federal law that required the data to be retained.
+27 (7) For the purposes of [sections 1 through 4], precise geolocation data is not de-identified data
+28 unless:
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (a) the data is aggregated to a geographic area containing at least 2,500 individuals;
+2 (b) all persistent device identifiers, advertising identifiers, and individual-level time-stamped
+3 movement records have been permanently removed; and
+4 (c) the aggregated data cannot reasonably be used to isolate, infer, or reconstruct the movements,
+5 routines, or specific location of an individual or household.
+6
+7 NEW SECTION. Section 4. Relationship to existing consumer data privacy law. (1)
+8 Notwithstanding 30-14-2808, 30-14-2812, or 30-14-2813, a controller, processor, or third party may not rely on
+9 a consumer's consent, authorization, or failure to exercise an opt-out right to:
+10 (a) collect or process precise geolocation data beyond what is permitted under [sections 1 through
+11 3];
+12 (b) sell, trade, lease, license, or otherwise disclose precise geolocation data in violation of
+13 [sections 1 through 3]; or
+14 (c) purchase, acquire, obtain, retain, or resell precise geolocation data in violation of [sections 1
+15 through 3].
+16 (2) A consumer's consent does not constitute a waiver of the protections provided under [sections
+17 1 through 3].
+18 (3) (a) Nothing in [sections 1 through 4] prohibits a person, controller, or processor from collecting,
+19 obtaining, receiving, processing, retaining, or disclosing precise geolocation data solely to:
+20 (i) respond to an emergency call, emergency communication, crash detection alert, or imminent
+21 threat to life or physical safety;
+22 (ii) enable an individual to locate, track, or recover the individual's own personal device, vehicle, or
+23 property;
+24 (iii) enable a parent or legal guardian to locate or track the parent's or legal guardian's minor child
+25 through a family safety or parental control service;
+26 (iv) share a consumer's precise geolocation data with a specific individual or entity that the
+27 consumer affirmatively selects through a feature designed for that purpose, if the consumer may stop the
+28 sharing at any time through a mechanism at least as easy to use as the mechanism used to begin it; or
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (v) comply with a search warrant, investigative subpoena, or court order, or take an action
+2 described in 30-14-2816.
+3 (b) Precise geolocation data collected, obtained, or processed under this subsection (3) may not
+4 be retained longer than strictly necessary to fulfill the exempt purpose or used, sold, licensed, or disclosed for
+5 any commercial, advertising, or profiling purpose.
+6 (c) Nothing in this subsection (3) authorizes a governmental entity to purchase precise geolocation
+7 data in violation of 46-5-603.
+8 (4) For the purposes of 30-14-2817, each consumer whose precise geolocation data is sold,
+9 acquired, retained, or processed in violation of [sections 1 through 4] constitutes a separate violation.
+10
+11 Section 5. Section 30-14-2802, MCA, is amended to read:
+12 "30-14-2802. Definitions. As used in this part, unless the context clearly indicates otherwise, the
+13 following definitions apply:
+14 (1) "Adult" means an individual who is 18 years of age or older.
+15 (2) "Affiliate" means a legal entity that shares common branding with another legal entity or
+16 controls, is controlled by, or is under common control with another legal entity.
+17 (3) "Authenticate" means to use reasonable methods to determine that a request to exercise any
+18 of the rights afforded under 30-14-2808(1)(a) through (1)(e) is being made by, or on behalf of, the consumer
+19 who is entitled to exercise these consumer rights with respect to the personal data at issue.
+20 (4) (a) "Biometric data" means data generated by automatic measurements of an individual's
+21 biological characteristics, such as a fingerprint, a voiceprint, eye retinas, irises, or other unique biological
+22 patterns or characteristics that are used to identify a specific individual.
+23 (b) The term does not include:
+24 (i) a digital or physical photograph;
+25 (ii) an audio or video recording; or
+26 (iii) any data generated from a digital or physical photograph or an audio or video recording, unless
+27 that data is generated to identify a specific individual.
+28 (5) "Child" means an individual under 13 years of age.
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (6) (a) "Consent" means a clear affirmative act signifying a consumer's freely given, specific,
+2 informed, and unambiguous agreement to allow the processing of personal data relating to the consumer. The
+3 term may include a written statement, a statement by electronic means, or any other unambiguous affirmative
+4 action.
+5 (b) The term does not include:
+6 (i) acceptance of a general or broad term of use or similar document that contains descriptions of
+7 personal data processing along with other unrelated information;
+8 (ii) hovering over, muting, pausing, or closing a given piece of content; or
+9 (iii) an agreement obtained using dark patterns.
+10 (7) (a) "Consumer" means an individual who is a resident of this state.
+11 (b) The term does not include an individual acting in a commercial or employment context or as an
+12 employee, owner, director, officer, or contractor of a company, partnership, sole proprietorship, nonprofit, or
+13 government agency whose communications or transactions with the controller occur solely within the context of
+14 that individual's role with the company, partnership, sole proprietorship, nonprofit, or government agency.
+15 (8) "Control" or "controlled" means:
+16 (a) ownership of or the power to vote more than 50% of the outstanding shares of any class of
+17 voting security of a company;
+18 (b) control in any manner over the election of a majority of the directors or of individuals exercising
+19 similar functions; or
+20 (c) the power to exercise controlling influence over the management of a company.
+21 (9) "Controller" means an individual who or legal entity that, alone or jointly with others, determines
+22 the purpose and means of processing personal data.
+23 (10) "Dark pattern" means a user interface designed or manipulated with the effect of substantially
+24 subverting or impairing user autonomy, decision-making, or choice.
+25 (11) "Decisions that produce legal or similarly significant effects concerning the consumer" means
+26 decisions made by the controller that result in the provision or denial by the controller of financial or lending
+27 services, housing, insurance, education enrollment or opportunity, criminal justice, employment opportunities,
+28 health care services, or access to necessities such as food and water.
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (12) "De-identified data" means data that cannot be used to reasonably infer information about or
+2 otherwise be linked to an identified or identifiable individual or a device linked to the individual if the controller
+3 that possesses the data:
+4 (a) takes reasonable measures to ensure that the data cannot be associated with an individual;
+5 (b) publicly commits to process the data in a de-identified fashion only and to not attempt to re-
+6 identify the data; and
+7 (c) contractually obligates any recipients of the data to satisfy the criteria set forth in subsections
+8 (12)(a) and (12)(b).
+9 (13) "Geofence" means a virtual geographic boundary established around a physical location
+10 through the use of precise geolocation data or other location-based technology to identify, track, and collect
+11 information about or target individuals within or near the geographic boundary.
+12 (13) (14) "Heightened risk of harm to minors" means processing the personal data of a minor in
+13 a manner that presents a reasonably foreseeable risk that could cause:
+14 (a) unfair or deceptive treatment of or an unlawful disparate impact on a minor;
+15 (b) financial, physical, or reputational injury to a minor;
+16 (c) unauthorized disclosure of the personal data of a minor as a result of a security breach as
+17 described in 30-14-1704; or
+18 (d) physical or other intrusion on the solitude or seclusion or the private affairs or concerns of a
+19 minor if the intrusion would be considered offensive to a reasonable person.
+20 (14) (15) "Identified or identifiable individual" means an individual who can be readily identified,
+21 directly or indirectly.
+22 (15) (16) "Institution of higher education" means any individual who or school, board,
+23 association, limited liability company, or corporation that is licensed or accredited to offer one or more programs
+24 of higher learning leading to one or more degrees.
+25 (16) (17) "Minor" means a consumer who is under 18 years of age.
+26 (17) (18) "Nonprofit organization" means any organization that is exempt from taxation under
+27 section 501(c)(3), 501(c)(4), 501(c)(6) or 501(c)(12) of the Internal Revenue Code of 1986 or any subsequent
+28 corresponding internal revenue code of the United States as amended from time to time.
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (18) (19) (a) "Online service, product, or feature" means a service, product, or feature that is
+2 provided online.
+3 (b) The term does not include:
+4 (i) a telecommunications service as defined in 47 U.S.C. 153(53), as amended;
+5 (ii) broadband internet access service as defined in 47 CFR 54.400(l), as amended; or
+6 (iii) the delivery or use of a physical product.
+7 (19) (20) (a) "Personal data" means any information that is linked or reasonably linkable to an
+8 identified or identifiable individual.
+9 (b) The term does not include de-identified data or publicly available information.
+10 (20) (21) (a) "Precise geolocation data" means information derived from technology, including
+11 but not limited to global positioning system level latitude and longitude coordinates or other mechanisms, that
+12 directly identifies the specific location of an individual with precision and accuracy within a radius of 1,750 feet.
+13 (b) The term does not include the content of communications or any data generated by or
+14 connected to advanced utility metering infrastructure systems or equipment for use by a utility.
+15 (21) (22) "Process" or "processing" means any operation or set of operations performed,
+16 whether by manual or automated means, on personal data or on sets of personal data, such as the collection,
+17 use, storage, disclosure, analysis, deletion, or modification of personal data.
+18 (22) (23) "Processor" means an individual who or legal entity that processes personal data on
+19 behalf of a controller.
+20 (23) (24) "Profiling" means any form of automated processing performed on personal data to
+21 evaluate, analyze, or predict personal aspects related to an identified or identifiable individual's economic
+22 situation, health, personal preferences, interests, reliability, behavior, location, or movements.
+23 (24) (25) "Protected health information" has the same meaning as provided in the privacy
+24 regulations of the federal Health Insurance Portability and Accountability Act of 1996.
+25 (25) (26) "Pseudonymous data" means personal data that cannot be attributed to a specific
+26 individual without the use of additional information, provided the additional information is kept separately and is
+27 subject to appropriate technical and organizational measures to ensure that the personal data is not attributed
+28 to an identified or identifiable individual.
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (26) (27) "Publicly available information" means information that:
+2 (a) is lawfully made available through federal, state, or municipal government records or widely
+3 distributed media; or
+4 (b) a controller has a reasonable basis to believe a consumer has lawfully made available to the
+5 public.
+6 (27) (28) (a) "Sale of personal data" means the exchange of personal data for monetary or other
+7 valuable consideration by the controller to a third party.
+8 (b) The term does not include:
+9 (i) the disclosure of personal data to a processor that processes the personal data on behalf of
+10 the controller;
+11 (ii) the disclosure of personal data to a third party for the purposes of providing a product or
+12 service requested by the consumer;
+13 (iii) the disclosure or transfer of personal data to an affiliate of the controller;
+14 (iv) the disclosure of personal data in which the consumer directs the controller to disclose the
+15 personal data or intentionally uses the controller to interact with a third party;
+16 (v) the disclosure of personal data that the consumer:
+17 (A) intentionally made available to the public via a channel of mass media; and
+18 (B) did not restrict to a specific audience; or
+19 (vi) the disclosure or transfer of personal data to a third party as an asset that is part of a merger,
+20 acquisition, bankruptcy, or other transaction, or a proposed merger, acquisition, bankruptcy, or other
+21 transaction in which the third party assumes control of all or part of the controller's assets.
+22 (28) (29) "Sensitive data" means personal data that includes:
+23 (a) data revealing racial or ethnic origin, religious beliefs, a mental or physical health condition or
+24 diagnosis, information about a person's sex life, sexual orientation, or citizenship or immigration status;
+25 (b) the processing of genetic or biometric data for the purpose of uniquely identifying an individual;
+26 (c) personal data collected from a known child; or
+27 (d) precise geolocation data.
+28 (30) "Sensitive location" means a physical location that provides or is associated with:
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (a) health care services, including reproductive health care, mental health care, or substance use
+2 disorder treatment;
+3 (b) domestic violence, sexual assault, or human trafficking services or shelters;
+4 (c) religious worship, instruction, or other religious activities; or
+5 (d) any other location designated by rule of the attorney general where the collection or use of
+6 precise geolocation data presents a heightened risk to a consumer's privacy, safety, or civil rights.
+7 (31) "Strictly necessary" means a specific product or service requested by the consumer that cannot
+8 reasonably be provided or maintained without the precise geolocation data at the level of precision, frequency,
+9 and duration collected or processed.
+10 (29) (32) (a) "Targeted advertising" means displaying advertisements to a consumer in which the
+11 advertisement is selected based on personal data obtained or inferred from that consumer's activities over time
+12 and across nonaffiliated internet websites or online applications to predict the consumer's preferences or
+13 interests.
+14 (b) The term does not include:
+15 (i) advertisements based on activities within a controller's own internet websites or online
+16 applications;
+17 (ii) advertisements based on the context of a consumer's current search query or visit to an
+18 internet website or online application;
+19 (iii) advertisements directed to a consumer in response to the consumer's request for information
+20 or feedback; or
+21 (iv) processing personal data solely to measure or report advertising frequency, performance, or
+22 reach.
+23 (30) (33) "Third party" means an individual or legal entity, such as a public authority, agency, or
+24 body, other than the consumer, controller, or processor or an affiliate of the controller or processor.
+25 (31) (34) "Trade secret" has the same meaning as provided in 30-14-402."
+26
+27 Section 6. Section 30-14-2803, MCA, is amended to read:
+28 "30-14-2803. Applicability. (1) The provisions of this part, excluding 30-14-2811, 30-14-2818, and
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 30-14-2819, apply to persons that conduct business in this state or persons that produce products or services
+2 that are targeted to residents of this state and:
+3 (a) control or process the personal data of not less than 25,000 consumers, excluding personal
+4 data controlled or processed solely for the purpose of completing a payment transaction; or
+5 (b) control or process the personal data of not less than 15,000 consumers and derive more than
+6 25% of gross revenue from the sale of personal data.
+7 (2) Sections 30-14-2811, 30-14-2818, and 30-14-2819, and [sections 1 through 4] apply to
+8 persons that conduct business in this state or deliver commercial products or services that are intentionally
+9 targeted to residents of this state or that sell, purchase, or otherwise acquire the precise geolocation data of a
+10 consumer."
+11
+12 Section 7. Section 30-14-2812, MCA, is amended to read:
+13 "30-14-2812. Data processing by controller -- limitations. (1) A controller shall:
+14 (a) limit the collection of personal data to what is adequate, relevant, and reasonably necessary in
+15 relation to the purposes for which the personal data is processed, as disclosed to the consumer;
+16 (b) establish, implement, and maintain reasonable administrative, technical, and physical data
+17 security practices to protect the confidentiality, integrity, and accessibility of personal data appropriate to the
+18 volume and nature of the personal data at issue; and
+19 (c) provide an effective mechanism for a consumer to revoke the consumer's consent under this
+20 section that is at least as easy as the mechanism by which the consumer provided the consumer's consent and,
+21 on revocation of the consent, cease to process the personal data as soon as practicable, but not later than 45
+22 days after the receipt of the request.
+23 (2) A controller may not:
+24 (a) except as otherwise provided in this part, process personal data for purposes that are not
+25 reasonably necessary to or compatible with the disclosed purposes for which the personal data is processed as
+26 disclosed to the consumer unless the controller obtains the consumer's consent;
+27 (b) process sensitive data other than precise geolocation data that is governed by [sections 1
+28 through 4] concerning a consumer without obtaining the consumer's consent or, in the case of the processing of
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 sensitive data concerning a known child, without processing the sensitive data in accordance with the
+2 Children's Online Privacy Protection Act of 1998, 15 U.S.C. 6501, et seq.;
+3 (c) process personal data in violation of the laws of this state and federal laws that prohibit
+4 unlawful discrimination against consumers;
+5 (d) process the personal data of a consumer for the purposes of targeted advertising or sell the
+6 consumer's personal data without the consumer's consent under circumstances in which a controller has actual
+7 knowledge or willfully disregards that the consumer is at least 13 years of age but younger than 16 years of
+8 age; or
+9 (e) discriminate against a consumer for exercising any of the consumer rights contained in this
+10 part, including denying goods or services, charging different prices or rates for goods or services, or providing a
+11 different level of quality of goods or services to the consumer; or
+12 (f) collect, process, sell, or disclose precise geolocation data except as provided in [sections 1
+13 through 4].
+14 (3) Nothing in subsection (1) or (2) may be construed to require a controller to provide a product or
+15 service that requires the personal data of a consumer that the controller does not collect or maintain or prohibit
+16 a controller from offering a different price, rate, level, quality, or selection of goods or services to a consumer,
+17 including offering goods or services for no fee, if the consumer has exercised their the right to opt out pursuant
+18 to this part or the offering is in connection with a consumer's voluntary participation in a bona fide loyalty,
+19 rewards, premium features, discounts, or club card program.
+20 (4) If a controller sells personal data to third parties or processes personal data for targeted
+21 advertising, the controller shall clearly and conspicuously disclose the processing in its privacy notice and
+22 provide access to a clear and conspicuous method outside the privacy notice for a consumer to opt out of the
+23 sale or processing. This method may include but is not limited to an internet hyperlink clearly labeled "your opt-
+24 out rights" or "your privacy rights" that directly effectuates the opt-out request or takes consumers to a web
+25 page where the consumer can make the opt-out request.
+26 (5) A controller shall provide consumers with a reasonably accessible, clear, and meaningful
+27 privacy notice that includes:
+28 (a) the categories of personal data processed by the controller;
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 (b) the purpose for processing personal data;
+2 (c) the categories of personal data that the controller sells to or shares with third parties, if any;
+3 (d) the categories of third parties, if any, with which the controller sells or shares personal data;
+4 and
+5 (e) an active e-mail address or other mechanism that the consumer may use to contact the
+6 controller;
+7 (f) an explanation of the rights provided by 30-14-2808(1) and how consumers may exercise their
+8 consumer rights, including how a consumer may appeal a controller's decision regarding the consumer's
+9 request; and
+10 (g) the date the privacy notice was last updated.
+11 (6) The privacy notice must be made available to the public in each language in which the
+12 controller provides a product or service that is subject to the privacy notice or carries out activities related to the
+13 product or service.
+14 (7) The controller shall provide the privacy notice in a manner that is reasonably accessible to and
+15 usable by individuals with disabilities.
+16 (8) Whenever a controller makes a material change to the controller's privacy notice or practices,
+17 the controller shall notify consumers affected by the material change with respect to any prospectively collected
+18 personal data and provide a reasonable opportunity for consumers to withdraw consent to any further materially
+19 different collection, processing, or transfer of previously collected personal data under the changed policy. The
+20 controller shall take all reasonable electronic measures to provide notification regarding material changes to
+21 affected consumers, taking into account available technology and the nature of the relationship.
+22 (9) A controller is not required to provide a separate Montana-specific privacy notice or section of a
+23 privacy notice if the controller's general privacy notice contains all of the information required by this section.
+24 (10) The privacy notice must be posted online through a conspicuous hyperlink using the word
+25 "privacy" on the controller's website homepage or on a mobile device's application store page or download
+26 page. A controller that maintains an application on a mobile device or other device shall also include a hyperlink
+27 to the privacy notice in the application's settings menu or in a similarly conspicuous and accessible location. A
+28 controller that does not operate a website shall make the privacy notice conspicuously available to consumers
+- 14 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0243.1
+1 through a medium regularly used by the controller to interact with consumers, including but not limited to mail.
+2 (11) (a) A controller shall establish and describe in a privacy notice one or more secure and reliable
+3 means for consumers to submit a request to exercise their consumer rights pursuant to this part considering the
+4 ways in which consumers normally interact with the controller, the need for secure and reliable communication
+5 of consumer requests, and the ability of the controller to verify the identity of the consumer making the request.
+6 (b) A controller may not require a consumer to create a new account to exercise consumer rights
+7 but may require a consumer to use an existing account."
+8
+9 NEW SECTION. Section 8. Codification instruction. [Sections 1 through 4] are intended to be
+10 codified as an integral part of Title 30, chapter 14, part 28, and the provisions of Title 30, chapter 14, part 28,
+11 apply to [sections 1 through 4].
+12
+13 NEW SECTION. Section 9. Severability. If a part of [this act] is invalid, all valid parts that are
+14 severable from the invalid part remain in effect. If a part of [this act] is invalid in one or more of its applications,
+15 the part remains in effect in all valid applications that are severable from the invalid applications.
+16 - END -
+- 15 - Authorized Print Version – ****

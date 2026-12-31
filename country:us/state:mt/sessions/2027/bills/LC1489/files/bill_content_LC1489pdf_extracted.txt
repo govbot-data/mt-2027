@@ -1,0 +1,332 @@
+Title: 
+Official Title: 
+Source: versions - LC1489.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1489.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING ANATOMICAL GIFT LAWS;
+5 AUTHORIZING AN INDIVIDUAL TO REGISTER AN EXPRESS REFUSAL TO MAKE AN ANATOMICAL GIFT
+6 THROUGH THE DRIVER'S LICENSE PROCESS; ESTABLISHING THAT AN EXPRESS REFUSAL
+7 REGISTERED THROUGH THE DRIVER'S LICENSE PROCESS HAS LEGAL EFFECT UNDER THE
+8 UNIFORM ANATOMICAL GIFT ACT; AND AMENDING SECTIONS 61-5-301, 72-17-102, 72-17-201, AND 72-
+9 17-213, MCA.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 NEW SECTION. Section 1. Driver's license anatomical gift refusal. (1) An individual may
+14 affirmatively elect not to make an anatomical gift at the same time that the individual applies for, renews, or
+15 updates a driver's license or identification card issued under Title 61. An individual who affirmatively elects not
+16 to make an anatomical gift is considered to have made a refusal to make an anatomical gift under this chapter.
+17 (2) A refusal made by an individual pursuant to subsection (1):
+18 (a) constitutes an express refusal to make an anatomical gift of the individual's body or body parts
+19 after the death of the individual; and
+20 (b) remains effective unless revoked by the individual as provided in this chapter.
+21 (3) A refusal made by an individual pursuant to subsection (1) may not be revoked or amended
+22 after the death of the individual.
+23
+24 Section 2. Section 61-5-301, MCA, is amended to read:
+25 "61-5-301. Indication on driver's license or identification card of intent or refusal to make
+26 anatomical gift or of living will declaration. (1) An application furnished by the department for the issuance
+27 or renewal of a driver's license under this chapter or for the issuance of an identification card under Title 61,
+28 chapter 12, part 5, must include spaces for indicating when the licensee has:
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 (a) executed a document under 72-17-201 of intent to make a gift of all or part of the driver's
+2 licensee's body under the Uniform Anatomical Gift Act;
+3 (b) executed a document under 72-17-201 or [section 1] of refusal to make a gift of all or part of
+4 the licensee's body under the Anatomical Gift Act; or
+5 (b) (c) executed a declaration under 50-9-103 relating to the use of life-sustaining treatment.
+6 (2) The department shall provide each applicant, when applying for or renewing a driver's license
+7 or when applying for an identification card, printed information calling the applicant's attention to the provisions
+8 of this section. Each applicant must be asked orally if the applicant wishes to make an anatomical gift, if the
+9 applicant refuses to make an anatomical gift, and if the applicant has executed the declaration under 50-9-103
+10 relating to the use of life-sustaining treatment.
+11 (3) Each applicant must be given an opportunity to indicate in the spaces provided under
+12 subsection (1) the applicant's intent to make an anatomical gift, the applicant's refusal to make an anatomical
+13 gift, or that the applicant has executed the declaration under 50-9-103 relating to the use of life-sustaining
+14 treatment.
+15 (4) The department shall issue to each applicant who indicates an intent to make an anatomical
+16 gift a statement that, when signed by the licensee in the manner prescribed in 72-17-201, constitutes a
+17 document of anatomical gift. If an applicant signs a statement under this subsection, a symbol indicating that
+18 the donor has made an anatomical gift must be imprinted on the face of the donor's driver's license or
+19 identification card.
+20 (5) The department shall issue to each applicant who affirmatively elects not to make an
+21 anatomical gift a statement that constitutes an express refusal to make an anatomical gift under 72-17-201 and
+22 [section 1].
+23 (5) (6) The department shall electronically transfer the information of all persons who volunteer, upon
+24 application for a driver's license or an identification card, to donate organs or tissue to the organ and tissue
+25 donation registry created in 72-17-105 and 72-17-106 and any subsequent changes to the applicant's donor
+26 status."
+27
+28 Section 3. Section 72-17-102, MCA, is amended to read:
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 "72-17-102. Definitions. As used in this chapter, the following definitions apply:
+2 (1) "Adult" means an individual who is at least 18 years of age.
+3 (2) "Agent" means an individual:
+4 (a) authorized to make health care decisions on the principal's behalf by a power of attorney for
+5 health care; or
+6 (b) expressly authorized to make an anatomical gift on the principal's behalf by any other record
+7 signed by the principal.
+8 (3) "Anatomical gift" means a donation of all or part of a human body to take effect upon or after
+9 death for the purposes of transplantation, therapy, research, or education.
+10 (4) "Decedent" means a deceased individual whose body or part is or may be the source of an
+11 anatomical gift and includes a stillborn infant or fetus.
+12 (5) "Department" means the department of public health and human services provided for in 2-15-
+13 2201.
+14 (6) (a) "Disinterested witness" means a witness other than:
+15 (i) the spouse, child, parent, sibling, grandchild, grandparent, or guardian of the individual who
+16 makes, amends, revokes, or refuses to make an anatomical gift; or
+17 (ii) another adult who exhibited special care and concern for the individual.
+18 (b) The term does not include a person to which an anatomical gift could pass under 72-17-202.
+19 (7) "Document of gift" means any of the following methods used to make an anatomical gift:
+20 (a) a card;
+21 (b) a statement attached to or imprinted on a driver's license, identification card, or donor registry;
+22 (c) a will or other writing; or
+23 (d) a witnessed oral statement.
+24 (8) "Donor" means an individual whose body or part is the subject of an anatomical gift.
+25 (9) "Donor registry" means a database that contains records of anatomical gifts and amendments
+26 to or revocations of anatomical gifts.
+27 (10) "Driver's license" means a license or permit issued by any state or federal authority to operate
+28 a vehicle, whether or not conditions are attached to the license or permit.
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 (11) "Enucleator" means an individual who is certified pursuant to 72-17-311 to remove or process
+2 eyes or parts of eyes.
+3 (12) "Eye bank" means a person that is licensed, accredited, or regulated under federal or state law
+4 to engage in the recovery, screening, testing, processing, storage, or distribution of human eyes or portions of
+5 human eyes.
+6 (13) (a) "Guardian" means a person appointed by a court to make decisions regarding the support,
+7 care, education, health, and welfare of an individual.
+8 (b) The term does not include a guardian ad litem.
+9 (14) "Hospital" means a facility licensed, accredited, or approved under the laws of any state or a
+10 facility operated as a hospital by the United States government, a state, or a subdivision of a state.
+11 (15) (a) "Human fetal tissue" means tissue or cells obtained from a dead human embryo or fetus
+12 after a spontaneous or induced abortion or after a stillbirth.
+13 (b) The term does not include established human fetal cell lines.
+14 (16) "Identification card" means an identification card issued by the department of justice.
+15 (17) "Know" means to have actual knowledge.
+16 (18) "Minor" means an individual who is under 18 years of age.
+17 (19) "Ophthalmologist" means a licensed physician or surgeon who specializes in the treatment or
+18 correction of diseases of the eye.
+19 (20) "Organ procurement organization" means a person designated by the secretary of the United
+20 States department of health and human services as an organ procurement organization.
+21 (21) "Parent" means a parent whose parental rights have not been terminated.
+22 (22) (a) "Part" means an organ, tissue, eye, bone, artery, blood, fluid, or other portion of a human
+23 body. The term includes human fetal tissue.
+24 (b) The term does not include the whole body.
+25 (23) "Person" means an individual, corporation, government, governmental subdivision or agency,
+26 business trust, estate, trust, partnership, joint venture, association, limited liability company, public corporation,
+27 instrumentality, or any other legal or commercial entity.
+28 (24) "Physician" or "surgeon" means an individual licensed or otherwise authorized to practice
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 medicine and surgery or osteopathy and surgery under the laws of any state.
+2 (25) "Procurement organization" means an eye bank, organ procurement organization, or tissue
+3 bank.
+4 (26) (a) "Prospective donor" means an individual who is dead or near death and has been
+5 determined by a procurement organization to have a part that could be medically suitable for transplantation,
+6 therapy, research, or education.
+7 (b) The term does not include an individual who has made a refusal of an anatomical gift.
+8 (27) "Reasonably available" means able to be contacted by a procurement organization without
+9 undue effort and willing and able to act in a timely manner consistent with existing medical criteria necessary for
+10 the making of an anatomical gift.
+11 (28) "Recipient" means an individual into whose body a decedent's part has been or is intended to
+12 be transplanted.
+13 (29) "Record" means information that is inscribed on a tangible medium or that is stored in an
+14 electronic or other medium and is retrievable in perceivable form.
+15 (30) "Refusal" means a record created under 72-17-201 or pursuant to [section 1] that expressly
+16 states an intent to bar other persons from making an anatomical gift of an individual's body or part.
+17 (31) "Sign" means, with the present intent to authenticate or adopt a record:
+18 (a) to execute or adopt a tangible symbol; or
+19 (b) to attach to or logically associate with the record an electronic symbol, sound, or process.
+20 (32) "State" means a state, territory, or possession of the United States, the District of Columbia,
+21 Puerto Rico, the United States Virgin Islands, or any territory or insular possession subject to the jurisdiction of
+22 the United States.
+23 (33) "Technician" means an individual who is certified by the state board of medical examiners to
+24 remove or process a part.
+25 (34) "Tissue" means a portion of the human body other than an organ, an eye, or blood unless the
+26 blood is donated for the purpose of research or education.
+27 (35) "Tissue bank" means a person that is licensed, accredited, or regulated under federal or state
+28 law to engage in the recovery, screening, testing, processing, storage, or distribution of tissue.
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 (36) "Transplant hospital" means a hospital that furnishes organ transplants and other medical and
+2 surgical specialty services required for the care of transplant patients."
+3
+4 Section 4. Section 72-17-201, MCA, is amended to read:
+5 "72-17-201. Making, amending, revoking, and refusing to make anatomical gifts by individual.
+6 (1) An anatomical gift of a donor's body or part may be made during the life of the donor for the purpose of
+7 transplantation, therapy, research, or education in the manner provided in this section by:
+8 (a) the donor if the donor is an adult or if the donor is a minor and is:
+9 (i) emancipated; or
+10 (ii) authorized under state law to apply for a driver's license because the donor is at least 15 years
+11 of age;
+12 (b) an agent of the donor unless the power of attorney for health care or other record prohibits the
+13 agent from making an anatomical gift;
+14 (c) a parent of the donor if the donor is an unemancipated minor; or
+15 (d) the donor's guardian.
+16 (2) A donor may make an anatomical gift:
+17 (a) by authorizing a statement or symbol indicating that the donor has made an anatomical gift to
+18 be imprinted on the donor's driver's license or identification card;
+19 (b) by a statement contained in a will;
+20 (c) during a terminal illness or injury of the donor, by any form of communication addressed to at
+21 least two adults, at least one of whom is a disinterested witness; or
+22 (d) as provided in subsection (3).
+23 (3) A donor or other person authorized to make an anatomical gift under subsection (1) may make
+24 a gift by a donor card or other record signed by the donor or other person making the gift or by authorizing that
+25 a statement or symbol indicating that the donor has made an anatomical gift be included on a donor registry. If
+26 the donor or other person is physically unable to sign the record, the record may be signed by another
+27 individual at the direction of the donor or the other person and must:
+28 (a) be witnessed by at least two adults, at least one of whom is a disinterested witness, who have
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 signed at the request of the donor or other person; and
+2 (b) state that it has been signed and witnessed as provided in subsection (3)(a).
+3 (4) Revocation, suspension, expiration, or cancellation of a driver's license or identification card
+4 issued to a donor an individual does not invalidate the anatomical gift individual's election pursuant to [section
+5 1] or subsection (2)(a) of this section.
+6 (5) A document of gift may designate a particular physician or surgeon to carry out the appropriate
+7 procedures. In the absence of a designation or if the designee is not available, the donee or other person
+8 authorized to accept the anatomical gift may employ or authorize any physician, surgeon, technician, or
+9 enucleator to carry out the appropriate procedures.
+10 (6) An anatomical gift by will takes effect upon the donor's death, whether or not the will is
+11 probated. If, after the donor's death, the will is declared invalid for testamentary purposes, the validity of the
+12 anatomical gift is unaffected. An anatomical gift made in accordance with this section is sufficient legal authority
+13 for procurement without additional authority from the donor or the donor's family or estate.
+14 (7) Except as provided in subsection (17) and subject to subsection (14), a donor or other person
+15 authorized to make an anatomical gift under subsection (1) may amend or revoke an anatomical gift only by:
+16 (a) a record signed by:
+17 (i) the donor or the other person; or
+18 (ii) subject to subsection (8), another individual acting at the direction of the donor or the other
+19 person if the donor or other person is physically unable to sign;
+20 (b) any form of communication during a terminal illness or injury addressed to at least two adults,
+21 one of whom is a disinterested witness;
+22 (c) the delivery of a signed statement to a specified donee to whom a document of gift had been
+23 delivered;
+24 (d) a later-executed document of gift that amends or revokes a previous anatomical gift or portion
+25 of an anatomical gift, either expressly or by inconsistency; or
+26 (e) destroying or canceling the document of gift or portion of the document of gift used to make the
+27 anatomical gift with the intent to revoke the anatomical gift.
+28 (8) A record signed pursuant to subsection (7)(a)(ii) must:
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 (a) be witnessed by at least two adults, at least one of whom is a disinterested witness, who have
+2 signed at the request of the donor or the other person; and
+3 (b) state that it has been signed and witnessed as provided in subsection (8)(a).
+4 (9) A donor shall notify the federally designated organ procurement organization of the destruction,
+5 cancellation, or mutilation of the document for the purpose of removing the person's name from the organ and
+6 tissue donation registry created in 72-17-105 and 72-17-106.
+7 (10) The donor of an anatomical gift made by will may amend or revoke the anatomical gift in the
+8 manner provided for amendment or revocation of wills or as provided in subsection (7).
+9 (11) (a) An individual may refuse to make an anatomical gift of the individual's body or part by:
+10 (i) a writing signed in the same manner as a document of gift;
+11 (ii) a statement attached to or imprinted on a donor's driver's license or identification card;
+12 (iii) a statement pursuant to [section 1];
+13 (iii) (iv) the individual's will, whether or not the will is admitted to probate or invalidated after the
+14 individual's death; or
+15 (iv) (v) any other writing used to identify the individual as refusing to make an anatomical gift.
+16 (b) During a terminal illness or injury, the refusal may be an oral statement or other form of
+17 communication addressed to at least two adults, at least one of whom is a disinterested witness.
+18 (12) An individual who has made a refusal may amend or revoke a refusal:
+19 (a) in the manner provided in subsection (11) for making a refusal;
+20 (b) by subsequently making an anatomical gift pursuant to subsection (2) or (3) that is inconsistent
+21 with the refusal; or
+22 (c) by destroying or canceling the record evidencing the refusal or the portion of the record used to
+23 make the refusal with the intent to revoke the refusal.
+24 (13) Except as otherwise provided in subsection (17) and subject to subsection (15), in the absence
+25 of an express, contrary indication by the donor, a person other than the donor is barred from making,
+26 amending, or revoking an anatomical gift of a donor's body or part if the donor made an anatomical gift of the
+27 donor's body or part under subsection (2) or (3) or an amendment to an anatomical gift under subsection (7).
+28 The donor's family or health care provider may not refuse to honor the anatomical gift or thwart the procurement
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 of the donation.
+2 (14) Except as otherwise provided in subsection (18), in the absence of an express, contrary
+3 indication by the individual set forth in the refusal, an individual's unrevoked refusal to make an anatomical gift
+4 of the individual's body or a part bars all other persons from making an anatomical gift of the individual's body
+5 or a part.
+6 (15) In the absence of an express, contrary indication by the donor or other person authorized
+7 under this section to make an anatomical gift, an anatomical gift of a part for one or more of the purposes set
+8 forth in subsection (1) is neither a refusal to give other parts nor a limitation on an anatomical gift under 72-17-
+9 214 or on a removal or release of other parts under 72-17-215.
+10 (16) In the absence of contrary indications by the donor, a donor's revocation or amendment of an
+11 anatomical gift of the donor's body or part is not a refusal to make another anatomical gift and does not bar
+12 another person specified in 72-17-214 or this section from making an anatomical gift of the donor's body or part.
+13 If the donor intends a revocation to be a refusal to make an anatomical gift, the donor shall make the refusal
+14 pursuant to subsection (11).
+15 (17) If a donor who is an unemancipated minor dies, a parent of the donor who is reasonably
+16 available may revoke or amend an anatomical gift of the donor's body or part.
+17 (18) If an unemancipated minor who signed a refusal dies, a parent of the minor who is reasonably
+18 available may revoke the minor's refusal."
+19
+20 Section 5. Section 72-17-213, MCA, is amended to read:
+21 "72-17-213. Routine inquiry and required request -- search and notification. (1) At or near the
+22 time of death of a hospitalized patient, the hospital administrator or a representative designated by the
+23 administrator shall notify the appropriate procurement organization and, if the reason for death falls under 46-4-
+24 122, the coroner with jurisdiction of the imminent or actual death of the patient and, in collaboration with the
+25 procurement organization, shall ensure that a trained designated requester is readily available to discuss
+26 donation opportunities with a person authorized under 72-17-214 to make an anatomical gift. The person
+27 designated must be a representative of a procurement organization or a person who has had training provided
+28 by or approved by a procurement organization.
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 (2) When a hospital refers an individual at or near death to a procurement organization, the
+2 organization:
+3 (a) shall make a reasonable search of the records of the department of justice and any donor
+4 registry that it knows exists for the geographical area in which the individual resides to ascertain whether the
+5 individual has made an anatomical gift or has made a refusal pursuant to 72-17-201 or [section 1];
+6 (b) must be allowed reasonable access to information in the records of the department of justice to
+7 ascertain whether an individual at or near death is a donor; and
+8 (c) may conduct any reasonable examination necessary to ensure the medical suitability of a part
+9 that is or could be the subject of an anatomical gift for transplantation, therapy, research, or education from a
+10 donor or a prospective donor. During the examination period, measures necessary to ensure the medical
+11 suitability of the part may not be withdrawn unless the hospital or procurement organization knows that the
+12 individual expressed a contrary intent.
+13 (3) A hospital, as soon as practical after the arrival of an individual reasonably believed to be dead
+14 or near death, shall make a reasonable search of the individual for a document of gift or other information
+15 identifying the bearer as a donor or as an individual who has refused to make an anatomical gift if there is not
+16 immediately available any other source of that information.
+17 (4) If a document of gift or evidence of refusal to make an anatomical gift is located by the search
+18 required by subsection (3) and the individual or body to whom it relates is taken to a hospital, the hospital must
+19 be notified of the contents and the document or other evidence must be sent to the hospital.
+20 (5) If, at or near the time of death of a patient, a hospital knows that an anatomical gift has been
+21 made pursuant to 72-17-214(1) or a release and removal of a part has been permitted pursuant to 72-17-215 or
+22 that a patient or an individual identified as in transit to the hospital is a donor, the hospital shall notify the donee
+23 if one is named and known to the hospital; if not, it shall notify an appropriate procurement organization. The
+24 hospital shall cooperate in the implementation of the anatomical gift or release and removal of a part.
+25 (6) A person who fails to discharge the duties imposed by this section is not subject to criminal or
+26 civil liability but may be subject to appropriate administrative sanctions.
+27 (7) Upon the death of a minor who was a donor or had signed a refusal, unless a procurement
+28 organization knows the minor is emancipated, the procurement organization shall conduct a reasonable search
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1489.1
+1 for the parents of the minor and provide the parents with an opportunity to revoke or amend the anatomical gift
+2 or revoke the refusal.
+3 (8) Upon referral by a hospital under subsection (2), a procurement organization shall make a
+4 reasonable search for any person listed in 72-17-214 having priority to make an anatomical gift on behalf of a
+5 prospective donor. If a procurement organization receives information that an anatomical gift to any other
+6 person was made, amended, or revoked, it shall promptly advise the other person of all relevant information."
+7
+8 NEW SECTION. Section 6. Codification instruction. [Section 1] is intended to be codified as an
+9 integral part of Title 72, chapter 17, part 2, and the provisions of Title 72, chapter 17, part 2, apply to [section 1].
+10 - END -
+- 11 - Authorized Print Version – ****
