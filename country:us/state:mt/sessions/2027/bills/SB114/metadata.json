@@ -183,7 +183,8 @@
   },
   "_processing": {
     "logs_latest_update": "2026-12-31T14:26:14Z",
-    "text_extraction_latest_update": "2026-12-17T13:10:59.704089Z",
-    "text_extraction_from_logs_update": "2026-12-17T13:09:32Z"
+    "text_extraction_latest_update": "2026-12-31T14:28:35.465980Z",
+    "text_extraction_from_logs_update": "2026-12-31T14:26:14Z",
+    "text_extraction_from_content_update": ""
   }
 }
