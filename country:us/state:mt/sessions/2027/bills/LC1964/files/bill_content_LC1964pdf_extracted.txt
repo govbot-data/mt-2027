@@ -1,0 +1,99 @@
+Title: 
+Official Title: 
+Source: versions - LC1964.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1964.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING THE USE OF ALTERNATIVE DELIVERY
+5 CONTRACTS; LIMITING THE USE OF ALTERNATIVE DELIVERY CONTRACTS TO CONTRACTS LESS
+6 THAN $150,000; PROHIBITING THE BOARD OF INVESTMENTS FROM ENTERING INTO ALTERNATIVE
+7 DELIVERY CONTRACTS; AND AMENDING SECTION 18-2-502, MCA.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 18-2-502, MCA, is amended to read:
+12 "18-2-502. (Temporary) Alternative project delivery contract -- authority -- criteria. (1) Subject to
+13 the provisions of this part, and except as provided in subsection (5), a state agency or a governing body may
+14 use an alternative project delivery contract only if the contract amount is less than $150,000. A state agency or
+15 governing body that uses an alternative project delivery contract shall:
+16 (a) demonstrate that the state agency or the governing body has or will have knowledgeable staff
+17 or consultants who have the capacity to manage an alternative project delivery contract;
+18 (b) clearly describe the manner in which:
+19 (i) the alternative project delivery contract award process will be conducted; and
+20 (ii) subcontractors and suppliers will be selected.
+21 (2) Prior to awarding an alternative project delivery contract, the state agency or the governing
+22 body shall determine that the proposal meets at least two of the sets of criteria described in subsections (2)(a)
+23 through (2)(c) and the provisions of subsection (3). To make the determination, the state agency or the
+24 governing body shall make a detailed written finding that:
+25 (a) the project has significant schedule ramifications and using the alternative project delivery
+26 contract is necessary to meet critical deadlines by shortening the duration of construction. Factors that the state
+27 agency or the governing body may consider in making its findings include, but are not limited to:
+28 (i) operational and financial data that show significant savings or increased opportunities for
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1964.1
+1 generating revenue as a result of early project completion;
+2 (ii) demonstrable public benefits that result from less time for construction; or
+3 (iii) less or a shorter duration of disruption to the public facility.
+4 (b) by using an alternative project delivery contract, the design process will contribute to significant
+5 cost savings. Significant cost savings that may justify an alternative project delivery contract may derive from
+6 but are not limited to value engineering, building systems analysis, life cycle analysis, and construction
+7 planning.
+8 (c) the project presents significant technical complexities that necessitate the use of an alternative
+9 delivery project contract.
+10 (3) The state agency or the governing body shall make a detailed written finding that using an
+11 alternative project delivery contract will not:
+12 (a) encourage favoritism or bias in awarding the contract; or
+13 (b) substantially diminish competition for the contract.
+14 (4) In addition to meeting the criteria set forth in subsections (1) through (3), a state agency or
+15 governing body that utilizes a comprehensive agreement must, for each project:
+16 (a) demonstrate a public purpose; and
+17 (b) demonstrate that the innovative financing delivery favors the innovative financing contract
+18 method over other available procurement and alternative project delivery methods.
+19 (5) The board of investments may not enter into an alternative project delivery contract on or after
+20 [the effective date of this act]. (Terminates July 1, 2033--sec. 6, Ch. 418, L. 2023.)
+21 18-2-502. (Effective July 2, 2033) Alternative project delivery contract -- authority -- criteria. (1)
+22 Subject to the provisions of this part, and except as provided in subsection (4), a state agency or a governing
+23 body may use an alternative project delivery contract only if the contract amount is less than $150,000. A state
+24 agency or governing body that uses an alternative project delivery contract shall:
+25 (a) demonstrate that the state agency or the governing body has or will have knowledgeable staff
+26 or consultants who have the capacity to manage an alternative project delivery contract;
+27 (b) clearly describe the manner in which:
+28 (i) the alternative project delivery contract award process will be conducted; and
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1964.1
+1 (ii) subcontractors and suppliers will be selected.
+2 (2) Prior to awarding an alternative project delivery contract, the state agency or the governing
+3 body shall determine that the proposal meets at least two of the sets of criteria described in subsections (2)(a)
+4 through (2)(c) and the provisions of subsection (3). To make the determination, the state agency or the
+5 governing body shall make a detailed written finding that:
+6 (a) the project has significant schedule ramifications and using the alternative project delivery
+7 contract is necessary to meet critical deadlines by shortening the duration of construction. Factors that the state
+8 agency or the governing body may consider in making its findings include, but are not limited to:
+9 (i) operational and financial data that show significant savings or increased opportunities for
+10 generating revenue as a result of early project completion;
+11 (ii) demonstrable public benefits that result from less time for construction; or
+12 (iii) less or a shorter duration of disruption to the public facility.
+13 (b) by using an alternative project delivery contract, the design process will contribute to significant
+14 cost savings. Significant cost savings that may justify an alternative project delivery contract may derive from
+15 but are not limited to value engineering, building systems analysis, life cycle analysis, and construction
+16 planning.
+17 (c) the project presents significant technical complexities that necessitate the use of an alternative
+18 delivery project contract.
+19 (3) The state agency or the governing body shall make a detailed written finding that using an
+20 alternative project delivery contract will not:
+21 (a) encourage favoritism or bias in awarding the contract; or
+22 (b) substantially diminish competition for the contract.
+23 (4) The board of investments may not enter into an alternative project delivery contract on or after
+24 [the effective date of this act]."
+25 - END -
+- 3 - Authorized Print Version – ****
