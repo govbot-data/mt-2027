@@ -1,0 +1,124 @@
+Title: 
+Official Title: 
+Source: versions - LC1982.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1982.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS RELATED TO THE TEMPORARY
+5 LEASE OF A WATER RIGHT; REVISING APPLICATION REQUIREMENTS; CLARIFYING THE
+6 CALCULATION OF CONSUMPTIVE USE; PROVIDING THAT THE USE OF WATER ON A PORTION OF A
+7 PLACE OF USE THAT IS NOT ASSOCIATED WITH A TEMPORARY LEASE IS NOT AFFECTED BY THE
+8 LEASE; AMENDING SECTION 85-2-428, MCA; AND PROVIDING A DELAYED EFFECTIVE DATE.”
+9
+10 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+11 Section 1. Section 85-2-428, MCA, is amended to read:
+12 "85-2-428. Temporary lease of appropriation right -- notice. (1) Applications to temporarily lease
+13 an appropriation right that comply with the requirements of this section are not subject to the provisions of 85-2-
+14 402, 85-2-407, 85-2-408, 85-2-410, or 85-2-436. After obtaining approval pursuant to this section, an
+15 appropriator may temporarily lease an appropriation right.
+16 (2) The amount of water leased:
+17 (a) may not exceed the total consumptive use of the appropriation right. For an irrigation right, the
+18 consumptive volume may not exceed 2 acre-feet per acre irrigated. For the purposes of this section, total
+19 consumptive use is calculated using the average annual consumptive use for the 2 calendar years with the
+20 highest lawful annual consumptive use during the 10 calendar years immediately preceding the filing of a
+21 correct and complete application.
+22 (b) may be calculated to include the quantity of water necessary to offset conveyance losses
+23 incurred in delivering the leased water to the authorized place of use or delivery.
+24 (3) (a) Each appropriation right leased pursuant to this section:
+25 (i) must have been in use within 5 years prior to the application date;
+26 (ii) may be leased only during the period of diversion for the appropriation right;
+27 (iii) may not be leased for more than 5 years during any consecutive 10-year period;
+28 (iv) may not be leased for more than 40 days a year; and
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1982.1
+1 (v) may only be leased for a beneficial use as defined in 85-2-102.
+2 (b) The volume and flow rate of water leased may not exceed the appropriator's original water
+3 appropriation right.
+4 (c) The point of diversion for the appropriation right may not be changed.
+5 (4) (a) The use of an any appropriation right on a the portion of the place of use associated with
+6 leased water is prohibited during any year that leased water is put to beneficial use.
+7 (b) Any portion of the place of use not associated with the leased water may continue to be used in
+8 accordance with the terms and conditions of the appropriation right.
+9 (5) Storage may be temporarily added during the term of the leased appropriation right if the water
+10 is diverted at the original point of diversion and subsequently put to a beneficial use.
+11 (6) This section does not apply to change in an appropriation right that would result in leased water
+12 being transported outside Montana. Proposed out-of-state uses are subject to the provisions of 85-2-402.
+13 (7) Water leased pursuant to this section must be measured at the point of diversion by a meter
+14 approved by the department. The appropriator shall report the amount of water measured at the end of the year
+15 in which the lease occurred or upon request of the department.
+16 (8) An applicant proposing to lease an appropriation right pursuant to this section shall submit an
+17 application on a form provided by the department and a fee as established by rule. The application must
+18 include:
+19 (a) the name and address of each lessee;
+20 (b) the names of all owners of each appropriation right;
+21 (c) the number of each appropriation right;
+22 (d) the proposed use and the place of use or portion of the place of use for the leased water;
+23 (e) the source of water to be appropriated;
+24 (f) the start and end dates of the proposed lease;
+25 (g) the flow rate of the proposed diversion and the volume of water to be used during the lease;
+26 (h) evidence that the appropriation right has been used within the last 5 years, including evidence
+27 necessary to satisfy the determination of consumptive use pursuant to subsection (2);
+28 (i) a statement of potential adverse effect and a description of planned actions to mitigate
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1982.1
+1 potential adverse effects that, in aggregate, demonstrate no adverse effect;
+2 (j) a copy of the executed lease agreement; and
+3 (k) a description of how the existing beneficial use of the appropriation right would cease at the
+4 place of use during the lease period, including the number and location of acres to be removed from irrigation, if
+5 applicable; and
+6 (l) a proposed measurement and reporting plan for the lease in accordance with subsection (7).
+7 (9) Within 10 days of receipt of an application, the department shall provide written notice to
+8 potentially affected appropriators identified by the department that are proximate to the point of diversion.
+9 (10) (a) Within 30 days of receipt of an application, the department shall:
+10 (i) determine whether the application is correct and complete;
+11 (ii) evaluate whether the application meets the requirements of subsections (2), (3), and (8); and
+12 (iii) approve or deny the application.
+13 (b) The department may approve an application with conditions.
+14 (c) Leased water may not be used until the department approves an application.
+15 (11) (a) For a period of 30 days from a date an application is authorized pursuant to subsection
+16 (10), the department shall accept correct and complete objections to a proposed lease from a person whose
+17 property, water rights, or interests would be adversely affected by the proposed appropriation. The objection
+18 must be made on a form provided by the department.
+19 (b) Within 5 business days of receipt of a correct and complete objection, the department shall
+20 determine whether the objection is valid. A valid objection must contain facts indicating that the rights of other
+21 appropriators would be adversely affected by the lease of the appropriation right. If the department determines
+22 that an objection is valid, the authorization of the lease is suspended and no water may be put to beneficial use
+23 pursuant to the lease.
+24 (c) (i) The owner of an appropriation right whose authorization is suspended under subsection
+25 (11)(b) may request a hearing on the objection pursuant to the informal proceedings provided for in 2-4-604
+26 within 15 days of notice of the suspension. At the hearing, the owner of the appropriation right has the burden
+27 of proof to prove lack of adverse effects.
+28 (ii) If the owner proves by a preponderance of the evidence that the water rights of other
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1982.1
+1 appropriators will not be adversely affected by the lease, the department shall issue an order reinstating the
+2 authorization for the beneficial use of the leased appropriation right.
+3 (iii) If the department determines that the water rights of other appropriators have been or will be
+4 adversely affected by the lease, the department may revoke the authorization or modify its approval with
+5 necessary terms, conditions, restrictions, or limitations.
+6 (d) A person who purposely, with malicious intent, causes the suspension of a temporary lease
+7 pursuant to this section through an objection found invalid and frivolous is, upon conviction, guilty of a
+8 misdemeanor and shall be fined an amount not to exceed $500.
+9 (12) Violations of this section are subject to the provisions of 85-2-114 and 85-2-122. This
+10 subsection does not limit the remedies available to an appropriator to enjoin or seek damages from the owner
+11 of an appropriation right who leased the water or from a lessee.
+12 (13) The department shall report annually to the water policy interim committee provided for in 5-5-
+13 231 in accordance with 5-11-210. The report must include the number of leases, the amount of water leased,
+14 and the number of irrigated acres taken out of production.
+15 (14) Pursuant to 85-20-1902, the provisions of this section do not apply within the exterior
+16 boundaries of the Flathead Indian reservation."
+17
+18 NEW SECTION. Section 2. Effective date. [This act] is effective May 1, 2028.
+19 - END -
+- 4 - Authorized Print Version – ****

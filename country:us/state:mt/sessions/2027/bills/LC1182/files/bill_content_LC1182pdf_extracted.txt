@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - LC1182.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1182.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING LAWS REGARDING SPEECH AND
+5 EXPRESSION IN PUBLIC SCHOOLS; PROTECTING THE RELIGIOUS, POLITICAL, AND IDEOLOGICAL
+6 SPEECH AND EXPRESSION OF STUDENTS IN PUBLIC ELEMENTARY AND SECONDARY SCHOOLS;
+7 PROVIDING EQUAL ACCESS FOR STUDENT CLUBS; REQUIRING SCHOOLS TO PROVIDE AN
+8 ALTERNATIVE METHOD FOR SUPERVISION OF STUDENT CLUBS; PROVIDING LIMITATIONS ON
+9 STUDENT SPEECH AND EXPRESSION; PROTECTING SCHOOL EMPLOYEES WHO SERVE OR DECLINE
+10 TO SERVE AS STUDENT CLUB SPONSORS; PROVIDING REMEDIES; PROVIDING A STATUTE OF
+11 LIMITATIONS; WAIVING SCHOOL DISTRICT IMMUNITY FOR VIOLATIONS; PROVIDING DEFINITIONS;
+12 AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+13
+14 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+15
+16 NEW SECTION. Section 1. Short title. [Sections 1 through 8] may be cited as the "Safeguarding
+17 Personal Expression at K-12 Schools Act".
+18
+19 NEW SECTION. Section 2. Definitions. As used in [sections 1 through 8], unless the context clearly
+20 indicates otherwise, the following definitions apply:
+21 (1) "Adverse action" means discharge, demotion, suspension, nonrenewal, reduction in pay or
+22 stipend, denial of an assignment or opportunity, negative evaluation, discipline, or threat of any of those
+23 actions.
+24 (2) "School" means a public elementary or secondary school, including a school operated by a
+25 school district. The term does not include a private school, a home school, or a unit of the Montana university
+26 system.
+27 (3) "School district" means a school district or other governing body that operates a school.
+28 (4) "Student" means a pupil, as defined in 20-1-101, who is enrolled at a school on a full-time or
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1182.1
+1 part-time basis.
+2 (5) "Student club" means an officially recognized club or organization of students at a school or
+3 school district or a group of students seeking to be officially recognized as a club or organization by a school or
+4 school district.
+5
+6 NEW SECTION. Section 3. Protections for student speech and expression. (1) A student may not
+7 be discriminated against or penalized by a school for engaging in religious, political, or ideological speech or
+8 expressing a religious, political, or ideological viewpoint in the same time, place, and manner and to the same
+9 extent that other similarly situated students may engage in speech or express views at school.
+10 (2) A student may engage in protected speech or expression at school, including but not limited to:
+11 (a) expressing a religious, political, or ideological viewpoint on the topic or subject of discussion or
+12 study inside of class;
+13 (b) expressing religious, political, or ideological viewpoints in a homework assignment, artwork,
+14 presentation, or other written or oral assignment without discrimination or academic penalty based on the
+15 religious, political, or ideological content of the student's submission. The student's work must be assessed by
+16 ordinary academic standards of substance and relevance and against other legitimate pedagogical concerns
+17 identified by the school.
+18 (c) organizing religious, political, or ideological gatherings before, during, and after school to the
+19 same extent and with the same access to school facilities as other student-initiated gatherings are permitted;
+20 and
+21 (d) wearing clothing, accessories, or jewelry that displays religious, political, or ideological
+22 messages or symbols in the same manner and to the same extent that other students are permitted to wear
+23 clothing, accessories, or jewelry that displays messages or symbols.
+24 (3) One or more students may organize religious, political, or ideological clubs before, during, and
+25 after school to the same extent and with the same access to school facilities and with all benefits and privileges
+26 that are afforded to other clubs authorized by the school. A school may not discriminate against a student club
+27 because of:
+28 (a) the religious, political, or ideological viewpoints expressed by the students or the student club;
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1182.1
+1 or
+2 (b) any requirement that the leaders or members of the club affirm and adhere to the club's
+3 sincerely held beliefs, comply with the club's standards of conduct, or further the club's mission or purpose as
+4 defined by the student club.
+5 (4) Speech, expression, and the right to free association protected under this section, including the
+6 selection of leaders or members of the student club and the criteria used for doing so, are the private speech,
+7 expression, and association of the student or student club and are not the speech, expression, or association of
+8 the school. A school may provide a neutral disclaimer to that effect.
+9 (5) If a school requires a student club to find a school employee to serve as a sponsor, adviser,
+10 monitor, or supervisor of the club, the school may not deny official recognition to the club because the club is
+11 unable to find an employee willing to serve in that capacity. In such circumstances, the school district shall
+12 provide the club an alternative method to satisfy the requirement for a sponsor, including but not limited to:
+13 (a) having the principal, an administrator, or the principal's designee supervise meetings and
+14 activities of the student club, on a permanent or rotating basis; or
+15 (b) allowing a parent or adult volunteer to serve as a sponsor, adviser, mentor, or supervisor of the
+16 student club.
+17 (6) An alternative method under subsection (5) must be made available on the same terms,
+18 regardless of the religious, political, or ideological viewpoint of the club, to any student club that is unable to find
+19 a school employee willing to serve as a sponsor, adviser, monitor, or supervisor. This subsection does not
+20 require a school to allow a student club that has found a school employee willing to serve as its sponsor,
+21 adviser, monitor, or supervisor to use an alternative method under subsection (5).
+22
+23 NEW SECTION. Section 4. Limitations on student speech and expression. Nothing in [sections 1
+24 through 8] may be interpreted to prevent a school from prohibiting, limiting, or restricting:
+25 (1) expression that is not protected by the first amendment to the United States constitution or by
+26 Article II, section 7, of the Montana constitution, such as true threats, obscenity, or expression directed to
+27 inciting or producing imminent lawless action and likely to incite or produce that action;
+28 (2) expression that is unwelcome and is so severe, pervasive, and subjectively and objectively
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1182.1
+1 offensive that a student is effectively denied equal access to educational opportunities or benefits provided by
+2 the school; or
+3 (3) conduct that intentionally, materially, and substantially disrupts:
+4 (a) the operations of the school; or
+5 (b) the expressive activity of another individual if the activity is occurring at the school in a reserved
+6 space that is under the exclusive use or control of a particular student, group of students, or club.
+7
+8 NEW SECTION. Section 5. Student club sponsors -- protection of school employees. A school
+9 may not take adverse action against a school employee because:
+10 (1) the employee agreed to serve, serves, declined to serve, or ceased serving as a sponsor,
+11 adviser, monitor, or supervisor of a student club;
+12 (2) of the religious, political, or ideological viewpoints expressed by a student club or any member
+13 of the club that the employee sponsors, advises, monitors, or supervises.
+14
+15 NEW SECTION. Section 6. Remedies. (1) A person or student club that is harmed by a violation of
+16 [section 3 or 5] or whose rights under [sections 1 through 8] are violated has a private cause of action against
+17 the school district or other governing body that operates the school for declaratory and injunctive relief,
+18 monetary damages, reasonable attorney fees and costs, and any other appropriate relief.
+19 (2) If a court finds a violation of [section 3], the court shall award the prevailing claimant statutory
+20 damages of not less than $5,000 for each violation, in addition to any actual damages, declaratory or injunctive
+21 relief, and reasonable attorney fees and costs. Statutory damages under this section are compensatory and
+22 remedial and are not exemplary or punitive damages for the purposes of 2-9-105.
+23 (3) A person or student club that is aggrieved by a violation of [section 3] may assert the violation
+24 as a defense or counterclaim in a disciplinary action or in civil or administrative proceedings brought against the
+25 person or student club.
+26 (4) Nothing in [sections 1 through 8] may be interpreted to limit any other remedies available to a
+27 person or student club.
+28
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1182.1
+1 NEW SECTION. Section 7. Statute of limitations. An action brought for a violation of [sections 1
+2 through 8] must be brought within 2 years of the alleged violation. For purposes of this section, each day that a
+3 violation of [sections 1 through 8] persists or a policy that violates [sections 1 through 8] is in effect constitutes a
+4 continuing violation, and the statute of limitations is tolled until the violation ceases.
+5
+6 NEW SECTION. Section 8. Waiver of immunity. (1) Notwithstanding 2-9-105 or 2-9-111, a school
+7 district or other governing body that operates a school and that violates [sections 1 through 8], including
+8 through the adoption or enforcement of a policy, is not immune from suit or liability for the violation.
+9 (2) The limitations of 2-9-108 do not apply to an award under [section 6].
+10
+11 NEW SECTION. Section 9. Codification instruction. [Sections 1 through 8] are intended to be
+12 codified as an integral part of Title 20, chapter 5, part 2, and the provisions of Title 20, chapter 5, part 2, apply
+13 to [sections 1 through 8].
+14
+15 NEW SECTION. Section 10. Severability. If a part of [this act] is invalid, all valid parts that are
+16 severable from the invalid part remain in effect. If a part of [this act] is invalid in one or more of its applications,
+17 the part remains in effect in all valid applications that are severable from the invalid applications.
+18
+19 NEW SECTION. Section 11. Effective date. [This act] is effective on passage and approval.
+20 - END -
+- 5 - Authorized Print Version – ****

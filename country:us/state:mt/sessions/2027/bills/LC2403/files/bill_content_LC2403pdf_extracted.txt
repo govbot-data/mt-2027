@@ -1,0 +1,79 @@
+Title: 
+Official Title: 
+Source: versions - LC2403.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2403.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATED TO PUBLIC UTILITY TEMPORARY
+5 RATES; REQUIRING THE PUBLIC SERVICE COMMISSION TO ACT ON INTERIM RATE APPLICATIONS
+6 WITHIN 60 DAYS; ESTABLISHING A PRESUMPTION IN FAVOR OF APPROVAL UNLESS AN
+7 APPLICATION IS FACIALLY DEFICIENT AS A MATTER OF LAW; PROVIDING CRITERIA FOR DENIAL;
+8 PROVIDING FOR RECOVERY OF DENIED INTERIM RATES IF A UTILITY PREVAILS ON APPEAL; AND
+9 AMENDING SECTION 69-3-304, MCA.”
+10
+11 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+12
+13 Section 1. Section 69-3-304, MCA, is amended to read:
+14 "69-3-304. Temporary approval of rate increases or decreases -- standards -- judicial review. (1)
+15 (a) Upon application for temporary rate increases or decreases by a public utility, The the commission may
+16 shall, in its discretion, temporarily approve increases or decreases pending a hearing or final decision in
+17 accordance with this section. If the final decision is to disapprove an increase, the commission may order a
+18 rebate to all consumers for the amount collected retroactive to the date of the temporary approval. If the final
+19 decision is to disapprove a decrease, the commission may order a surcharge to be paid by all consumers for
+20 the amount not collected retroactive to the date of the temporary approval.
+21 (b) A public utility shall calculate a temporary rate application using normalized and annualized
+22 test-year net utility operating income and average rate base and known and measurable changes to rate base
+23 and expenses for the 12 months following the test year. The following requirements also apply to temporary
+24 rate applications:
+25 (i) a rate of return on common equity for the public utility must be equal to that authorized by the
+26 commission in the public utility's most recent rate proceeding;
+27 (ii) the existing cost allocation proportions must be preserved; and
+28 (iii) the existing rate design may not be changed.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2403.1
+1 (2) The commission may deny or modify, based on specific findings of facts and conclusions of
+2 law, the temporary rates requested pursuant to this section only if:
+3 (a) the temporary rate application fails to substantially comply with the requirements for calculating
+4 interim rates set forth in subsection (1) or with the commission's minimum filing requirements for such requests,
+5 including inclusion of costs or revenues that are expressly prohibited from recovery; or
+6 (b) the temporary rate application does not provide sufficient information to permit the commission
+7 to calculate the proposed temporary rates.
+8 (3) The commission shall issue an order granting, denying, or modifying the temporary rates within
+9 60 days from the filing of the temporary rate application. Failure of the commission to issue an order within 60
+10 days from the filing of the temporary rate application is considered approval of the temporary rate application,
+11 subject to refund or surcharge as provided in subsection (4).
+12 (4) Unless the commission determines that ordering a refund or surcharge will result in unjust,
+13 unreasonable, or unduly discriminatory rates, if the final decision results in rates different than the temporary
+14 rates, the commission shall order a refund or surcharge with interest retroactive to the date of the temporary
+15 approval as follows:
+16 (a) if the final decision is to disapprove an increase or approve an increase in final rates that are
+17 less than the temporary rates, the commission shall order a rebate to all consumers for the amount collected in
+18 excess of final rates retroactive to the date of the temporary approval; and
+19 (b) if the final decision is to disapprove a decrease, approve a decrease resulting in final rates that
+20 are higher than temporary rates, or approve an increase resulting in final rates that are higher than temporary
+21 rates, the commission shall order a surcharge to be paid by all consumers for the amount not collected by
+22 temporary rates retroactive to the date of the temporary approval.
+23 (5) (a) The commission shall order interest to be paid on a rebate or surcharge as determined by
+24 the commission. An order of the commission approving or denying a temporary rate increase or decrease shall
+25 must be based upon on consistent standards appropriate for the nature of the case pending and shall must be
+26 an intermediate agency action subject to judicial review under the Montana Administrative Procedure Act.
+27 (b) If a public utility seeks judicial review of an order denying or modifying a temporary rate
+28 increase, either immediately or after a final order in the general rate proceeding, and the utility is successful in
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2403.1
+1 whole or in part on appeal, the utility is entitled to recover the portion of the temporary rate increase that was
+2 denied or modified, to the extent that the denied or modified amount is later determined to have been just and
+3 reasonable, including interest, for the period beginning 60 days after filing the temporary rate application until
+4 final rates were effective."
+5 - END -
+- 3 - Authorized Print Version – ****

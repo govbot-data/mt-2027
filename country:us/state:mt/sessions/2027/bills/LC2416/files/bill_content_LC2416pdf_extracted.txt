@@ -1,0 +1,90 @@
+Title: 
+Official Title: 
+Source: versions - LC2416.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2416.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING SMALL TRACT FINANCING LAWS RELATING TO
+5 NOTICE REQUIREMENTS; PROVIDING FOR WHEN THE TRUSTEE OR BENEFICIARY KNOWS THE
+6 GRANTOR IS DECEASED; AND AMENDING SECTION 71-1-315, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 71-1-315, MCA, is amended to read:
+11 "71-1-315. Notice -- sale -- payment. A trust deed may be foreclosed by advertisement and sale in
+12 the following manner:
+13 (1) The trustee shall give notice of the sale in the following manner:
+14 (a) At least 120 days before the date fixed for the trustee's sale, a copy of the recorded notice of
+15 sale must be mailed by certified mail to:
+16 (i) the grantor, at the grantor's address as set forth in the trust indenture or if the grantor's address
+17 is not set forth in the trust indenture at the grantor's last-known address;
+18 (ii) each person designated in the trust indenture to receive notice of sale whose address is set
+19 forth in the trust indenture, at that address;
+20 (iii) each person who has filed for record a request for a copy of notice of sale within the time and
+21 in the manner provided in this section, at the address of the person as set forth in the request;
+22 (iv) any successor in interest to the grantor whose interest and address appear of record at the
+23 filing date and time of the notice of sale, at that address;
+24 (v) any person who has a lien or interest subsequent to the interest of the trustee and whose lien
+25 or interest and address appear of record at the filing date and time of the notice of sale, at that address.
+26 (b) At least 20 days before the date fixed for the trustee's sale, a copy of the recorded notice of
+27 sale must be posted in some conspicuous place on the property to be sold. Upon request of the trustee, the
+28 notice of sale must be posted by a sheriff or constable of the county in which the property to be sold is located.
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2416.1
+1 (c) A copy of the notice of sale must be published in a newspaper of general circulation published
+2 in any county in which the property or some part of the property is situated, at least once each week for 3
+3 successive weeks. If there is no newspaper of general circulation published in the county, then copies of the
+4 notice of sale must be posted in at least three public places in each county in which the property or some part
+5 of the property is situated. The posting or the last publication must be made at least 20 days before the date
+6 fixed for the trustee's sale.
+7 (d) (i) If the trustee or beneficiary knows that the grantor is deceased, the trustee shall, in addition
+8 to complying with subsections (1)(a) through (1)(c), mail a copy of the recorded notice of sale by certified mail
+9 to:
+10 (A) each known successor in interest to the grantor, at an address known to the trustee or
+11 beneficiary;
+12 (B) if a successor in interest has not been established, each spouse, child, or parent of the grantor
+13 known to the trustee or beneficiary, at an address known to the trustee or beneficiary;
+14 (C) each owner of record of the property, at the address that appears of record or at another
+15 address known to the trustee or beneficiary; and
+16 (D) the address of the property, addressed to the heirs and devisees of the deceased grantor.
+17 (ii) (A) If the name or address of a person described in subsection (1)(d)(i)(B) cannot be
+18 ascertained through reasonable diligence, the trustee shall execute a declaration describing the search
+19 conducted and stating that the name or address could not be ascertained. The trustee shall record the
+20 declaration with the affidavit of mailing required by subsection (2).
+21 (B) For the purposes of this subsection (1)(d)(ii), "reasonable diligence" means the trustee shall
+22 search the public records and information in the county in which the property is located for any will, obituary,
+23 death certificate, or case in probate within the county for the grantor.
+24 (2) On or before the date of sale, there must be recorded in the office of the clerk and recorder of
+25 each county where the property or some part of the property is situated, affidavits of mailing, posting, and
+26 publication showing compliance with the requirements of this section.
+27 (3) On the date and at the time and place designated in the notice of sale, the trustee or the
+28 trustee's attorney shall sell the property at public auction to the highest bidder. The property may be sold in one
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2416.1
+1 parcel or in separate parcels, and any person, including the beneficiary under the trust indenture but excluding
+2 the trustee, may bid at the sale. The person making the sale may, for any cause the person considers
+3 expedient, postpone the sale for a period not exceeding 15 days by public proclamation at the time and place
+4 fixed in the notice of sale. No other notice of the postponed sale need be given. If a sale cannot be held at the
+5 scheduled time by reason of the automatic stay provision of the United States Bankruptcy Code, 11 U.S.C. 362,
+6 or of a stay order issued by any court of competent jurisdiction, the person making the sale may, as often as the
+7 person considers expedient, postpone the sale. Each postponement may not exceed 30 days, and all
+8 postponements, in the aggregate, may not exceed 120 days. Each postponement must be effected by a public
+9 proclamation at the time and place fixed in the notice of sale or fixed by previous postponement. No other
+10 notice of the postponed sale need be given.
+11 (4) The purchaser at the sale shall pay the price bid in cash, and upon receipt of payment, the
+12 trustee shall execute and deliver a trustee's deed to the purchaser. If the purchaser refuses to pay the purchase
+13 price, the person conducting the sale has the right to resell the property at any time to the highest bidder. The
+14 party refusing to pay is liable for any loss occasioned by the refusal, and the person making the sale may also
+15 reject any other bid of the refusing person."
+16 - END -
+- 3 - Authorized Print Version – ****

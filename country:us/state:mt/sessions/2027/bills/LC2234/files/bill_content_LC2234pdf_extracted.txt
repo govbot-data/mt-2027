@@ -1,0 +1,25 @@
+Title: 
+Official Title: 
+Source: versions - LC2234.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2234.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REPEALING THE PROHIBITION THAT THE STATE MAY NOT
+5 REQUIRE CERTAIN ENTITIES TO BECOME A PARTY TO CERTAIN LABOR ORGANIZATIONS; APPLYING
+6 TO PUBLIC WORKS CONTRACTS; AND REPEALING SECTION 18-2-425, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 NEW SECTION. Section 1. Repealer. The following section of the Montana Code Annotated is
+11 repealed:
+12 18-2-425. Prohibition -- project labor agreement.
+13 - END -
+- 1 - Authorized Print Version – ****
