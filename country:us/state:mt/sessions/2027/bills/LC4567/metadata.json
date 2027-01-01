@@ -52,6 +52,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T13:09:31Z",
     "text_extraction_latest_update": "2026-12-17T13:13:06.728753Z",
-    "text_extraction_from_logs_update": "2026-12-17T13:09:31Z"
+    "text_extraction_from_logs_update": "2026-12-17T13:09:31Z",
+    "substance_rebuild": "mt:2027-01-01-mt-settings"
   }
 }

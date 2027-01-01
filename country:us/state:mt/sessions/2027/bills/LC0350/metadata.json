@@ -134,8 +134,10 @@
   },
   "_processing": {
     "logs_latest_update": "2027-01-01T14:59:42Z",
-    "text_extraction_latest_update": "2026-12-17T13:19:17.802701Z",
-    "text_extraction_from_logs_update": "2026-12-17T13:09:31Z",
-    "content_latest_update": "2027-01-01T14:59:42Z"
+    "text_extraction_latest_update": "2027-01-01T15:00:21.732160Z",
+    "text_extraction_from_logs_update": "2027-01-01T14:59:42Z",
+    "content_latest_update": "2027-01-01T14:59:42Z",
+    "text_extraction_from_content_update": "2027-01-01T14:59:42Z",
+    "substance_rebuild": "mt:2027-01-01-mt-settings"
   }
 }
