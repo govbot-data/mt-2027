@@ -1,12 +1,14 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1984",
-  "title": "Generally revise water laws",
+  "title": "Revise notices of intent and completion for exempt wells",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Development",
+    "Planning",
     "Water"
   ],
   "abstracts": [],
@@ -46,6 +48,26 @@
       "_processing": {
         "log_file_created": "2026-12-19T12:12:03Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-31T22:42:24+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:41Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-31T23:16:32+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:41Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -70,8 +92,9 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:12:03Z",
+    "logs_latest_update": "2027-01-01T14:59:41Z",
     "text_extraction_latest_update": "2026-12-19T12:13:07.949320Z",
-    "text_extraction_from_logs_update": "2026-12-19T12:12:03Z"
+    "text_extraction_from_logs_update": "2026-12-19T12:12:03Z",
+    "content_latest_update": "2027-01-01T14:59:41Z"
   }
 }

@@ -9,6 +9,7 @@
   "subject": [
     "Appropriations",
     "Education - K-12",
+    "Education - Post-Secondary",
     "Indians",
     "Rule Making"
   ],
@@ -28,6 +29,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-28T06:43:36Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Legal Review",
+      "date": "2026-12-31T17:11:32+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:42Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Edit",
+      "date": "2026-12-31T17:57:55+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:42Z"
       }
     }
   ],
@@ -53,8 +74,9 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-28T06:43:36Z",
+    "logs_latest_update": "2027-01-01T14:59:42Z",
     "text_extraction_latest_update": "2026-12-12T22:17:37.144108Z",
-    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
+    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z",
+    "content_latest_update": "2027-01-01T14:59:42Z"
   }
 }

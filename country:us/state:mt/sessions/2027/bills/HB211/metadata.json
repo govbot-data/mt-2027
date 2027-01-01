@@ -129,6 +129,28 @@
       "_processing": {
         "log_file_created": "2026-12-31T14:26:14Z"
       }
+    },
+    {
+      "description": "(H) Referred to Committee - (H) Judiciary",
+      "date": "2026-12-31T19:54:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
+    },
+    {
+      "description": "(H) Hearing - (H) Judiciary",
+      "date": "2026-12-31T21:00:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -191,7 +213,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-31T14:26:14Z",
+    "logs_latest_update": "2027-01-01T14:59:40Z",
     "text_extraction_latest_update": "2026-12-31T14:29:21.790036Z",
     "text_extraction_from_logs_update": "2026-12-31T14:26:14Z",
     "text_extraction_from_content_update": ""

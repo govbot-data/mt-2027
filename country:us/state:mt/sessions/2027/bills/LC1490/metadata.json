@@ -1,12 +1,13 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1490",
-  "title": "Revise organ donation laws",
+  "title": "Prohibit certain uses of anatomical gifts",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
   ],
   "subject": [
+    "Estates",
     "Health"
   ],
   "abstracts": [],
@@ -52,6 +53,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-28T06:43:35Z",
     "text_extraction_latest_update": "2026-12-12T22:18:18.711675Z",
-    "text_extraction_from_logs_update": "2026-11-28T06:43:35Z"
+    "text_extraction_from_logs_update": "2026-11-28T06:43:35Z",
+    "content_latest_update": "2027-01-01T14:59:42Z"
   }
 }

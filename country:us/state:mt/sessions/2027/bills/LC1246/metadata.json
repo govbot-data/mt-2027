@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1246",
-  "title": "Temporarily reduce fuel taxes",
+  "title": "Allow governor to temporarily reduce fuel taxes",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -40,6 +40,16 @@
       "_processing": {
         "log_file_created": "2026-12-15T01:44:28Z"
       }
+    },
+    {
+      "description": "(LC) Draft Taken Off Hold",
+      "date": "2026-12-31T16:00:11+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:41Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -64,8 +74,9 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-15T01:44:28Z",
+    "logs_latest_update": "2027-01-01T14:59:41Z",
     "text_extraction_latest_update": "2026-12-15T01:46:19.285503Z",
-    "text_extraction_from_logs_update": "2026-12-15T01:44:28Z"
+    "text_extraction_from_logs_update": "2026-12-15T01:44:28Z",
+    "content_latest_update": "2027-01-01T14:59:41Z"
   }
 }

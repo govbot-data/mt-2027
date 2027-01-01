@@ -131,6 +131,26 @@
       "_processing": {
         "log_file_created": "2026-12-24T13:50:05Z"
       }
+    },
+    {
+      "description": "(S) Hearing Canceled - (S) Judiciary",
+      "date": "2026-12-31T22:03:50+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
+    },
+    {
+      "description": "(S) Hearing - (S) Judiciary",
+      "date": "2026-12-31T22:04:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -192,7 +212,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-24T13:50:05Z",
+    "logs_latest_update": "2027-01-01T14:59:40Z",
     "text_extraction_latest_update": "2026-12-24T13:51:56.766794Z",
     "text_extraction_from_logs_update": "2026-12-24T13:50:05Z"
   }

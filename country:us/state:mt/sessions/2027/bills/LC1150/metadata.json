@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1150",
-  "title": "Generally revise law enforcment laws",
+  "title": "Generally revise law enforcement laws",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -62,6 +62,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-28T06:43:36Z",
     "text_extraction_latest_update": "2026-12-12T22:18:10.274863Z",
-    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z"
+    "text_extraction_from_logs_update": "2026-11-28T06:43:36Z",
+    "content_latest_update": "2027-01-01T14:59:40Z"
   }
 }

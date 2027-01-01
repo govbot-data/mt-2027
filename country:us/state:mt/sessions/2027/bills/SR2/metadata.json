@@ -106,6 +106,18 @@
       "_processing": {
         "log_file_created": "2026-12-17T13:09:32Z"
       }
+    },
+    {
+      "description": "(S) Referred to Committee - (S) Rules",
+      "date": "2026-12-31T17:42:44+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -167,7 +179,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T13:09:32Z",
+    "logs_latest_update": "2027-01-01T14:59:40Z",
     "text_extraction_latest_update": "2026-12-17T13:12:38.274580Z",
     "text_extraction_from_logs_update": "2026-12-17T13:09:32Z"
   }

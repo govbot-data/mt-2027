@@ -60,7 +60,19 @@
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC1312.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17052052",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -82,6 +94,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-28T16:25:00Z",
     "text_extraction_latest_update": "2026-12-28T16:25:56.140243Z",
-    "text_extraction_from_logs_update": "2026-12-28T16:25:00Z"
+    "text_extraction_from_logs_update": "2026-12-28T16:25:00Z",
+    "content_latest_update": "2027-01-01T14:59:41Z"
   }
 }

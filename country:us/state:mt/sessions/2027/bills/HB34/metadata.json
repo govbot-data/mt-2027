@@ -129,6 +129,26 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:58Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) Energy, Technology and Federal Relations",
+      "date": "2026-12-31T16:26:40+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:41Z"
+      }
+    },
+    {
+      "description": "(H) Hearing Canceled - (H) Energy, Technology and Federal Relations",
+      "date": "2026-12-31T16:27:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:41Z"
+      }
     }
   ],
   "sponsorships": [
@@ -190,7 +210,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:58Z",
+    "logs_latest_update": "2027-01-01T14:59:41Z",
     "text_extraction_latest_update": "2026-12-29T15:02:48.539186Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:58Z"
   }

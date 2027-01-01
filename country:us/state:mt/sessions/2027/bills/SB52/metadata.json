@@ -122,16 +122,6 @@
       }
     },
     {
-      "description": "(LC) Draft On Hold",
-      "date": "2026-12-28T14:57:53+00:00",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-12-28T16:25:01Z"
-      }
-    },
-    {
       "description": "(S) Bill Withdrawn",
       "date": "2026-12-31T00:27:34+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",

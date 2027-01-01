@@ -120,6 +120,16 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:56Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) Appropriations",
+      "date": "2026-12-31T17:02:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -182,7 +192,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:56Z",
+    "logs_latest_update": "2027-01-01T14:59:40Z",
     "text_extraction_latest_update": "2026-12-29T15:04:46.885083Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:56Z"
   }

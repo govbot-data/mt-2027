@@ -121,6 +121,26 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:57Z"
       }
+    },
+    {
+      "description": "(H) Hearing - (H) Business and Labor",
+      "date": "2026-12-31T16:16:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
+    },
+    {
+      "description": "(H) Hearing - (H) Business and Labor",
+      "date": "2026-12-31T18:33:48+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:59:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -183,7 +203,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:57Z",
+    "logs_latest_update": "2027-01-01T14:59:40Z",
     "text_extraction_latest_update": "2026-12-29T15:04:26.002545Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:57Z"
   }
