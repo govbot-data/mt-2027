@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - LC1664.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1664.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING LAWS RELATING TO THE AWARDING OF PUBLIC
+5 CONTRACTS AND RESIDENCY; GIVING PREFERENCE TO A RESIDENT'S BID IN PUBLIC CONTRACTS
+6 FOR THE CONSTRUCTION, REPAIR, OR PUBLIC WORKS IN CERTAIN SITUATIONS; AMENDING
+7 SECTION 18-1-102, MCA; AND PROVIDING AN APPLICABILITY DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 18-1-102, MCA, is amended to read:
+12 "18-1-102. State contracts to lowest bidder -- exception -- reciprocity. (1) In order to provide for
+13 an orderly administration of the business of the state of Montana in awarding public contracts for the purchase
+14 of goods and for construction, repair, and public works of all kinds, a public agency shall, except as provided in
+15 Title 18, chapter 2, part 5, award:
+16 (a) a public contract for construction, repair, or public works to the lowest responsible bidder
+17 without regard to residency or the lowest resident bidder if their bid is less than 5% more than the bid of the
+18 lowest responsible bidder who is a nonresident. However, a resident bidder must be allowed a preference in
+19 excess of 5% on a contract against the bid of a nonresident bidder from any state or country that enforces a
+20 preference of greater than 5% for resident bidders. The preference given to resident bidders of this state must
+21 be equal to the preference given in the other state or country.
+22 (b) a public contract for the purchase of goods to the lowest responsible bidder without regard to
+23 residency. However, a resident must be allowed a preference on a contract against the bid of a nonresident if
+24 the state or country of the nonresident enforces a preference for residents. The preference must be equal to the
+25 preference given in the other state or country.
+26 (2) The preferences in this section apply:
+27 (a) whether the law requires advertisement for bids or does not require advertisement for bids; and
+28 (b) to contracts involving funds obtained from the federal government unless expressly prohibited
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1664.1
+1 by the laws of the United States or regulations adopted pursuant to federal laws."
+2
+3 NEW SECTION. Section 2. Applicability. [This act] applies to public contracts for construction,
+4 repair, or public works that are finalized on or after October 1, 2027.
+5 - END -
+- 2 - Authorized Print Version – ****
