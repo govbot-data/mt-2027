@@ -1,0 +1,356 @@
+Title: 
+Official Title: 
+Source: versions - LC0695.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC0695.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING DISTRIBUTION OF THE LODGING FACILITY USE
+5 TAX; PROVIDING THAT A PORTION OF LODGING FACILITY USE TAX BE DISTRIBUTED TO THE
+6 COUNTY WHERE THE ACCOMMODATION IS LOCATED; PROVIDING THAT COUNTIES USE THE
+7 REVENUE FOR INFRASTRUCTURE, TOURIST PROMOTION, AND PROPERTY TAX RELIEF;
+8 ELIMINATING A STATUTORY APPROPRIATION; PROVIDING A DEFINITION; AMENDING SECTIONS 15-
+9 65-112, 15-65-121, 15-68-101, 17-7-502, AND 90-1-135, MCA; REPEALING SECTIONS 22-3-115, 44-4-1505,
+10 AND 44-4-1506, MCA; AND PROVIDING AN EFFECTIVE DATE.”
+11
+12 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+13
+14 NEW SECTION. Section 1. County lodging tax distribution account. (1) There is a county lodging
+15 tax distribution account in the state special revenue fund established in 17-2-102. The revenue allocated to the
+16 account as provided in 15-65-121 must be deposited in the account and distributed as provided in this section.
+17 (2) At the end of each fiscal year, the department shall distribute money in the account to counties
+18 as follows:
+19 (a) $16.8 million to be split equally among the counties; and
+20 (b) the remainder based on the ratio of revenue collected for the use of accommodations pursuant
+21 to 15-65-111 within each county to the total accommodations use tax collected pursuant to 15-65-111 in the
+22 state.
+23 (3) A county shall use the revenue distributed pursuant to this section for the purposes provided
+24 for in [section 2].
+25 (4) A distribution pursuant to this section may be withheld if, for more than 90 days, a local
+26 government fails to:
+27 (a) file a financial report required by 2-7-503;
+28 (b) remit any amounts collected on behalf of the state as required by 15-1-504; or
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 (c) remit any other amounts owed to the state or another taxing jurisdiction.
+2
+3 NEW SECTION. Section 2. Allowable use of lodging tax distribution -- definition. (1) The county
+4 shall use revenue distributed pursuant to [section 1] as follows:
+5 (a) the amount distributed under [section 1(2)(a)] and up to 50% of the amount distributed
+6 pursuant to [section 1(2)(b)] for infrastructure, tourism promotion, and to address impacts from tourism; and
+7 (b) at least 50% of the amount distributed pursuant to [section 1(2)(b)] for property tax relief
+8 provided as a credit on the property tax bill for principal residences taxed at the homestead reduced tax rate
+9 provided for in 15-6-134(3)(b)(i).
+10 (2) The county shall coordinate with incorporated cities and towns within the county in determining
+11 the expenditure of revenue pursuant to subsection (1)(a) and may distribute revenue to those municipalities for
+12 the purposes provided for in subsection (1)(a).
+13 (3) The county shall determine how the credit provided for in subsection (1)(b) is distributed to
+14 eligible principal residences.
+15 (4) For the purposes of this section, "infrastructure" has the same meaning as provided in 7-6-
+16 1501.
+17
+18 Section 3. Section 15-65-112, MCA, is amended to read:
+19 "15-65-112. Collection and reporting. (1) The seller of accommodations shall collect the tax
+20 imposed by 15-65-111.
+21 (2) The seller shall report to the department of revenue, at the end of each calendar quarter, the
+22 gross receipts collected during that quarter attributable to the sales price paid by the purchaser.
+23 (3) The report must list tax collections by the county in which the accommodation is located.
+24 (4) The report is due on or before the last day of the month following the end of the calendar
+25 quarter and must be accompanied by a payment in an amount equal to the tax required to be collected under
+26 this section."
+27
+28 Section 4. Section 15-65-121, MCA, is amended to read:
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 "15-65-121. Distribution of tax proceeds. (1) The proceeds of the tax imposed by 15-65-111 must,
+2 in accordance with the provisions of 17-2-124, be deposited in an account in the state special revenue fund to
+3 the credit of the department of revenue. The department of revenue may spend from that account in
+4 accordance with an expenditure appropriation by the legislature based on an estimate of the costs of collecting
+5 and disbursing the proceeds of the tax. Before allocating the balance of the tax proceeds in accordance with
+6 the provisions of 17-2-124 and as provided in subsection (2) of this section, the department of revenue shall
+7 determine the expenditures by state agencies for in-state lodging for each reporting period and deduct 4% of
+8 that amount from the tax proceeds received each reporting period. The department of revenue shall distribute
+9 the portion of the 4% deducted from the state agencies in-state lodging calculation that was paid with federal
+10 funds to the department of administration for return to the federal government.
+11 (2) The balance of the tax proceeds received each reporting period and not deducted pursuant to
+12 the expenditure appropriation or distributed to agencies that paid the tax with federal funds must be transferred
+13 to individual accounts in the state special revenue fund as follows:
+14 (a) 79% to the account provided for in [section 1] for distribution to counties;
+15 (a) (b) 1% to the Montana historical society to be used for the installation or maintenance of roadside
+16 historical signs and historic sites;
+17 (b) (c) 2% to the university system for the establishment and maintenance of a Montana travel
+18 research program;
+19 (c) (d) 6.5% to the department of fish, wildlife, and parks for the maintenance of facilities in state parks
+20 that have both resident and nonresident use;
+21 (d) (e) 1.5% to the invasive species state special revenue account established in 80-7-1004; and
+22 (e) 24.5% to be used by the department of commerce for tourism media, advertising film programs,
+23 made-in-Montana promotions and main street programs, wayfinding and signage, and support to trade offices;
+24 (f) 16.5% to be used by the department of commerce for rural tourism, under-visited area
+25 attraction projects, and tribal tourism, including infrastructure, marketing, and promotional activities;
+26 (g) 15.5% to be used by the department of commerce for tourism-related emergency services and
+27 tourism grants, including agritourism grants and Montana-based film grants;
+28 (h) 2.5% to be used by the department of commerce in collaboration with the office of economic
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 development established in 2-15-218 for regional tourism assistance, new tourism attractions, and other state
+2 business development programs;
+3 (i) (f) (i) except as provided in subsection (2)(i)(ii), 22.5% (2)(f)(ii), 10% to be distributed by the
+4 department to regional nonprofit tourism corporations in the ratio of the proceeds collected in each tourism
+5 region to the total proceeds collected statewide; and
+6 (ii) if 22.5% 10% of the proceeds collected annually within the limits of a city, consolidated city-
+7 county, resort area, or resort area district exceeds $35,000, 50% of the amount available for distribution to the
+8 regional nonprofit tourism corporation in the region where the city, consolidated city-county, resort area, or
+9 resort area district is located, to be distributed to the nonprofit convention and visitors bureau in that city,
+10 consolidated city-county, resort area, or resort area district.;
+11 (j) 0.5% to the state special revenue account provided for in 90-1-135 for use by the state-tribal
+12 economic development commission established in 90-1-131 for activities in the Indian tourism region;
+13 (k) 2.5% to the Montana historical interpretation state special revenue account established in 22-3-
+14 115;
+15 (l) 2.5% to the emergency lodging and recovery for victims of domestic violence or human
+16 trafficking account established in 44-4-1506;
+17 (m) 2% to the Montana heritage preservation and development account provided for in 22-3-1004;
+18 (n) any unspent funds from the accounts in subsections (2)(e) through (2)(h) must be deposited in
+19 the account of subsection (2)(e) by October 1 of each year; and
+20 (o) $250,000 in each year of the biennium beginning July 1, 2025, to the Montana heritage
+21 commission for projects at Reeder's Alley in Helena and Grace Methodist Church in Virginia City.
+22 (3) If a city, consolidated city-county, resort area, or resort area district qualifies under 15-68-
+23 820(5)(b)(iii) or this section for funds but fails to either recognize a nonprofit convention and visitors bureau or
+24 submit and gain approval for an annual marketing plan as required in 15-65-122, then those funds must be
+25 allocated to the regional nonprofit tourism corporation in the region in which the city, consolidated city-county,
+26 resort area, or resort area district is located.
+27 (4) If a regional nonprofit tourism corporation fails to submit and gain approval for an annual
+28 marketing plan as required in 15-65-122, then those funds otherwise allocated to the regional nonprofit tourism
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 corporation may be used by the department of commerce for tourism promotion and promotion of the state as a
+2 location for the production of motion pictures and television commercials.
+3 (5) The tax proceeds received that are transferred to a state special revenue account pursuant to
+4 subsections (2)(a) (2)(b) through (2)(c) and (2)(e) through (2)(i) (2)(d) and (2)(f) are statutorily appropriated to
+5 the entities as provided in 17-7-502.
+6 (6) The tax proceeds received that are transferred to state special revenue accounts pursuant to
+7 subsection (2)(e) are subject to appropriation by the legislature."
+8
+9 Section 5. Section 15-68-101, MCA, is amended to read:
+10 "15-68-101. Definitions. For purposes of this chapter, unless the context requires otherwise, the
+11 following definitions apply:
+12 (1) (a) "Accommodations" means short-term rentals or individual sleeping rooms, suites, camping
+13 spaces, or other units offered for overnight lodging periods of less than 30 days to the general public for
+14 compensation.
+15 (b) Accommodations include units located in property represented to the public as a hotel, motel,
+16 campground, resort, dormitory, condominium inn, dude ranch, guest ranch, hostel, public lodginghouse, bed
+17 and breakfast facility, vacation home, home, apartment, timeshare, room, or rooms rented by or on behalf of the
+18 owner or seller.
+19 (c) The term does not include:
+20 (i) a health care facility, as defined in 50-5-101;
+21 (ii) any facility owned by a corporation organized under Title 35, chapter 2 or 3;
+22 (iii) a facility that is used primarily by persons under 18 years of age for camping purposes; or
+23 (iv) rooms or spaces offered separately to the general public for nonlodging purposes, including
+24 meeting, conference, or banquet spaces.
+25 (2) (a) "Base rental charge" means the following:
+26 (i) charges for time of use of the rental vehicle and mileage, if applicable;
+27 (ii) charges accepted by the renter for insurance;
+28 (iii) charges for additional drivers or underage drivers; and
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 (iv) charges for child safety restraints, luggage racks, ski racks, or other accessory equipment for
+2 the rental vehicle.
+3 (b) The term does not include:
+4 (i) rental vehicle price discounts allowed and taken;
+5 (ii) rental charges or other charges or fees imposed on the rental vehicle owner or operator for the
+6 privilege of operating as a concessionaire at an airport terminal building;
+7 (iii) motor fuel;
+8 (iv) intercity rental vehicle drop charges; or
+9 (v) taxes imposed by the federal government or by state or local governments.
+10 (3) (a) "Campground" means a place used for public camping where persons may camp, secure
+11 tents, or park individual recreational vehicles for camping and sleeping purposes.
+12 (b) The term does not include that portion of a trailer court, trailer park, or mobile home park
+13 intended for occupancy by trailers or mobile homes for resident dwelling purposes for periods of 30 consecutive
+14 days or more.
+15 (4) "Engaging in business" means carrying on or causing to be carried on any activity with the
+16 purpose of receiving direct or indirect benefit.
+17 (5) (a) "Motor vehicle" means:
+18 (i) a light vehicle as defined in 61-1-101;
+19 (ii) a motorcycle as defined in 61-1-101;
+20 (iii) a motor-driven cycle as defined in 61-1-101;
+21 (iv) a quadricycle as defined in 61-1-101;
+22 (v) a motorboat or a sailboat as defined in 61-1-101; or
+23 (vi) an off-highway vehicle as defined in 23-2-801 that:
+24 (A) is rented for a period of not more than 30 days;
+25 (B) is rented without a driver, pilot, or operator; and
+26 (C) is designed to transport 15 or fewer passengers.
+27 (b) Motor vehicle includes:
+28 (i) a rental vehicle rented pursuant to a contract for insurance; and
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 (ii) a truck, trailer, or semitrailer that has a gross vehicle weight of less than 22,000 pounds, that is
+2 rented without a driver, and that is used in the transportation of personal property.
+3 (c) The term does not include farm vehicles, machinery, or equipment.
+4 (6) "Online hosting platform" means any person that provides an online application, software,
+5 website, or system through which a seller may advertise, rent, or furnish accommodations or rental vehicles
+6 and through which a purchaser may arrange for use of those accommodations or the use or lease of rental
+7 vehicles. Online hosting platforms include any online travel company or third-party reservation intermediary that
+8 facilitates the sale or use of accommodations or rental vehicles.
+9 (7) "Person" means an individual, estate, trust, fiduciary, corporation, partnership, limited liability
+10 company, limited liability partnership, online hosting platform, or any other legal entity.
+11 (8) "Purchaser" means a person to whom a sale of accommodations or a rental vehicle is made or
+12 to whom a service is furnished.
+13 (9) "Rental vehicle" means a motor vehicle that is used for or by a person other than the owner of
+14 the motor vehicle through an arrangement and for consideration.
+15 (10) "Retail sale" means any sale, lease, or rental for any purpose other than for resale, sublease,
+16 or subrent.
+17 (11) (a) "Sale" or "selling" means the rental or use of accommodations or rental vehicles for
+18 consideration or the performance of a service for consideration.
+19 (b) The term does not include providing accommodations to victims of domestic violence or human
+20 trafficking for grant money received pursuant to 44-4-1505.
+21 (12) (a) "Sales price" applies to the measure subject to the tax under Title 15, chapter 65, and this
+22 chapter and means the total amount paid by the purchaser in the form of consideration, including cash, credit,
+23 property, and services, for which sales of accommodations, rental vehicles, or services are provided, sold,
+24 leased, or rented or valued in money, whether received in money or otherwise, without any deduction for the
+25 following:
+26 (i) the seller's cost of the property sold;
+27 (ii) the cost of materials used, labor or service costs, interest, losses, all costs of transportation to
+28 the seller, all taxes imposed on the seller, and any other expense of the seller;
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 (iii) charges by the seller for any services necessary to complete the sale;
+2 (iv) delivery charges; or
+3 (v) installation charges.
+4 (b) The amount received for charges listed in subsections (12)(a)(ii) through (12)(a)(v) are
+5 excluded from the sales price if they are separately stated on the invoice, billing, or similar document given to
+6 the purchaser and the charge is not subject to subsection (12)(d).
+7 (c) The term does not include:
+8 (i) charges for meals, transportation, entertainment, or any other similar charges; or
+9 (ii) any taxes legally imposed directly on the consumer that are separately stated on the invoice,
+10 bill of sale, or similar document given to the purchaser.
+11 (d) Unless specifically excluded, sales price includes any separate charge or fee that a purchaser
+12 must pay to facilitate the sale or rental of the accommodations or rental vehicle, including a fee or a service,
+13 commission, or other charge by an online hosting platform.
+14 (13) "Sales tax" and "use tax" mean the applicable tax imposed by 15-68-102.
+15 (14) "Seller" means a person that makes sales of accommodations or rental vehicles, including an
+16 online hosting platform.
+17 (15) (a) "Service" means an activity that is engaged in for another person for consideration and that
+18 is distinguished from the sale or lease of accommodations or rental vehicles. Service includes activities
+19 performed by an online hosting platform.
+20 (b) In determining what a service is, the intended use, principal objective, or ultimate objective of
+21 the contracting parties is irrelevant.
+22 (16) "Short-term rental" means any individually or collectively owned single-family house or dwelling
+23 unit or any unit or group of units in a condominium, cooperative, timeshare, or owner-occupied residential home
+24 that is offered for a fee for 30 days or less.
+25 (17) "Short-term rental marketplace" means a person that provides a platform through which a seller
+26 or the authorized agent of the seller offers a short-term rental to an occupant.
+27 (18) "Timeshare" means any facility for which multiple parties or individuals own a right to use the
+28 facility for lodging purposes, and these parties or individuals do not hold claim to ownership of the physical
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 property."
+2
+3 Section 6. Section 17-7-502, MCA, is amended to read:
+4 "17-7-502. Statutory appropriations -- definition -- requisites for validity. (1) A statutory
+5 appropriation is an appropriation made by permanent law that authorizes spending by a state agency without
+6 the need for a biennial legislative appropriation or budget amendment.
+7 (2) Except as provided in subsection (4), to be effective, a statutory appropriation must comply with
+8 both of the following provisions:
+9 (a) The law containing the statutory authority must be listed in subsection (3).
+10 (b) The law or portion of the law making a statutory appropriation must specifically state that a
+11 statutory appropriation is made as provided in this section.
+12 (3) The following laws are the only laws containing statutory appropriations: 2-17-105; 5-11-120; 5-
+13 11-407; 5-13-403; 5-13-404; 7-4-2502; 7-4-2924; 7-32-236; 10-1-108; 10-1-1202; 10-1-1303; 10-2-603; 10-2-
+14 807; 10-3-203; 10-3-310; 10-3-312; 10-3-314; 10-3-316; 10-3-802; 10-4-304; 10-4-310; 15-1-121; 15-1-218; 15-
+15 6-407; 15-31-165; 15-31-1004; 15-31-1005; 15-35-108; 15-36-332; 15-37-117; 15-39-110; 15-65-121; 15-70-
+16 128; 15-70-131; 15-70-132; 15-70-433; 16-11-119; 16-11-509; 17-3-106; 17-3-212; 17-3-222; 17-3-241; 17-6-
+17 101; 17-6-214; 17-7-133; 17-7-215; 18-5-417; 18-11-112; 19-3-319; 19-3-320; 19-6-404; 19-6-410; 19-9-702;
+18 19-13-604; 19-17-301; 19-18-512; 19-19-305; 19-19-506; 19-20-604; 19-20-607; 19-21-203; 20-3-369; 20-7-
+19 1709; 20-8-107; 20-9-250; 20-9-516; 20-9-622; 20-15-328; 20-26-617; 20-26-1503; 22-1-327; 22-3-116; 22-3-
+20 117; [22-3-1004]; 23-4-105; 23-5-306; 23-5-409; 23-5-612; 23-7-301; 23-7-402; 30-10-1004; 33-22-1321; 37-1-
+21 125; 37-43-204; 37-50-209; 37-54-113; 39-71-503; 41-5-2011; 42-2-105; 44-4-1101; 44-4-1506; 44-12-213; 44-
+22 13-102; 53-1-109; 53-6-148; [53-6-152]; 53-9-113; 53-24-108; 53-24-206; 60-5-530; 60-11-115; 61-3-321; 61-3-
+23 415; 61-3-416; 67-1-309; 69-4-527; 75-1-1101; 75-5-1108; 75-6-214; 75-11-313; 75-11-708; 75-26-308; 76-13-
+24 150; 76-13-151; 76-13-417; 76-17-103; 77-1-108; 77-2-362; 80-2-222; 80-4-416; 80-11-518; 80-11-1006; 81-1-
+25 112; 81-1-113; 81-2-203; 81-7-106; 81-7-123; 81-10-103; 82-11-161; 85-20-1504; 85-20-1505; [85-25-102]; 87-
+26 1-603; 87-1-627; 87-5-909; 90-1-205; 90-1-504; 90-6-331; and 90-9-306.
+27 (4) There is a statutory appropriation to pay the principal, interest, premiums, and any costs or fees
+28 associated with issuing, paying, securing, redeeming, or defeasing all bonds, notes, or other obligations, as due
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 in the ordinary course or when earlier called for redemption or defeased, that have been authorized and issued
+2 pursuant to the laws of Montana. Agencies that have entered into agreements authorized by the laws of
+3 Montana to pay the state treasurer, for deposit in accordance with 17-2-101 through 17-2-107, as determined
+4 by the state treasurer, an amount sufficient to pay the principal and interest as due on the bonds or notes have
+5 statutory appropriation authority for the payments. (In subsection (3): pursuant to sec. 10, Ch. 360, L. 1999, the
+6 inclusion of 19-20-604 terminates contingently when the amortization period for the teachers' retirement
+7 system's unfunded liability is 10 years or less; pursuant to sec. 73, Ch. 44, L. 2007, the inclusion of 19-6-410
+8 terminates contingently upon the death of the last recipient eligible under 19-6-709(2) for the supplemental
+9 benefit provided by 19-6-709; pursuant to sec. 5, Ch. 383, L. 2015, the inclusion of 85-25-102 is effective on
+10 occurrence of contingency; pursuant to sec. 10, Ch. 374, L. 2017, the inclusion of 76-17-103 terminates June
+11 30, 2027; pursuant to secs. 11, 12, and 14, Ch. 343, L. 2019, the inclusion of 15-35-108 terminates June 30,
+12 2027; pursuant to sec. 1, Ch. 408, L. 2019, the inclusion of 17-7-215 terminates June 30, 2029; pursuant to
+13 secs. 1, 2, 3, Ch. 139, L. 2021, the inclusion of 53-9-113 terminates June 30, 2027; pursuant to sec. 8, Ch. 200,
+14 L. 2021, the inclusion of 10-4-310 terminates July 1, 2031; pursuant to secs. 3, 4, Ch. 404, L. 2021, the
+15 inclusion of 30-10-1004 terminates June 30, 2027; pursuant to secs. 5 and 12, Ch. 563, L. 2021, the inclusion
+16 of 22-3-1004 is effective July 1, 2027; pursuant to sec. 1, Ch. 20, L. 2023, sec. 2, Ch. 20, L. 2023, and sec. 3,
+17 Ch. 20, L. 2023, the inclusion of 81-1-112, 81-1-113, and 81-7-106 terminates June 30, 2029; pursuant to sec.
+18 2, Ch. 374, L. 2023, the inclusion of 10-3-802 terminates June 30, 2031; pursuant to sec. 12, Ch. 558, L. 2023,
+19 the inclusion of 20-9-250 terminates December 31, 2029; pursuant to sec. 4, Ch. 621, L. 2023, the inclusion of
+20 22-1-327 terminates July 1, 2029; pursuant to sec. 24, Ch. 722, L. 2023, the inclusion of 17-7-133 terminates
+21 June 30, 2027; pursuant to sec. 5, Ch. 129, L. 2025, the inclusion of 37-1-125 terminates June 30, 2031;
+22 pursuant to sec. 1, Ch. 181, L. 2025, and sec. 3, Ch. 181, L. 2025, the inclusion of 90-6-331 terminates June
+23 30, 2035; pursuant to sec. 19, Ch. 420, L. 2025, the inclusion of 53-6-152 is effective on occurrence of
+24 contingency; pursuant to sec. 20, Ch. 420, L. 2025, the inclusion of 53-6-152 is void on occurrence of
+25 contingency; pursuant to sec. 21, Ch. 420, L. 2025, the inclusion of 53-6-152 terminates June 30, 2033; and
+26 pursuant to sec. 5, Ch. 645, L. 2025, the inclusion of 33-22-1321 terminates June 30, 2031.)"
+27
+28 Section 7. Section 90-1-135, MCA, is amended to read:
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1 "90-1-135. Special revenue accounts. (1) There is a state special revenue account in the state
+2 treasury for the receipt of state and private funds and a federal special revenue account in the state treasury for
+3 the receipt of federal funds for expenditure by the state-tribal economic development commission established in
+4 90-1-131.
+5 (2) Money in the state special revenue account from proceeds distributed under 15-65-121 and 15-
+6 68-820 is to be used for activities for the Indian tourism region, defined in 15-65-101.
+7 (3) Except as provided in subsection (2), money in the accounts established in subsection (1) must
+8 be used to pay the commission's administrative costs.
+9 (4) Money in the accounts that is not expended for the purposes identified in subsection (2) or (3)
+10 may be used for other purposes that the commission considers prudent or necessary.
+11 (5) Interest and income earned on the money in the accounts must be deposited in the accounts
+12 for the commission's use."
+13
+14 NEW SECTION. Section 8. Repealer. The following sections of the Montana Code Annotated are
+15 repealed:
+16 22-3-115. Montana historical interpretation state special revenue account.
+17 44-4-1505. Emergency lodging and recovery program for victims of domestic violence or human trafficking
+18 -- reimbursement -- rulemaking -- definitions.
+19 44-4-1506. Emergency lodging and recovery for victims of domestic violence or human trafficking account.
+20
+21 NEW SECTION. Section 9. Notification to tribal governments. The secretary of state shall send a
+22 copy of [this act] to each federally recognized tribal government in Montana.
+23
+24 NEW SECTION. Section 10. Codification instruction. (1) [Section 1] is intended to be codified as
+25 an integral part of Title 15, chapter 65, part 1, and the provisions of Title 15, chapter 65, part 1, apply to [section
+26 1].
+27 (2) [Section 2] is intended to be codified as an integral part of Title 7, chapter 6, part 25, and the
+28 provisions of Title 7, chapter 6, part 25, apply to [section 2].
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC0695.1
+1
+2 NEW SECTION. Section 11. Effective date. [This act] is effective July 1, 2027.
+3 - END -
+- 12 - Authorized Print Version – ****

@@ -1,0 +1,312 @@
+Title: 
+Official Title: 
+Source: versions - LC1426.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1426.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING THE PROPERTY TAXATION OF CERTAIN DATA
+5 CENTERS; REMOVING THE CLASS SEVENTEEN CLASSIFICATION FOR QUALIFIED DATA CENTERS;
+6 AMENDING SECTIONS 7-15-4286, 15-6-156, 15-23-101, 15-24-1401, AND 69-3-224, MCA; REPEALING
+7 SECTION 15-6-162, MCA; AND PROVIDING A DELAYED EFFECTIVE DATE.”
+8
+9 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+10
+11 Section 1. Section 7-15-4286, MCA, is amended to read:
+12 "7-15-4286. Procedure to determine and disburse tax increment -- remittance of excess portion
+13 of tax increment for targeted economic development district. (1) (a) Except as provided in subsection
+14 (1)(b), mill rates of taxing bodies for taxes levied after the effective date of the tax increment provision must be
+15 calculated on the basis of the sum of the taxable value, as shown by the last equalized assessment roll, of all
+16 taxable property located outside the urban renewal area or targeted economic development district and the
+17 base taxable value of all taxable property located within the area or district. The mill rate determined must be
+18 levied against the sum of the actual taxable value of all taxable property located within as well as outside the
+19 area or district.
+20 (b) If a mill levy is excluded from the tax increment calculation pursuant to subsections (2)(b)
+21 through (2)(d), the calculation pursuant to subsection (1)(a) must use the total taxable value of all property
+22 located within the area or district.
+23 (2) (a) Except as provided in 15-6-162 and subsections (2)(b) through (2)(d) and (3), the tax
+24 increment, if any, received in each year from the levy of the combined mill rates of all the affected taxing bodies
+25 against the incremental taxable value within the area or district must be paid into a special fund held by the
+26 treasurer of the local government and used as provided in 7-15-4282 through 7-15-4294.
+27 (b) For targeted economic development districts and urban renewal areas created before April 6,
+28 2017, the combined mill rates used to calculate the tax increment may not include the mill rates for the
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 university system mills levied pursuant to 15-10-109 and 20-25-439.
+2 (c) For targeted economic development districts created on or after April 6, 2017, and before July
+3 1, 2022, and urban renewal areas created on or after April 6, 2017, the combined mill rates used to calculate
+4 the tax increment may not include mill rates for:
+5 (i) the university system mills levied pursuant to 15-10-109 and 20-25-439; and
+6 (ii) a new mill levy approved by voters as provided in 15-10-425 after the adoption of a tax
+7 increment provision.
+8 (d) For targeted economic development districts created after June 30, 2022, the combined mill
+9 rates used to calculate the tax increment may not include mill rates for:
+10 (i) the university system mills levied pursuant to 15-10-109 and 20-25-439;
+11 (ii) one-half of the elementary, high school, and state equalization mills levied pursuant to 20-9-
+12 331, 20-9-333, and 20-9-360;
+13 (iii) a new mill levy approved by voters as provided in 15-10-425 after the adoption of a tax
+14 increment provision; and
+15 (iv) any portion of an existing mill levy designated by the local government as excluded from the tax
+16 increment.
+17 (3) (a) Subject to 7-15-4287 and subsection (3)(b) of this section, a targeted economic
+18 development district with a tax increment provision adopted after October 1, 2019, may expend or accumulate
+19 tax increment for:
+20 (i) the payment of the costs listed in 7-15-4288;
+21 (ii) the cost of issuing bonds; or
+22 (iii) any pledge to the payment of the principal of any premium, if any, and interest on the bonds
+23 issued pursuant to 7-15-4289 and sufficient to fund any reserve fund in respect of the bonds in an amount not
+24 to exceed 125% of the maximum principal and interest on the bonds in any year during the term of the bonds.
+25 (b) Any excess tax increment remaining after the use or accumulation of funds as set forth in
+26 subsection (3)(a) must be:
+27 (i) remitted to each taxing jurisdiction for which the mill rates are included in the calculation of the
+28 tax increment as provided in subsections (1) and (2); and
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 (ii) proportional to the taxing jurisdiction's share of the total mills levied.
+2 (c) A targeted economic development district is not subject to the provisions of this subsection (3)
+3 if bonds have not been issued to finance the project.
+4 (4) Any portion of the excess tax increment remitted to a school district pursuant to subsection (3)
+5 is subject to the provisions of 7-15-4291(2) through (5).
+6 (5) The balance of the taxes collected in each year must be paid to each of the taxing bodies as
+7 otherwise provided by law."
+8
+9 Section 2. Section 15-6-156, MCA, is amended to read:
+10 "15-6-156. Class thirteen property -- description -- taxable percentage. (1) Except as provided in
+11 subsections (2)(a) through (2)(i) (2)(h), class thirteen property includes:
+12 (a) electrical generation facilities, except wind generation facilities, biomass generation facilities,
+13 and energy storage facilities classified under 15-6-157, of a centrally assessed electric power company;
+14 (b) electrical generation facilities, except wind generation facilities, biomass generation facilities,
+15 and energy storage facilities classified under 15-6-157, owned or operated by an exempt wholesale generator
+16 or an entity certified as an exempt wholesale generator pursuant to 42 U.S.C. 16451;
+17 (c) noncentrally assessed electrical generation facilities, except wind generation facilities, biomass
+18 generation facilities, and energy storage facilities classified under 15-6-157, owned or operated by any
+19 electrical energy producer; and
+20 (d) allocations of centrally assessed telecommunications services companies; and
+21 (e) dedicated communications infrastructure or electrical generation systems described in 15-6-
+22 162(5) for which construction commenced after June 30, 2037, or for which the 10-year period provided for in
+23 15-6-162(5) has expired.
+24 (2) Class thirteen property does not include:
+25 (a) property owned by cooperative rural electric cooperative associations classified under 15-6-
+26 135;
+27 (b) property owned by cooperative rural electric cooperative associations classified under 15-6-137
+28 or 15-6-157;
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 (c) allocations of electric power company property under 15-6-141;
+2 (d) electrical generation facilities included in another class of property;
+3 (e) property owned by cooperative rural telephone associations and classified under 15-6-135;
+4 (f) property owned by organizations providing telecommunications services and classified under
+5 15-6-135;
+6 (g) generation facilities that are exempt under 15-6-225;
+7 (h) qualified data centers classified under 15-6-162; and
+8 (i) (h) property classified under 15-6-163.
+9 (3) For the purposes of this section, the following definitions apply:
+10 (a) (i) "Electrical generation facilities" means any combination of a physically connected generator
+11 or generators, associated prime movers, and other associated property, including appurtenant land and
+12 improvements and personal property, that are normally operated together to produce electric power. The term
+13 includes but is not limited to generating facilities that produce electricity from coal-fired steam turbines, oil or
+14 gas turbines, turbine generators that are driven by falling water, or solar panel systems.
+15 (ii) The term does not include electrical generation facilities used for noncommercial purposes or
+16 exclusively for agricultural purposes.
+17 (iii) (A) The term also does not include a qualifying facility certified by the federal energy regulatory
+18 commission.
+19 (B) To qualify for consideration of an abatement as allowed in 15-24-1402, the requesting entity
+20 must disclose, in writing, its intent to request certification as a qualifying facility to the governing body.
+21 (C) If the intent is not disclosed and an abatement granted, abatement may be rescinded by the
+22 governing body.
+23 (D) Certified qualifying facilities are classified under 15-6-134 and 15-6-138.
+24 (iv) The term also does not include a facility that is owned and operated by a person not primarily
+25 engaged in the generation or sale of electricity other than power from a small power production facility and
+26 classified under 15-6-134 and 15-6-138.
+27 (b) (i) "Fiber optic or coaxial cable" means any fiber optic or coaxial cable, including all capitalized
+28 costs associated with installing and placing in service the fiber optic or coaxial cable, and other property that is
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 normally operated when installing and placing in service fiber optic or coaxial cable to deliver digital
+2 communication and access to the internet.
+3 (ii) The term does not include routers, head-end equipment, central office equipment and other
+4 electronics, or hardware or software not directly associated with installing and placing in service fiber optic or
+5 coaxial cable or the buildings used to house equipment.
+6 (c) (i) "Wireless infrastructure" means signal transmission facilities and associated network
+7 equipment, including all capitalized costs associated with installing and placing these facilities and network
+8 equipment in service, together with other property that is directly associated with providing wireless service to
+9 customers and which includes power equipment, cables, lines, radios, antennas, transceivers, shelters, and
+10 towers.
+11 (ii) The term does not include central office equipment and other electronics or hardware or
+12 software not directly associated with installing and placing wireless infrastructure into service.
+13 (4) (a) Except as provided in subsections subsection (4)(b) and (4)(c), class thirteen property is
+14 taxed at 6% of its market value.
+15 (b) (i) Except as provided in subsection (4)(b)(ii), fiber optic or coaxial cable installed and placed in
+16 service on or after July 1, 2021, and wireless infrastructure placed in service on or after July 1, 2025, is exempt
+17 from taxation for a period of 5 years starting from the date the fiber optic or coaxial cable or wireless
+18 infrastructure was placed in service, after which the property exemption is phased out at a rate of 20% a year,
+19 with the property being assessed at 100% of its taxable value after a 10-year period. In order to maintain the
+20 exemption, the owner of fiber optic or coaxial cable or wireless infrastructure shall reinvest the tax savings from
+21 the exemption by installing and placing in service new fiber optic or coaxial cable or wireless infrastructure in
+22 Montana within 2 years from the date the owner first claimed the exemption provided for in this subsection
+23 (4)(b) without charging those costs to the consumer. The cost of installing or placing into service fiber optic or
+24 coaxial cable or wireless infrastructure with the reinvested tax savings without charging those costs to the
+25 consumer must be equal to or greater than the value of the tax savings received from the tax incentive.
+26 (ii) Fiber optic or coaxial cable installed using federal funds received pursuant to Section 9901 of
+27 the American Rescue Plan Act is not eligible for exemption from taxation under this section.
+28 (iii) An entity that claims a tax exemption under this subsection (4)(b) shall maintain adequate
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 books and records demonstrating the investment the owner made when installing and placing in service fiber
+2 optic or coaxial cable or wireless infrastructure in Montana. The property owners shall make those records
+3 available to the department for inspection upon request.
+4 (c) Property described in subsection (1)(e) is taxed at half the rate provided for in subsection (4)(a)
+5 for 10 years after the 10-year period provided for in 15-6-162(5) has expired.
+6 (5) (a) The property taxes exempted from taxation by subsection (4)(b) are subject to termination
+7 or recapture if the department determines that the owner failed to install and place in service new coaxial or
+8 fiber cable or wireless infrastructure in Montana as provided in subsection (4)(b) or otherwise violates the
+9 provisions of this section.
+10 (b) Upon notice from the department that the owner's exemption has terminated, any local
+11 governing body may recapture taxes previously exempted in that jurisdiction, plus interest and penalties for
+12 nonpayment of property taxes as provided in 15-16-102, during any tax year in which an exemption under the
+13 provisions of this section was improper. Any recapture must occur within 10 years after the end of the calendar
+14 year in which the exemption was first claimed.
+15 (c) The recapture of abated taxes may be canceled, in whole or in part, if the local governing body
+16 determines that the taxpayer's failure to meet the requirements is a result of circumstances beyond the control
+17 of the taxpayer."
+18
+19 Section 3. Section 15-23-101, MCA, is amended to read:
+20 "15-23-101. Properties centrally assessed -- valuation cycles. (1) The department shall centrally
+21 assess:
+22 (a) the railroad transportation property of railroads and railroad car companies operating in more
+23 than one county in the state or more than one state;
+24 (b) property owned by a corporation or other person operating a single and continuous property
+25 operated in more than one county or more than one state including but not limited to:
+26 (i) telegraph, telephone, microwave, and electric power or transmission lines;
+27 (ii) rate-regulated natural gas transmission or oil transmission pipelines regulated by the public
+28 service commission or the federal energy regulatory commission;
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 (iii) common carrier pipelines as defined in 69-13-101;
+2 (iv) natural gas distribution utilities;
+3 (v) the gas gathering facilities specified in 15-6-138(5);
+4 (vi) the dedicated communications infrastructure specified in 15-6-162(5);
+5 (vii) (vi) canals, ditches, flumes, or like properties; and
+6 (viii) (vii) if congress passes legislation that allows the state to tax property owned by an agency
+7 created by congress to transmit or distribute electrical energy, property constructed, owned, or operated by a
+8 public agency created by congress to transmit or distribute electrical energy produced at privately owned
+9 generating facilities, not including rural electric cooperatives;
+10 (c) all property of scheduled airlines;
+11 (d) the net proceeds of mines, except bentonite mines;
+12 (e) the gross proceeds of coal mines; and
+13 (f) property described in subsections (1)(a) and (1)(b) that is subject to the provisions of Title 15,
+14 chapter 24, part 12.
+15 (2) Beginning January 1, 2024, the The department shall centrally assess property as provided in
+16 this subsection.
+17 (a) The department shall centrally assess annually the property described in subsections (1)(a),
+18 (1)(d), (1)(e), and (1)(f).
+19 (b) The department shall centrally assess once every 2 years in odd-numbered years:
+20 (i) telegraph, telephone, and microwave property described in subsection (1)(b)(i);
+21 (ii) the allocations of centrally assessed telecommunication services companies; and
+22 (iii) the property described in subsections (1)(b)(ii), (1)(b)(iii), and (1)(b)(v), and (1)(b)(vi).
+23 (c) The department shall centrally assess once every 2 years in even-numbered years:
+24 (i) electric power or transmission lines property described in subsection (1)(b)(i);
+25 (ii) property described in subsections (1)(b)(iv) and (1)(c); and
+26 (iii) centrally assessed property not otherwise provided for in subsection (2)(a) or (2)(b)."
+27
+28 Section 4. Section 15-24-1401, MCA, is amended to read:
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 "15-24-1401. Definitions. The following definitions apply to 15-24-1402 unless the context requires
+2 otherwise:
+3 (1) "Expansion" means that the industry has added or will add at least $50,000 worth of qualifying
+4 improvements or modernized processes to its property within the same jurisdiction either in the first tax year in
+5 which the benefits provided for in 15-24-1402 are to be received or in the preceding tax year.
+6 (2) "Industry" includes but is not limited to a firm that:
+7 (a) engages in the mechanical or chemical transformation of materials or substances into products
+8 in the manner defined as manufacturing in the North American Industry Classification System Manual prepared
+9 by the United States office of management and budget;
+10 (b) engages in the extraction or harvesting of minerals, ore, or forestry products;
+11 (c) engages in the processing of Montana raw materials such as minerals, ore, agricultural
+12 products, and forestry products;
+13 (d) engages in the transportation, warehousing, or distribution of commercial products or materials
+14 if 50% or more of the industry's gross sales or receipts are earned from outside the state;
+15 (e) earns 50% or more of its annual gross income from out-of-state sales;
+16 (f) engages in the production of electrical energy in an amount of 1 megawatt or more by means
+17 of an alternative renewable energy source as defined in 15-6-225;
+18 (g) operates a qualified data center or dedicated communications infrastructure classified under
+19 15-6-162; or
+20 (h) (g) operates a green hydrogen facility, green hydrogen pipeline, or green hydrogen storage system
+21 as defined in 15-6-163.
+22 (3) "New" means that the firm is new to the jurisdiction approving the resolution provided for in 15-
+23 24-1402(2) and has invested or will invest at least $125,000 worth of qualifying improvements or modernized
+24 processes in the jurisdiction either in the first tax year in which the benefits provided for in 15-24-1402 are to be
+25 received or in the preceding tax year.
+26 (4) "Qualifying" means meeting all the terms, conditions, and requirements for a reduction in
+27 taxable value under 15-24-1402 and this section."
+28
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 Section 5. Section 69-3-224, MCA, is amended to read:
+2 "69-3-224. Sale of power produced by data center. (1) If electrical power produced by a generator
+3 owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed
+4 the cost of production.
+5 (2) The cost of production includes:
+6 (a) the capital cost of constructing the generator;
+7 (b) depreciation;
+8 (c) wages, salaries, and employee benefits of personnel located at the generator who operate and
+9 maintain the facility;
+10 (d) fuel;
+11 (e) operating supplies and materials;
+12 (f) utilities; and
+13 (g) contracted services necessary to operate and maintain the generator.
+14 (3) The cost of the production does not include:
+15 (a) any cost for corporation administration;
+16 (b) travel; or
+17 (c) corporate legal services.
+18 (4) The public utility or electric cooperative has the right to annually audit the operating costs of the
+19 generator at the utility's sole expense.
+20 (5) As used in this section:
+21 (a) "Electric cooperative" has the same meaning as "cooperative" as provided in 35-18-102.
+22 (b) "Public utility" has the same meaning as provided in 69-3-101.
+23 (c) (i) "Qualified data center" has the same meaning as provided in 15-6-162 means the land,
+24 improvements, and personal property of a facility designed or modified to house networked computers or
+25 equipment supporting computing, networking, or data storage that is composed of one or more buildings under
+26 single ownership, provided that a single ownership entity includes a wholly owned subsidiary or a parent
+27 company with 100% ownership interest, on contiguous parcels of land that consist of at least:
+28 (A) 300,000 square feet, in which the total cost of land, improvements, personal property, and
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1426.1
+1 software is at least $150 million with construction commencing after June 30, 2017; or
+2 (B) 25,000 square feet of new or expanded area, in which the total cost of land, improvements,
+3 personal property, and software is at least $50 million invested during a 48-month period with construction
+4 commencing after January 1, 2019.
+5 (ii) The term includes but is not limited to:
+6 (A) cooling systems, cooling towers, and other temperature infrastructure;
+7 (B) power infrastructure for transformation, distribution, or management of electricity used for the
+8 maintenance and operation of the facility, including:
+9 (I) exterior dedicated business-owned substations;
+10 (II) backup power generation systems, battery systems, and related infrastructure; and
+11 (III) electrical generation and storage systems that commence operation after May 13, 2025, and
+12 are located on the facility side of the utility meter and primarily used by a qualified data center for onsite power;
+13 or
+14 (C) any other equipment necessary for the maintenance and operation of the facility."
+15
+16 NEW SECTION. Section 6. Repealer. The following section of the Montana Code Annotated is
+17 repealed:
+18 15-6-162. Class seventeen property -- description -- taxable percentage.
+19
+20 NEW SECTION. Section 7. Effective date. [This act] is effective January 1, 2028
+21 - END -
+- 10 - Authorized Print Version – ****

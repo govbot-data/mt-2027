@@ -1,0 +1,65 @@
+Title: 
+Official Title: 
+Source: versions - LC2213.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2213.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROHIBITING A RETIRED JUDGE OR JUSTICE FROM SERVING
+5 IN ANY CASE IN WHICH A PARTY CHALLENGES THE CONSTITUTIONALITY OF A STATE STATUTE;
+6 AMENDING SECTIONS 3-5-202 AND 19-5-103, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 3-5-202, MCA, is amended to read:
+11 "3-5-202. Qualifications and residence. (1) A person is not eligible for the office of judge of a district
+12 court unless the person is a citizen of the United States, has resided in the state 2 years immediately before
+13 taking office, and has been admitted to practice law in Montana for at least 5 years prior to the date of
+14 appointment or election.
+15 (2) A judge of a district court need not be a resident of the district for which the judge is elected or
+16 appointed at the time of election or appointment, but after election or appointment, the judge must reside in the
+17 district for which the judge is elected or appointed during the judge's term of office.
+18 (3) A retired judge or justice is not eligible to serve in any case in which a party challenges the
+19 constitutionality of a state statute."
+20
+21 Section 2. Section 19-5-103, MCA, is amended to read:
+22 "19-5-103. Call of retired judges and justices and inactive vested members for duty --
+23 exception. (1) (a) If Except as provided in subsection (2), if physically and mentally able, a retired judge or
+24 justice who has voluntarily retired after at least 8 years of service is subject to call for duty by the chief justice to
+25 aid and assist any district court or any water court under directions that the chief justice may give or to serve as
+26 water judge.
+27 (b) When called, a retired judge's or justice's duties include the examination of the facts, cases,
+28 and authorities cited and the preparation of opinions for and on behalf of the court to which the judge or justice
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2213.1
+1 is called to serve. The opinions, when and if and to the extent approved by the court, may be ordered by the
+2 court to constitute the opinion of the court. The court and the retired judge or justice may, subject to any rule
+3 that the supreme court may adopt, perform any duties that are not inconsistent with the constitution of the state.
+4 (2) A retired judge or justice may not aid and assist in any case in which a party challenges the
+5 constitutionality of a state statute.
+6 (2) (3) (a) A retired judge or justice, when called to duty, must be reimbursed for actual expenses, if
+7 any, in responding to the call.
+8 (b) In addition, a retired judge or justice is entitled to receive compensation in an amount equal to:
+9 (i) the daily salary then currently applicable to the judicial position in which the duty is rendered for
+10 each day of duty rendered, up to a total of 180 days in a calendar year; and
+11 (ii) for each day of duty after 180 days in a calendar year, one-twentieth of the monthly salary then
+12 currently applicable to the judicial position in which the duty is rendered minus an amount equal to one-
+13 twentieth of the monthly retirement benefit that the retired judge or justice is receiving, if any.
+14 (3) (4) A judge or justice who is an inactive vested member, who has voluntarily discontinued service
+15 as an active judge after at least 8 years of service, and who, by reason of age, is not eligible to receive a
+16 retirement benefit under this chapter may be called for duty as provided in subsection (1). A judge or justice
+17 called to duty under this subsection must be reimbursed as provided in subsection (2)(a) (3)(a) and
+18 compensated as provided in subsection (2)(b)(i) (3)(b)(i) regardless of the number of days served in a calendar
+19 year."
+20
+21 NEW SECTION. Section 3. Effective date. [This act] is effective on passage and approval.
+22 - END -
+- 2 - Authorized Print Version – ****

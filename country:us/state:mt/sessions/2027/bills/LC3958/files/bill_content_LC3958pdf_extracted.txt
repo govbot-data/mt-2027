@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - LC3958.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC3958.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT PROVIDING A SUPPLEMENTAL APPROPRIATION TO THE
+5 OFFICE OF PUBLIC INSTRUCTION FOR FULFILLMENT OF CONTRACTED EDUCATIONAL PROGRAM
+6 AGREEMENTS; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+7
+8 WHEREAS, the 2023 Legislature passed House Bill 171, which amended section 20-7-435, MCA, to
+9 provide "Funding of educational programs for eligible children receiving in-state inpatient treatment of serious
+10 emotional disturbances"; and
+11 WHEREAS, the Office of Public Instruction has contracted with five in-state facilities to provide
+12 educational services to inpatient Montana children; and
+13 WHEREAS, section 20-7-435(3)(b), MCA, directs that the Superintendent of Public Instruction shall
+14 fulfill payments to each facility "from appropriations provided for the purposes of this section"; and
+15 WHEREAS, if a facility is unable to provide an appropriate educational opportunity, the Superintendent
+16 of Public Instruction shall, from appropriations provided, provide an appropriate education; and
+17 WHEREAS, contracted facilities have expressed to the superintendent that the funding from the Office
+18 of Public Instruction is necessary for the continued functioning of their educational services; and
+19 WHEREAS, section 20-7-435(4), MCA, prohibits facilities from charging a supplemental fee or tuition,
+20 thereby enforcing reliance on funding from the Office of Public Instruction; and
+21 WHEREAS, failure to fund contracted education programs would result in closure of educational
+22 programs; and
+23 WHEREAS, approximately 300 high-needs children are reliant on the contracted facilities education
+24 programs to receive an appropriate and functional education during in-patient treatment; and
+25 WHEREAS, section 20-7-435(3)(e), MCA, directs that the Office of Public Instruction shall request the
+26 state budget director to submit a request for a supplemental appropriation if appropriated funds are insufficient.
+27
+28 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC3958.1
+1
+2 NEW SECTION. Section 1. Supplemental appropriation. There is appropriated $3,620,000 from
+3 the general fund to the office of public instruction for the biennium ending June 30, 2027, to provide
+4 supplemental funding for fiscal year 2027 for the fulfillment of contracted educational program agreements for
+5 the education of eligible in-state inpatient children, in accordance with 20-7-435.
+6
+7 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+8 - END -
+- 2 - Authorized Print Version – ****

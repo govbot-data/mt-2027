@@ -1,0 +1,1444 @@
+Title: 
+Official Title: 
+Source: versions - LC1838.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1838.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT GENERALLY REVISING SCHOOL FUNDING LAWS; REPLACING
+5 THE COUNTYWIDE LEVY SUPPORTED BY GUARANTEED TAX BASE AID TO SUPPORT THE BASE
+6 BUDGETS OF SCHOOL DISTRICTS WITH A SCHOOL DISTRICT BASE LEVY SUPPORTED BY
+7 GUARANTEED TAX BASE AID; REVISING REQUIRED TUITION PAYMENTS TO REFLECT THE DISTRICT
+8 BASE LEVY; REVISING THE USE OF VARIOUS FORMS OF NONLEVY REVENUE IN RELATION TO
+9 SCHOOL DISTRICT GENERAL FUND BUDGETS; REPLACING COUNTY GUARANTEED TAX BASE AID
+10 WITH DISTRICT GUARANTEED TAX BASE AID IN SUPPORT OF DISTRICT BASE LEVIES; REVISING
+11 GUARANTEED TAX BASE AID LAWS; REVISING THE DUTIES OF TRUSTEES, DISTRICT CLERKS,
+12 COUNTY SUPERINTENDENTS, AND COUNTY TREASURERS AS RELATED TO THE NEW DISTRICT
+13 LEVY; PROVIDING DEFINITIONS; AMENDING SECTIONS 7-15-4291, 15-1-402, 20-3-209, 20-3-324, 20-5-
+14 323, 20-5-324, 20-6-702, 20-9-101, 20-9-104, 20-9-131, 20-9-141, 20-9-212, 20-9-235, 20-9-306, 20-9-308, 20-
+15 9-310, 20-9-326, 20-9-336, 20-9-366, 20-9-367, 20-9-368, 20-9-369, AND 20-9-515, MCA; REPEALING
+16 SECTION 20-9-362, MCA; AND PROVIDING AN APPLICABILITY DATE.”
+17
+18 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+19
+20 NEW SECTION. Section 1. Exclusion of certain property subject to property tax protest --
+21 guaranteed tax base -- tax refund. (1) A school district that has centrally assessed property subject to
+22 pending property tax protests shall, prior to February 1 of each year, elect whether to waive the school district's
+23 right to receive its portion of protested taxes under 15-1-402(5)(b) for the previous year.
+24 (2) If the school district elects to waive its right to its portion of the protested taxes under
+25 subsection (1), the district's guaranteed tax base aid calculated under 20-9-366 must be determined based on
+26 the total taxable value of property in the school district less the taxable value of the centrally assessed property
+27 for which a school district waived its right to receive its portion of protested taxes. Upon settlement or other
+28 resolution of the protest, the department is responsible for refunding protested taxes or paying any other costs
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 due the protesting taxpayer and retaining any portion of protested taxes that would have been distributed to the
+2 school district for each year the school district has elected to waive receiving its portion of the protested taxes.
+3 (3) For the purpose of this section, "centrally assessed property" means property that is centrally
+4 assessed pursuant to 15-23-101 and industrial property that is assessed annually by the department.
+5
+6 Section 2. Section 7-15-4291, MCA, is amended to read:
+7 "7-15-4291. Voluntary agreement to remit unused portion of urban renewal district tax
+8 increments. (1) Subject to subsections (2) through (5), a local government with an urban renewal district
+9 containing a tax increment provision may enter into an agreement to remit any portion of the annual tax
+10 increment not currently required for the payment of the costs listed in 7-15-4288 or pledged to the payment of
+11 the principal of premiums, if any, and interest on the bonds referred to in 7-15-4289. The remittance agreement
+12 must:
+13 (a) provide for remittance to each taxing jurisdiction for which the mill rates are included in the
+14 calculation of the tax increment as provided in 7-15-4286(1) and (2); and
+15 (b) require that the remittance be proportional to the taxing jurisdiction's share of the total mills
+16 levied.
+17 (2) Any portion of the increment remitted to a school district pursuant to 7-15-4286(3) or this
+18 section:
+19 (a) must be used to reduce property taxes or designated as operating reserve pursuant to 20-9-
+20 104 for the fiscal year following the fiscal year in which the remittance was received;
+21 (b) must be deposited in one or more of the following funds that has a mill levy for the current
+22 school year, subject to the provisions of Title 20 and this section:
+23 (i) general fund;
+24 (ii) bus depreciation reserve fund;
+25 (iii) debt service fund;
+26 (iv) building reserve fund;
+27 (v) technology acquisition and depreciation fund; and
+28 (c) may not be transferred to any fund.
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (3) The remittance will not reduce the levy authority of the school district receiving the remittance
+2 in years subsequent to the time period established by subsection (2)(a).
+3 (4) Any portion of the increment remitted to a school district and deposited into in the general fund
+4 must be designated as operating reserve pursuant to 20-9-104 or used to reduce the BASE budget levy or the
+5 over-BASE budget levy in the following fiscal year.
+6 (5) If a school district does not utilize the remitted portion to reduce property taxes or designate the
+7 remittance as operating reserve within the time period established by subsection (2)(a), the unused portion
+8 must be remitted as follows:
+9 (a) if the area or district is in existence at the time of the remittance, the portion is distributed to the
+10 special fund in 7-15-4286(2)(a) and used as provided in 7-15-4282 through 7-15-4294; or
+11 (b) if the area or district is not in existence at the time of the remittance, the portion is distributed
+12 pursuant to 7-15-4292(2)(a)."
+13
+14 Section 3. Section 15-1-402, MCA, is amended to read:
+15 "15-1-402. Payment of property taxes or fees under protest. (1) (a) The person upon whom a
+16 property tax or fee is being imposed under this title may, before the property tax or fee becomes delinquent,
+17 pay under written protest that portion of the property tax or fee protested.
+18 (b) The protested payment must:
+19 (i) must be made to the officer designated and authorized to collect it;
+20 (ii) must specify the grounds of protest; and
+21 (iii) may not exceed the difference between the payment for the immediately preceding tax year
+22 and the amount owing in the tax year protested unless a different amount results from the specified grounds of
+23 protest, which may include but are not limited to changes in assessment due to reappraisal under 15-7-111.
+24 (c) If the protested property tax or fee is on property that is subject to central assessment pursuant
+25 to 15-23-101, the person shall report to the department the grounds of the protest and the amount of the
+26 protested payment for each county in which a protested payment was made.
+27 (2) A person appealing a property tax or fee pursuant to Title 15, chapter 2 or 15, including a
+28 person appealing a property tax or fee on property that is annually assessed by the department or subject to
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 central assessment pursuant to 15-23-101, shall pay the tax or fee under protest when due in order to receive a
+2 refund. If the tax or fee is not paid under protest when due, the appeal or mediation may continue but a tax or
+3 fee may not be refunded as a result of the appeal or mediation.
+4 (3) If a protested property tax or fee is payable in installments, a subsequent installment portion
+5 considered unlawful by the Montana tax appeal board need not be paid and an action or suit need not be
+6 commenced to recover the subsequent installment. The determination of the action or suit commenced to
+7 recover the first installment portion paid under protest determines the right of the party paying the subsequent
+8 installment to have it or any part of it refunded to the party or the right of the taxing authority to collect a
+9 subsequent installment not paid by the taxpayer plus interest from the date the subsequent installment was
+10 due.
+11 (4) (a) Except as provided in subsection (4)(b), all property taxes and fees paid under protest to a
+12 county or municipality must be deposited by the treasurer of the county or municipality to the credit of a special
+13 fund to be designated as a protest fund and must be retained in the protest fund until the final determination of
+14 any action or suit to recover the taxes and fees unless they are released at the request of the county,
+15 municipality, or other local taxing jurisdiction pursuant to subsection (5). This section does not prohibit the
+16 investment of the money of this fund in the state unified investment program or in any manner provided in Title
+17 7, chapter 6. The provision creating the special protest fund does not apply to any payments made under
+18 protest directly to the state.
+19 (b) (i) Property taxes that are levied by the state against property that is centrally assessed
+20 pursuant to 15-23-101 and any protested taxes on industrial property that is annually assessed by the
+21 department in a school district that has elected to waive its right to protested taxes in a specific year pursuant to
+22 [section 1] must be remitted by the county treasurer to the department for deposit as provided in subsections
+23 (4)(b)(ii) through (4)(b)(iii) (4)(b)(iv) of this section.
+24 (ii) The department shall deposit 50% of that portion of the funds levied for the university system
+25 pursuant to 15-10-109 in the state special revenue fund to the credit of the university system, and the other
+26 50% of the funds levied pursuant to 15-10-109 must be deposited in a centrally assessed property tax state
+27 special revenue fund.
+28 (iii) Fifty percent of the funds remaining after the deposit of university system funds must be
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 deposited in the state general fund, and the other 50% must be deposited in a centrally assessed property tax
+2 state special revenue fund.
+3 (iv) Fifty percent of the funds from a school district that has waived its right to protested taxes must
+4 be deposited in the state general fund, and the other 50% must be deposited in a school district property tax
+5 protest state special revenue fund.
+6 (5) (a) Except as provided in subsection (5)(b) subsections (5)(b) and (5)(c), the governing body of
+7 a taxing jurisdiction affected by the payment of taxes under protest in the second and subsequent years that a
+8 tax protest remains unresolved may demand that the treasurer of the county or municipality pay the requesting
+9 taxing jurisdiction all or a portion of the protest payments to which it is entitled, except the amount paid by the
+10 taxpayer in the first year of the protest. The decision in a previous year of a taxing jurisdiction to leave protested
+11 taxes in the protest fund does not preclude it from demanding in a subsequent year any or all of the payments
+12 to which it is entitled, except the first-year protest amount.
+13 (b) The governing body of a taxing jurisdiction affected by the payment of taxes under protest on
+14 property that is centrally assessed pursuant to 15-23-101 or on industrial property that is assessed annually by
+15 the department in the first and subsequent years that a tax protest remains unresolved may demand that the
+16 treasurer of the county or municipality pay the requesting taxing jurisdiction all or a portion of the protest
+17 payments to which it is entitled. The decision in a previous year of a taxing jurisdiction to leave protested taxes
+18 of centrally assessed property in the protest fund does not preclude it from demanding in a subsequent year
+19 any or all of the payments to which it is entitled.
+20 (c) The provisions of subsection (5)(b) do not apply to a school district that has elected to waive its
+21 right to its portion of protested taxes on centrally assessed property and on industrial property that is assessed
+22 annually by the department for that specific year as provided in [section 1].
+23 (6) (a) If action before the county tax appeal board, Montana tax appeal board, or district court is
+24 not commenced within the time specified or if the action is commenced and finally determined in favor of the
+25 department of revenue, county, municipality, or treasurer of the county or the municipality, the amount of the
+26 protested portions of the property tax or fee must be taken from the protest fund or the centrally assessed
+27 property tax state special revenue fund and deposited to the credit of the fund or funds to which the property tax
+28 belongs, less a pro rata deduction for the costs of administration of the protest fund and related expenses
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 charged to the local government units.
+2 (b) (i) If the action is finally determined adversely to the governmental entity levying the tax, then
+3 the treasurer of the municipality, county, or state entity levying the tax shall, upon receipt of a certified copy of
+4 the final judgment in the action and upon expiration of the time set forth for appeal of the final judgment, refund
+5 to the person in whose favor the judgment is rendered the amount of the protested portions of the property tax
+6 or fee that the person holding the judgment is entitled to recover, together with interest from the date of
+7 payment under protest. The department shall refund from the school district property tax protest state special
+8 revenue fund the protested portions of property taxes and interest to a taxpayer in a school district in which the
+9 school district has elected to waive its right to its portion of protested taxes for that specific year as provided in
+10 [section 1]. If the amount available for the refund in the school district property tax protest state special revenue
+11 fund is insufficient to refund the property tax payments, the department shall pay the remainder of the refund
+12 from the state general fund.
+13 (ii) The taxing jurisdiction shall pay interest at the rate of interest earned by the pooled investment
+14 fund provided for in 17-6-203 for the applicable period.
+15 (c) If the amount retained in the protest fund is insufficient to pay all sums due the taxpayer, the
+16 treasurer shall apply the available amount first to tax repayment, then to interest owed, and lastly to costs.
+17 (d) (i) (A) If, after a final determination by the Montana tax appeal board or a court or after
+18 settlement of an appeal, the final assessed value of a property that is centrally assessed under 15-23-101 or an
+19 industrial property that is annually assessed by the department is less than 75% of the department's original
+20 assessed value, the governing body may demand that the state refund from the general fund the protested
+21 taxes equivalent to the difference between the final determined assessed value and 75% of the original
+22 assessed value.
+23 (B) For industrial property under subsection (6)(d)(i)(A) in which the school district has elected to
+24 waive its right to its portion of protested taxes for that specific year, the department shall refund from the school
+25 district property tax protest state special revenue fund the protested portions of property taxes and interest to a
+26 taxpayer.
+27 (B) (C) The provisions of subsection (6)(d)(i)(A) do not apply to protested taxes for which the taxpayer
+28 protests the classification of the property.
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (ii) If the protest action is decided adversely to a taxing jurisdiction and the amount retained in the
+2 protest fund is insufficient to refund the tax payments and costs to which the taxpayer is entitled and for which
+3 local government units are responsible, the treasurer shall bill and the taxing jurisdiction shall refund to the
+4 treasurer that portion of the taxpayer refund, including tax payments and costs, for which the taxing jurisdiction
+5 is proratably responsible. The treasurer is not responsible for the amount required to be refunded by the state
+6 treasurer as provided in subsection (6)(b).
+7 (iii) For an adverse protest action against the state for centrally assessed property, the department
+8 shall refund from the centrally assessed property tax state special revenue fund the amount of protested taxes
+9 and from the state general fund the amount of interest as required in subsection (6)(b). The amount refunded
+10 for an adverse protested action from the centrally assessed property tax state special revenue fund may not
+11 exceed the amount of protested taxes or fees required to be deposited for that action pursuant to subsections
+12 (4)(b)(ii) and (4)(b)(iii). If the amount available for the adverse protested action in the centrally assessed
+13 property tax state special revenue fund is insufficient to refund the tax payments to which the taxpayer is
+14 entitled and for which the state is responsible, the department shall pay the remainder of the refund
+15 proportionally from the state general fund and from money deposited in the state special revenue fund levied
+16 pursuant to 15-10-109.
+17 (e) In satisfying the requirements of subsection (6)(d), the taxing jurisdiction, including the state, is
+18 allowed not more than 1 year from the beginning of the fiscal year following a final resolution of the protest. The
+19 taxpayer is entitled to interest on the unpaid balance at the rate referred to in subsection (6)(b) from the date of
+20 payment under protest until the date of final resolution of the protest and at the combined rate of the federal
+21 reserve discount rate quoted from the federal reserve bank in New York, New York, on the date of final
+22 resolution, plus 4 percentage points, from the date of final resolution of the protest until refund is made.
+23 (7) A taxing jurisdiction, except the state, may satisfy the requirements of this section by use of
+24 funds from one or more of the following sources:
+25 (a) imposition of a property tax to be collected by a special tax protest refund levy;
+26 (b) the general fund or any other funds legally available to the governing body; and
+27 (c) proceeds from the sale of bonds issued by a county, city, or school district for the purpose of
+28 deriving revenue for the repayment of tax protests lost by the taxing jurisdiction. The governing body of a
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 county, city, or school district is authorized to issue the bonds pursuant to procedures established by law. The
+2 bonds may be issued without being submitted to an election. Property taxes may be levied to amortize the
+3 bonds.
+4 (8) If the department revises an assessment that results in a refund of taxes of $5 or less, a refund
+5 is not owed."
+6
+7 Section 4. Section 20-3-209, MCA, is amended to read:
+8 "20-3-209. Annual report. The county superintendent of each county shall submit an annual report to
+9 the superintendent of public instruction on or before September 15. The report must be completed on the forms
+10 supplied by the superintendent of public instruction and must include:
+11 (1) the final budget information for each district of the county, as prescribed by 20-9-134(1);
+12 (2) the revenue amounts used to establish the levy requirements for:
+13 (a) the county school funds for supporting school district BASE budgets, as prescribed by 20-9-
+14 362;
+15 (b) the county school fund supporting school district transportation schedules, as prescribed by
+16 20-10-146,; and
+17 (c) for the county school funds supporting elementary and high school district retirement
+18 obligations, as prescribed by 20-9-501;
+19 (3) the financial activities of each district of the county for the immediately preceding school fiscal
+20 year as provided by the trustees' annual report to the county superintendent under the provisions of 20-9-
+21 213(6); and
+22 (4) any other information that may be requested by the superintendent of public instruction that is
+23 within the superintendent's authority prescribed by this title."
+24
+25 Section 5. Section 20-3-324, MCA, is amended to read:
+26 "20-3-324. Powers and duties. As prescribed elsewhere in this title, the trustees of a district shall
+27 exercise supervision and control of the schools of the district in providing its educational program pursuant to
+28 Article X, section 8, of the Montana constitution, and shall:
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (1) employ or dismiss a teacher, principal, or other assistant upon the recommendation of the
+2 district superintendent, the county high school principal, or other principal as the board considers necessary,
+3 accepting or rejecting any recommendation as the trustees in their sole discretion determine, in accordance
+4 with the provisions of Title 20, chapter 4;
+5 (2) employ and dismiss administrative personnel, clerks, secretaries, teacher's aides, custodians,
+6 maintenance personnel, school bus drivers, food service personnel, nurses, and any other personnel
+7 considered necessary to carry out the various services of the district;
+8 (3) administer the attendance and tuition provisions and govern the pupils of the district in
+9 accordance with the provisions of the pupils chapter of this title;
+10 (4) call, conduct, and certify the elections of the district in accordance with the provisions of the
+11 school elections chapter of this title;
+12 (5) participate in the teachers' retirement system of the state of Montana in accordance with the
+13 provisions of the teachers' retirement system chapter of Title 19;
+14 (6) participate in district boundary change actions in accordance with the provisions of the school
+15 districts chapter of this title;
+16 (7) organize, open, close, or acquire isolation status for the schools of the district in accordance
+17 with the provisions of the school organization part of this title;
+18 (8) adopt and administer the annual budget or a budget amendment of the district in accordance
+19 with the provisions of the school budget system part of this title;
+20 (9) conduct the fiscal business of the district in accordance with the provisions of the school
+21 financial administration part of this title;
+22 (10) establish the ANB, BASE budget revenue requirement levy, over-BASE budget levy, and
+23 operating reserve amounts for the general fund of the district in accordance with the provisions of the general
+24 fund part of this title;
+25 (11) establish, maintain, budget, and finance the transportation program of the district in accordance
+26 with the provisions of the transportation parts of this title;
+27 (12) issue, refund, sell, budget, and redeem the bonds of the district in accordance with the
+28 provisions of the bonds parts of this title;
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (13) when applicable, establish, financially administer, and budget for the tuition fund, retirement
+2 fund, building reserve fund, adult education fund, nonoperating fund, school food services fund, miscellaneous
+3 programs fund, building fund, lease or rental agreement fund, traffic education fund, impact aid fund, interlocal
+4 cooperative fund, and other funds as authorized by the state superintendent of public instruction in accordance
+5 with the provisions of the other school funds parts of this title;
+6 (14) when applicable, administer any interlocal cooperative agreement, gifts, legacies, or devises in
+7 accordance with the provisions of the miscellaneous financial parts of this title;
+8 (15) hold in trust, acquire, and dispose of the real and personal property of the district in accordance
+9 with the provisions of the school sites and facilities part of this title;
+10 (16) operate the schools of the district in accordance with the provisions of the school calendar part
+11 of this title;
+12 (17) set the length of the school term, school day, and school week in accordance with 20-1-302;
+13 (18) establish and maintain the educational program of the schools of the district in accordance with
+14 the provisions of the instructional services, textbooks, K-12 career and vocational/technical education, and
+15 special education parts of this title. In undertaking its duties related to the district's educational program, the
+16 board of trustees may:
+17 (a) waive any specific course requirement otherwise required for graduation based on individual
+18 student needs and performance levels, age, maturity, interest, and aspirations of the pupil, in consultation with
+19 the pupil's parents or guardians; and
+20 (b) provide credit for a course satisfactorily completed in a period of time shorter or longer than
+21 normally required as set forth in 20-9-311(4)(d) or through content proficiency gained through alternative
+22 means. Examples of alternative means by which content proficiency may be achieved include but are not
+23 limited to correspondence, extension, and distance learning courses, adult education, summer school, work
+24 study, work-based learning partnerships, and other experiential learning opportunities, custom-designed
+25 courses, and challenges to current courses. Montana schools shall accept units of credit taken with the
+26 approval of the accredited Montana school in which the student was then enrolled and which appear on the
+27 student's official school transcript.
+28 (19) establish and maintain the school food services of the district in accordance with the provisions
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 of the school food services parts of this title;
+2 (20) make reports from time to time as the county superintendent, superintendent of public
+3 instruction, and board of public education may require;
+4 (21) retain, when considered advisable, a physician or registered nurse to inspect the sanitary
+5 conditions of the school or the general health conditions of each pupil and, upon request, make available to any
+6 parent or guardian any medical reports or health records maintained by the district pertaining to the child;
+7 (22) for each member of the trustees, visit each school of the district not less than once each school
+8 fiscal year to examine its management, conditions, and needs, except that trustees from a first-class school
+9 district may share the responsibility for visiting each school in the district;
+10 (23) procure and display outside daily in suitable weather on school days at each school of the
+11 district an American flag representing the United States and manufactured in the United States that measures
+12 not less than 3 feet by 5 feet;
+13 (24) provide that an American flag representing the United States and manufactured in the United
+14 States that measures at least 16 inches by 24 inches be prominently displayed in each classroom in each
+15 school of the district no later than the beginning of the school year, except in a classroom in which the flag may
+16 get soiled. Districts are encouraged to work with military organizations and civic groups to acquire flags through
+17 donation, and this requirement is waived if the flags are not provided by a military organization or civic group.
+18 (25) for grades 7 through 12, provide that legible copies of the United States constitution, the United
+19 States bill of rights, and the Montana constitution printed in the United States or in electronic form are readily
+20 available in every classroom no later than the beginning of the school year. Districts are encouraged to work
+21 with civic groups to acquire the documents through donation, and this requirement is waived if the documents
+22 are not provided by a civic group.
+23 (26) adopt and administer a district policy on assessment for placement of any child who enrolls in a
+24 school of the district from a nonpublic school that is not accredited, as required in 20-5-110;
+25 (27) upon request and in compliance with confidentiality requirements of state and federal law,
+26 disclose to interested parties school district student assessment data for any test required by the board of
+27 public education;
+28 (28) consider and may enter into an interlocal agreement with a postsecondary institution, as
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 defined in 20-9-706, that authorizes 11th and 12th grade students to obtain credits through classes available
+2 only at a postsecondary institution;
+3 (29) approve or disapprove the conduct of school on a Saturday in accordance with the provisions
+4 of 20-1-303;
+5 (30) submit a plan to correct the noncompliance and prevent future instances of noncompliance to
+6 the superintendent of public instruction for failure to implement the district's student protection policy required in
+7 20-3-323(1)(d); and
+8 (31) perform any other duty and enforce any other requirements for the governance of the schools
+9 pursuant to the constitutional power of supervision and control of schools vested in elected school boards
+10 pursuant to Article X, section 8, of the Montana constitution as prescribed by this title, the policies of the board
+11 of public education, or the rules of the superintendent of public instruction."
+12
+13 Section 6. Section 20-5-323, MCA, is amended to read:
+14 "20-5-323. Tuition -- transportation. (1) (a) Except as provided in subsections (1)(b), (1)(c), and (2)
+15 through (5), whenever a child enrolls in and attends a school outside of the child's district of residence under
+16 the provisions of 20-5-320 or 20-5-321, the district of residence shall pay the district of attendance a percentage
+17 equal to the lesser of the percentage of either school district's adopted general fund budget funded by BASE
+18 and over-BASE property tax levies in the year of attendance not to exceed 20% 35.3% of the tuition per-ANB
+19 amount for the year of attendance as described in 20-5-324.
+20 (b) If the district of residence is a nonoperating district, the required tuition is the percentage of the
+21 adopted general fund budget funded by over-BASE property taxes in the district of attendance in the year of
+22 attendance, not to exceed 20% of the tuition per-ANB amount for the year of attendance as described in 20-5-
+23 324.
+24 (c) Tuition amounts for partial-year attendance, including midyear changes in residency under 1-1-
+25 215, must be prorated for the portion of the year the student is enrolled as a nonresident student, based on the
+26 percentage calculated by dividing the number of days the student is enrolled by the number of pupil instruction
+27 days scheduled by the school district of attendance in the year of attendance.
+28 (2) Except for the tuition paid by the district of residence and the superintendent of public
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 instruction under 20-5-324(2)(b), the district of residence shall pay the district of attendance as described in 20-
+2 5-324 the tuition for a child with a disability, and the amount of tuition must be the regular rate under subsection
+3 (1), plus the special education tuition rate determined by the district of attendance under rules adopted by the
+4 superintendent of public instruction for the calculation of tuition for special education pupils. The rules must
+5 provide:
+6 (a) that tuition amounts must be reduced by the funding generated by the district of attendance
+7 due to the child's attendance; and
+8 (b) an option for tuition set at the actual unique costs of providing a free appropriate public
+9 education.
+10 (3) The state-paid tuition rate for out-of-district placement pursuant to 20-5-321(1)(d) and (1)(e) in
+11 addition to the tuition paid by the district of residence under 20-5-324(2)(b) for a student without disabilities who
+12 requires a program with costs that exceed the average district costs must be determined as the actual
+13 individual costs of providing that program according to the following:
+14 (a) the district of attendance and the district or entity responsible for the tuition payments shall
+15 approve an agreement for the tuition cost;
+16 (b) for a Montana resident student, 120% of the tuition per-ANB amount, received in the year for
+17 which the tuition charges are calculated, must be subtracted from the per-student program costs for a Montana
+18 resident student; and
+19 (c) the maximum tuition rate paid to a district under this subsection (3) may not exceed $2,500 per
+20 student.
+21 (4) When a child attends a public school of another state or province, the amount of daily tuition
+22 may not be greater than the average annual cost for each student in the child's district of residence. This
+23 calculation for tuition purposes is determined by totaling all of the expenditures for all of the district budgeted
+24 funds for the preceding school fiscal year and dividing that amount by the October 1 enrollment in the preceding
+25 school fiscal year. For the purposes of this subsection, the following do not apply:
+26 (a) placement of a child with a disability pursuant to Title 20, chapter 7, part 4;
+27 (b) placement made in a state or province with a reciprocal tuition agreement pursuant to 20-5-
+28 314;
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (c) an order issued under Title 40, chapter 4, part 2; or
+2 (d) out-of-state placement by a state agency.
+3 (5) When a child is placed by a state agency in an out-of-state residential facility, the state agency
+4 making the placement is responsible for the education costs resulting from the placement.
+5 (6) (a) An attendance agreement established under 20-5-320 or 20-5-321 must set forth the
+6 financial obligations, if any, for costs incurred for transportation as provided in this subsection (6) and Title 20,
+7 chapter 10.
+8 (b) If the attendance agreement is for a child with a disability who has transportation included in
+9 the child's individualized education program, transportation or the costs of transportation must be paid by the
+10 child's district of residence.
+11 (c) Except as provided in subsection (6)(b) and unless otherwise agreed to in the out-of-district
+12 attendance agreement:
+13 (i) when a child has approval to attend a school outside the child's district of residence because of
+14 a parent's or guardian's request under the provisions of 20-5-320 or 20-5-321(1)(c), the parent or guardian of
+15 the child is responsible for transportation and the child is not an eligible transportee as defined in 20-10-101.
+16 The district of attendance may discretionarily provide transportation for a child who is not an eligible transportee
+17 pursuant to 20-10-122.
+18 (ii) when a child attends a school outside the child's district of residence under the provisions of
+19 20-5-321(1)(a) or (1)(b), the district of residence is responsible for transportation; and
+20 (iii) when a child attends a school outside the child's district of residence under the provisions of
+21 20-5-321(1)(d) or (1)(e), the district of attendance is responsible for transportation consistent with and subject to
+22 the provisions of 20 U.S.C. 6312(c)(5).
+23 (d) The amount, if any, charged for transportation may not exceed the average transportation cost
+24 for each student in the child's district of residence. The average expenditures for the district transportation fund
+25 for the preceding school fiscal year must be calculated by dividing the transportation fund expenditures by the
+26 October enrollment count for the preceding fiscal year.
+27 (7) As used in this section, "tuition per-ANB amount" means the applicable per-ANB maximum rate
+28 established in 20-9-306, plus the per-ANB amounts of the instructional block grant and related services block
+- 14 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 grant under 20-9-321."
+2
+3 Section 7. Section 20-5-324, MCA, is amended to read:
+4 "20-5-324. Tuition payment provisions -- state obligations -- district obligations -- financing --
+5 reporting. (1) In order to be eligible to receive state reimbursement or payment under subsection (2)(a), the
+6 trustees of a district shall report to the superintendent of public instruction by June 30 the following information
+7 for the concluding school fiscal year:
+8 (a) the name and district of residence of each child who attended a school of the district under a
+9 mandatory out-of-district attendance agreement approved under the provisions of 20-5-321(1)(d) or (1)(e);
+10 (b) the number of days of enrollment for each child reported under the provisions of subsection
+11 (1)(a);
+12 (c) the annual tuition rate for each child's tuition payment, as determined under the provisions of
+13 20-5-323, and the tuition cost for each child reported under the provisions of subsection (1)(a);
+14 (d) the names, districts of attendance, and amount of tuition paid by the district for resident
+15 students attending public schools out of state; and
+16 (e) the names, schools of attendance, and amount of tuition to be paid by the district for resident
+17 students attending day-treatment programs under approved individualized education programs at private,
+18 nonsectarian schools.
+19 (2) (a) Subject to the limitations of 20-5-323, the superintendent of public instruction shall:
+20 (i) except as provided in subsection (2)(b) of this section, pay the district of attendance the
+21 amount of the tuition obligation reported under subsection (1)(c) of this section, prorated for the actual days of
+22 enrollment;
+23 (ii) determine the total per-ANB entitlement for which the district of residence would have been
+24 eligible if the students reported in subsections (1)(d) and (1)(e) of this section had been enrolled in the resident
+25 district in the prior year; and
+26 (iii) reimburse the district of residence for the state portion of the per-ANB entitlement for each
+27 student reported in subsections (1)(d) and (1)(e) of this section, not to exceed the district's actual payment of
+28 tuition or fees for service for the student in the previous year.
+- 15 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (b) The district of residence for each child reported under the provisions of subsection (1)(a) of this
+2 section shall pay the district of attendance the tuition rate under 20-5-323(1) prorated for the actual days of
+3 enrollment. The superintendent of public instruction is only responsible for any additional tuition amount
+4 pursuant to 20-5-323(2) and (3).
+5 (3) Whenever a child enrolls in and attends a school outside of the child's district of residence
+6 under the provisions of 20-5-320 or 20-5-321, by July 15 following the year of attendance, the district of
+7 attendance shall notify the district of residence of an obligation under 20-5-323.
+8 (4) (a) (i) When a child attends a school outside the child's district of residence at the resident
+9 district's expense under the provisions of 20-5-320 or 20-5-321 or when a child has approval to attend a day-
+10 treatment program under an approved individualized education program at a private, nonsectarian school
+11 located in or outside of the child's district of residence, the district of residence shall finance any tuition amount
+12 required under 20-5-323 from the levy authorized to support the district tuition fund or from the district's general
+13 fund or any other legally available fund in the discretion of the trustees and any transportation amount from the
+14 levy authorized to support the transportation fund or from the district's general fund or any other legally
+15 available fund in the discretion of the trustees. If the district of residence is a nonoperating school district, the
+16 district shall use the nonoperating fund and impose applicable levies required to satisfy any tuition and
+17 transportation obligations.
+18 (ii) By December 31 of the school fiscal year following the year of attendance, the district of
+19 residence shall pay at least one-half of any tuition and transportation obligation established under this part. The
+20 remaining tuition and transportation obligation must be paid by June 15 of the school fiscal year following the
+21 year of attendance.
+22 (b) In addition to use of a tuition levy to pay tuition for out-of-district attendance of a resident pupil,
+23 a school district may also include in its tuition levy an amount necessary to pay for the full costs of providing a
+24 free appropriate public education, as defined in 20-7-401, in the district to any child with a disability who lives in
+25 the district. The amount of the levy imposed for the costs associated with educating each child with a disability
+26 under this subsection (4)(b) is limited to the actual cost of service under the child's individualized education
+27 program minus:
+28 (i) the student's state special education payment;
+- 16 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (ii) the student's federal special education payment;
+2 (iii) the student's per-ANB amount;
+3 (iv) the prorated portion of the district's basic entitlement for each qualifying student; and
+4 (v) the prorated portion of the district's general fund payments in 20-9-327 through 20-9-330 for
+5 each qualifying student.
+6 (5) (a) Except as provided in subsection (5)(b), the district of attendance shall anticipate and credit
+7 tuition receipts to the district general fund to reduce the general fund net levy requirement first to the BASE
+8 budget and any remaining to the over-BASE budget pursuant to 20-9-141 and transportation receipts to the
+9 transportation fund. In order to provide local property tax reduction for the tuition amount received under 20-5-
+10 323(1), the amount of the reduction in the BASE budget mills levied as a result of anticipated tuition payments
+11 must be calculated as a final step in computing the district's general fund net BASE levy requirement pursuant
+12 to the procedure set forth in 20-9-141(2) and the district's guaranteed tax base aid must be calculated prior to
+13 the reduction in BASE mills.
+14 (b) Any tuition receipts received for a pupil who is a child with a disability under 20-5-323(2) or for
+15 a student without disabilities who requires a program with costs that exceed the average district costs under 20-
+16 5-323(3) that exceed the tuition amount received for a pupil without disabilities must be deposited in the district
+17 miscellaneous programs fund and must be used in the manner provided for in 20-9-507 to support the costs of
+18 the program for which the tuition was received.
+19 (6) The reimbursements paid under subsection (2)(a)(iii) must be deposited into in the district
+20 tuition fund and must be used by the district to pay obligations for resident students attending public schools out
+21 of state or for resident students attending day-treatment programs under approved individualized education
+22 programs at private, nonsectarian schools at district expense.
+23 (7) The provisions of this section do not apply to out-of-state placements made by a state agency
+24 pursuant to 20-7-422.
+25 (8) (a) In accordance with 5-11-210, the superintendent of public instruction shall report annually to
+26 the education interim committee on out-of-district attendance under 20-5-320 through 20-5-324 in the prior
+27 school fiscal year. The report must include the following for each school district:
+28 (i) the total enrollment of the district;
+- 17 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (ii) the number of nonresident students served by the district under out-of-district attendance
+2 agreements, broken down by district of residence; and
+3 (iii) the number of resident students served by other school districts under out-of-district attendance
+4 agreements, broken down by district of attendance.
+5 (b) School districts shall provide the superintendent of public instruction with the information
+6 necessary to comply with this subsection (8) in a manner prescribed by the superintendent that must minimize
+7 the reporting burden on school districts."
+8
+9 Section 8. Section 20-6-702, MCA, is amended to read:
+10 "20-6-702. Funding for K-12 school districts. (1) Notwithstanding the provisions of subsections (2)
+11 through (6), a K-12 school district formed under the provisions of 20-6-701 is subject to the provisions of law for
+12 high school districts.
+13 (2) The number of elected trustees of the K-12 school district must be based on the classification
+14 of the attached elementary district under the provisions of 20-3-341 and 20-3-351.
+15 (3) Calculations for the following must be made separately for the elementary school program and
+16 the high school program of a K-12 school district:
+17 (a) the calculation of ANB for purposes of determining the total per-ANB entitlements must be in
+18 accordance with the provisions of 20-9-311;
+19 (b) the basic county tax for elementary equalization and revenue for the elementary BASE funding
+20 program for the district must be determined in accordance with the provisions of 20-9-331, and the basic county
+21 tax for high school equalization and revenue for the high school BASE funding program for the district must be
+22 determined in accordance with 20-9-333;
+23 (c) the BASE budget revenue requirements guaranteed tax base aid for BASE funding program
+24 purposes for a K-12 school district must be calculated separately using each district's guaranteed tax base ratio
+25 as defined in 20-9-366. The BASE budget revenue requirements budget levy to be levied for the K-12 school
+26 district must be prorated based on the ratio of the BASE funding program amounts for elementary school
+27 programs to the BASE funding program amounts for high school programs.
+28 (d) the levy authority limits under 20-9-502(3) and the corresponding state school major
+- 18 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 maintenance aid under 20-9-525 for a K-12 school district must be calculated separately for the K-12 school
+2 district's elementary and high school programs in the same manner as those limits and aid would be calculated
+3 if the K-12 school district consisted of a separate elementary and high school district.
+4 (4) The retirement obligation and eligibility for retirement guaranteed tax base aid for a K-12 school
+5 district must be calculated and funded as a high school district retirement obligation under the provisions of 20-
+6 9-501.
+7 (5) For the purposes of budgeting for a K-12 school district, the trustees shall adopt a single fund
+8 for any of the budgeted or nonbudgeted funds described in 20-9-201 for the costs of operating all grades and
+9 programs of the district.
+10 (6) Tuition for attendance in the K-12 school district must be determined separately for high school
+11 pupils and for elementary pupils under the provisions of 20-5-320 through 20-5-324."
+12
+13 Section 9. Section 20-9-101, MCA, is amended to read:
+14 "20-9-101. Application of budget system for districts and counties. The school budgeting
+15 procedure and provisions of this title apply to elementary and high school districts, to county funds supporting
+16 school district BASE budgets, transportation, and retirement obligations, and, whenever specified, to
+17 community college districts and to all funds requiring the adoption of a budget. Each district shall separately
+18 propose and adopt a budget in accordance with the requirements of this title."
+19
+20 Section 10. Section 20-9-104, MCA, is amended to read:
+21 "20-9-104. General fund operating reserve. (1) At the end of each school fiscal year, the trustees of
+22 each district shall designate the portion of the general fund end-of-the-year fund balance that is to be
+23 earmarked as operating reserve for the purpose of paying general fund warrants issued by the district from July
+24 1 to November 30 of the ensuing school fiscal year. Except as provided in subsections (6) and (7), the amount
+25 of the general fund balance that is earmarked as operating reserve may not exceed 10% of the final general
+26 fund budget for the ensuing school fiscal year.
+27 (2) The amount held as operating reserve may not be used for property tax reduction in the
+28 manner permitted by 20-9-141(1)(b) for other receipts.
+- 19 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (3) Excess reserves as provided in subsection (6) may be appropriated to reduce the BASE
+2 budget levy or the over-BASE budget levy.
+3 (4) Except as provided in subsection (9), any portion of the general fund end-of-the-year fund
+4 balance, including any portion attributable to a tax increment remitted under 7-15-4286(3) or 7-15-4291, that is
+5 not reserved under subsection (2) or reappropriated under subsection (3) is fund balance reappropriated and
+6 must be used for property tax reduction as provided in 20-9-141(1)(b) up to an amount not exceeding 15% of a
+7 school district's maximum general fund budget.
+8 (5) Except as provided in subsection (9), any unreserved fund balance in excess of 15% of a
+9 school district's maximum general fund budget must be remitted to the state and allocated as follows:
+10 (a) 70% of the excess amount must be remitted to the state to be deposited in the guarantee
+11 account provided for in 20-9-622; and
+12 (b) 30% of the excess amount must be remitted to the school facility and technology account.
+13 (6) The limitation of subsection (1) does not apply when the amount in excess of the limitation is
+14 equal to or less than the unused balance of any amount:
+15 (a) received in settlement of tax payments protested in a prior school fiscal year;
+16 (b) received in taxes from a prior school fiscal year as a result of a tax audit by the department of
+17 revenue or its agents; or
+18 (c) received in delinquent taxes from a prior school fiscal year.
+19 (7) The limitation of subsection (1) does not apply when the amount earmarked as operating
+20 reserve is $10,000 or less.
+21 (8) Any amounts remitted to the state under subsection (5) are not considered expenditures to be
+22 applied against budget authority.
+23 (9) Any portion of a tax increment remitted under 7-15-4286(3) or 7-15-4291 and deposited in the
+24 district's general fund is not subject to the:
+25 (a) 15% fund balance limit provided for in subsection (4); or
+26 (b) provisions of subsection (5)."
+27
+28 Section 11. Section 20-9-131, MCA, is amended to read:
+- 20 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 "20-9-131. Final budget meeting. (1) On or before August 20, on the date and at the time and place
+2 stated in the notice published pursuant to 20-9-115, the trustees of each district shall meet to consider all
+3 budget information and any attachments required by law.
+4 (2) The trustees may continue the meeting from day to day but shall adopt the final budget for the
+5 district and determine the amounts to be raised by tax levies for the district not later than August 25 and before
+6 the computation of the levy requirements general fund net levy requirement by the county superintendent and
+7 the fixing of the tax levies for each district and the county. Any taxpayer in the district may attend any portion of
+8 the trustees' meeting and be heard on the budget of the district or on any item or amount contained in the
+9 budget.
+10 (3) Upon final approval, the trustees shall deliver the adopted budget, including the amounts to be
+11 raised by tax levies, to the county superintendent of schools within 3 days."
+12
+13 Section 12. Section 20-9-141, MCA, is amended to read:
+14 "20-9-141. Computation of general fund revenue and levy requirements net levy requirement
+15 by county superintendent -- BASE funding revenue requirement -- over-BASE levy requirement. (1) The
+16 county superintendent shall compute the revenue and levy requirements levy requirement for each district's
+17 general fund as described in this section. on the basis of the following procedure:
+18 (2) For a district's BASE funding revenue requirement:
+19 (a) Determine the funding required for the BASE area of the district's final general fund budget less
+20 the sum of direct state aid and the special education allowable cost payment for the district by totaling:
+21 (i) the district's BASE aid; and
+22 (ii) (i) if applicable, the district's nonisolated school BASE budget requirement to be met by a district
+23 levy as provided in 20-9-303; and
+24 (ii) any general fund budget amount adopted by the trustees of the district under the provisions of
+25 20-9-308 and 20-9-353.
+26 (b) Determine the money available for the reduction of the BASE funding revenue requirement
+27 property tax on the district for the general fund by totaling:
+28 (i) the general fund balance reappropriated, as established under the provisions of 20-9-104;
+- 21 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (ii) amounts received in the last fiscal year for which revenue reporting was required for each of
+2 the following:
+3 (A) interest earned by the investment of general fund cash in accordance with the provisions of 20-
+4 9-213(4); and
+5 (B) any other revenue received during the school fiscal year that may be used to finance the
+6 general fund, excluding any guaranteed tax base aid;
+7 (iii) anticipated oil and natural gas production taxes allocated to the BASE portion of the general
+8 fund budget at the discretion of school district trustees pursuant to 20-9-310; and
+9 (iv) pursuant to subsection (6) (4), anticipated revenue from coal gross proceeds under 15-23-703;
+10 (v) if applicable, a coal-fired generating unit closure mitigation block grant as provided in 20-9-638;
+11 and
+12 (vi) any portion of the increment remitted to a school district under 7-15-4286(3) or 7-15-4291 used
+13 to reduce the BASE levy budget.
+14 (c) Subtract Notwithstanding the provisions of subsection (2), subtract the money available to
+15 reduce the BASE funding revenue requirement property tax required to finance the general fund that has been
+16 determined in subsection (2)(b) (1)(b) from the amount determined in subsection (2)(a). This is the district's
+17 BASE funding revenue requirement. If the amount determined in subsection (2)(b) exceeds the amount
+18 determined in subsection (2)(a), the district's BASE funding revenue requirement is $0 and the excess amount
+19 from subsection (2)(b) must be applied to reducing the over-BASE levy under subsection (3) any general fund
+20 budget amount adopted by the trustees of the district, up to the BASE budget amount, to determine the general
+21 fund BASE budget levy requirement.
+22 (3) For the district's over-BASE budget levy:
+23 (a) (d) Determine the sum of:
+24 (i) any excess amount remaining after the determination in subsection (2)(c) (1)(c);
+25 (ii) any portion of the increment remitted to a school district under 7-15-4286(3) or 7-15-4291 used
+26 to reduce the over-BASE budget levy;
+27 (iii) anticipated oil and natural gas production taxes allocated to the over-BASE portion of the
+28 general fund budget at the discretion of school district trustees pursuant to 20-9-310;
+- 22 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (iv) if applicable, a coal-fired generating unit closure mitigation block grant as provided in 20-9-638;
+2 and
+3 (v) (iii) after first applying anticipated tuition revenue to the BASE budget under subsection (2)(b), any
+4 remaining any tuition payments for out-of-district pupils to be received under the provisions of 20-5-320 through
+5 20-5-324, except the amount of tuition received for a pupil who is a child with a disability in excess of the
+6 amount received for a pupil without disabilities, as calculated under 20-5-323(2).
+7 (b) (e) Subtract the amount determined in subsection (3)(a) (1)(d) from the district's any additional
+8 funding requirement to be met by an over-BASE budget amount and a district levy as provided in 20-9-303 to
+9 determine any additional general fund levy requirements. This is this the district's over-BASE budget levy.
+10 (2) The county superintendent shall calculate the number of mills to be levied on the taxable
+11 property in the district to finance the general fund levy requirement for any amount that does not exceed the
+12 BASE budget amount for the district by:
+13 (a) dividing the amount determined in subsection (1)(c) by the sum of:
+14 (i) the amount of guaranteed tax base aid that the district will receive for each mill levied, as
+15 certified by the superintendent of public instruction; and
+16 (ii) the current total taxable valuation of the district, as certified by the department of revenue
+17 under 15-10-202, divided by 1,000; and
+18 (b) if applicable, subtracting the result of dividing any tuition payments for out-of-district pupils to
+19 be received under the provisions of 20-5-320 through 20-5-324, except the amount of tuition received for a pupil
+20 who is a child with a disability in excess of the amount received for a pupil without disabilities, as calculated
+21 under 20-5-323, that are available for reduction of the district's BASE budget levy by the current total taxable
+22 valuation of the district, as certified by the department of revenue under 15-10-202, divided by 1,000.
+23 (4) The county superintendent shall:
+24 (a) utilize a district's BASE funding revenue requirement calculated under subsection (2) to
+25 determine the countywide levy for BASE funding support as described in 20-9-362; and
+26 (b) (3) report a district's over-BASE budget levy amount The net general fund levy requirement
+27 determined in subsections (1)(c) and (1)(d) must be reported to the county commissioners by the later of the
+28 first Tuesday in September or within 30 calendar days after receiving certified taxable values by the county
+- 23 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 superintendent as the general fund net levy requirement for the district, and a levy must be set by the county
+2 commissioners in accordance with 20-9-142.
+3 (5) If a district has an amount of revenue directed to funding the district's general fund under this
+4 section that results in an excess of revenue required to fund the district's over-BASE levy as calculated in
+5 subsection (3), the trustees of the district shall allocate that excess to another budgeted fund of the district to
+6 reduce local property taxes by the amount of the excess.
+7 (6) (4) For each school district, the department of revenue shall calculate and report to the county
+8 superintendent the amount of revenue anticipated for the ensuing fiscal year from revenue from coal gross
+9 proceeds under 15-23-703."
+10
+11 Section 13. Section 20-9-212, MCA, is amended to read:
+12 "20-9-212. Duties of county treasurer. The county treasurer of each county:
+13 (1) must receive and shall hold all school money subject to apportionment and keep a separate
+14 accounting of its apportionment to the several districts that are entitled to a portion of the money according to
+15 the apportionments ordered by the county superintendent or by the superintendent of public instruction. A
+16 separate accounting must be maintained for each county fund supported by a countywide levy for a specific,
+17 authorized purpose, including:
+18 (a) the basic county tax for elementary equalization;
+19 (b) the basic county tax for high school equalization;
+20 (c) the county tax in support of the transportation schedules;
+21 (d) the county tax in support of the elementary and high school district retirement obligations; and
+22 (e) the county tax for elementary and high school district BASE funding support; and
+23 (f) (e) any other county tax for schools, including the community colleges, that may be authorized by
+24 law and levied by the county commissioners.
+25 (2) whenever requested, shall notify the county superintendent and the superintendent of public
+26 instruction of the amount of county school money on deposit in each of the funds enumerated in subsection (1)
+27 and the amount of any other school money subject to apportionment and apportion the county and other school
+28 money to the districts in accordance with the apportionment ordered by the county superintendent or the
+- 24 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 superintendent of public instruction;
+2 (3) shall keep a separate accounting of the receipts, expenditures, and cash balances for each
+3 fund;
+4 (4) except as otherwise limited by law, shall pay all warrants properly drawn on the county or
+5 district school money;
+6 (5) must receive all revenue collected by and for each district and shall deposit these receipts in
+7 the fund designated by law or by the district if a fund is not designated by law. Interest and penalties on
+8 delinquent school taxes must be credited to the same fund and district for which the original taxes were levied.
+9 (6) shall send all revenue received for a joint district, part of which is situated in the county, to the
+10 county treasurer designated as the custodian of the revenue, no later than December 15 of each year and
+11 every 3 months after that date until the end of the school fiscal year;
+12 (7) at the direction of the trustees of a district, shall assist the district in the issuance and sale of
+13 tax and revenue anticipation notes as provided in Title 7, chapter 6, part 11;
+14 (8) shall register district warrants drawn on a budgeted fund in accordance with 7-6-2604 when
+15 there is insufficient money available in all funds of the district to make payment of the warrant. Redemption of
+16 registered warrants must be made in accordance with 7-6-2605 and 7-6-2606.
+17 (9) when directed by the trustees of a district, shall invest the money of the district within 3 working
+18 days of the direction;
+19 (10) each month, shall give to the trustees of each district an itemized report for each fund
+20 maintained by the district, showing the paid warrants, registered warrants, interest distribution, amounts and
+21 types of revenue received, and the cash balance;
+22 (11) shall remit promptly to the department of revenue receipts for the county tax for a vocational-
+23 technical program within a unit of the university system when levied by the board of county commissioners
+24 under the provisions of 20-25-439;
+25 (12) shall invest the money received from the basic county taxes for elementary and high school
+26 equalization, the county levy in support of the elementary and high school district retirement obligations, the
+27 county tax for elementary and high school district BASE funding support, and the county levy in support of the
+28 transportation schedules within 3 working days of receipt. The money must be invested until the working day
+- 25 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 before it is required to be distributed to school districts within the county or remitted to the state. Clerks of a
+2 school district shall provide a minimum of 30 hours' notice in advance of cash demands to meet payrolls,
+3 claims, and electronic transfers that are in excess of $50,000, pursuant to 20-3-325. If a clerk of a district fails to
+4 provide the required 30-hour notice, the county treasurer shall assess a fee equal to any charges demanded by
+5 the state investment pool or other permissible investment manager for improperly noticed withdrawal of funds.
+6 Permissible investments are specified in 20-9-213(4). All investment income must be deposited, and credited
+7 proportionately, in the funds established to account for the taxes received for the purposes specified in
+8 subsections (1)(a) through (1)(d).
+9 (13) shall remit on a monthly basis to the department of revenue, as provided in 15-1-504, all county
+10 equalization revenue received under the provisions of 20-9-331 and 20-9-333, including all interest earned, in
+11 repayment of the state advance for county equalization prescribed in 20-9-347. Any funds in excess of a state
+12 advance must be used as required in 20-9-331(1)(b) and 20-9-333(1)(b)."
+13
+14 Section 14. Section 20-9-235, MCA, is amended to read:
+15 "20-9-235. Authorization for school district investment account. (1) The trustees of a school
+16 district may establish investment accounts and may temporarily transfer into the accounts all or a portion of any
+17 of its budgeted or nonbudgeted funds.
+18 (2) Money transferred into investment accounts established under this section may be expended
+19 from a subsidiary checking account under the conditions specified in subsection (3)(b).
+20 (3) The district may either:
+21 (a) establish and use the accounts as nonspending accounts to ensure that district funds remain in
+22 an interest-bearing status until money is reverted to the budgeted or nonbudgeted fund of original deposit as
+23 necessary for use by the county treasurer to pay claims against the district. The district shall ensure that
+24 sufficient money is reverted to the district's budgeted and nonbudgeted funds maintained by the county
+25 treasurer in sufficient time to pay all claims presented against the applicable funds of the district. The county
+26 treasurer shall accept all money that is reverted upon tendered transfer of the district.
+27 (b) establish a subsidiary checking account for expenditures from the investment accounts. The
+28 district may write checks on or provide electronic payments from the account if:
+- 26 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (i) the payments made from the accounts representing budgeted funds are in compliance with the
+2 budget adopted by the trustees;
+3 (ii) the accounts are subject to the audit of district finances completed for compliance with 2-7-503
+4 and 20-9-503; and
+5 (iii) the district complies with all accounting system requirements required by the superintendent of
+6 public instruction.
+7 (4) (a) A district that chooses to establish a school district investment account described in this
+8 section shall enter into a written agreement with the county treasurer. The agreement must:
+9 (i) establish specific procedures and reporting dates to comply with the requirements of
+10 subsection (3);
+11 (ii) be binding upon the district and the county treasurer for a negotiated period of time;
+12 (iii) be signed by the presiding officer of the board of trustees and the county treasurer; and
+13 (iv) coincide with fiscal years beginning on July 1 and ending on June 30.
+14 (b) The district and the county treasurer may renew an agreement, including terms and conditions
+15 on which they agree, provided that the terms and conditions comply with the provisions of this section.
+16 (5) Unless otherwise provided by law, all other revenue may be sent directly to a participating
+17 district's investment account.
+18 (6) The trustees shall implement an accounting system for the investment account pursuant to
+19 rules adopted by the superintendent of public instruction. The rules for the accounting system must include but
+20 are not limited to:
+21 (a) providing for the internal control of deposits into and transfers between a district's investment
+22 accounts and budgeted and nonbudgeted funds of the district;
+23 (b) requiring that the principal and interest earned on the principal is allocated to the budgeted or
+24 nonbudgeted fund from which the deposit was originally made; and
+25 (c) ensuring that other proper accounting principles are followed.
+26 (7) All interest earned on the district's general fund deposits must be allocated to reduce the
+27 district's BASE funding revenue requirement for district property tax reduction as required by 20-9-141.
+28 (8) In making deposits to investment accounts under this section, a district shall comply with the
+- 27 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 requirements of Title 17, chapter 6, part 1, with respect to deposits in excess of the amount insured by the
+2 federal deposit insurance corporation or the national credit union administration, as applicable.
+3 (9) A district establishing investment accounts under the section shall pay the automated
+4 clearinghouse system charges for all automated clearinghouse transfers made by the office of public instruction
+5 to the district's accounts."
+6
+7 Section 15. Section 20-9-306, MCA, is amended to read:
+8 "20-9-306. Definitions. As used in this title, unless the context clearly indicates otherwise, the
+9 following definitions apply:
+10 (1) "BASE" means base amount for school equity.
+11 (2) "BASE aid" means:
+12 (a) direct state aid for 44.7% of the basic entitlement and 44.7% of the total per-ANB entitlement
+13 for the general fund budget of a district;
+14 (b) guaranteed tax base aid for an eligible district for any amount up to 35.3% of the basic
+15 entitlement, up to 35.3% of the total per-ANB entitlement budgeted in the general fund budget of a district, and
+16 up to 40% of the special education allowable cost payment;
+17 (b) (c) the total quality educator and qualified staff payment;
+18 (c) (d) the total at-risk student payment;
+19 (d) (e) the total Indian education for all payment;
+20 (e) (f) the total American Indian achievement gap payment;
+21 (f) (g) the total data-for-achievement payment;
+22 (g) (h) the total future ready payment; and
+23 (h) (i) the special education allowable cost payment.
+24 (3) "BASE budget" means the minimum general fund budget of a district, which includes:
+25 (a) subject to adjustment under 20-9-336, 80% of the basic entitlement and 80% of the total per-
+26 ANB entitlement;
+27 (b) 100% of the following payments:
+28 (i) the total quality educator and qualified staff payment;
+- 28 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (ii) the total at-risk student payment;
+2 (iii) the total Indian education for all payment;
+3 (iv) the total American Indian achievement gap payment;
+4 (v) the total data-for-achievement payment; and
+5 (vi) the total future ready payment; and
+6 (c) 140% of the special education allowable cost payment.
+7 (4) "BASE funding program" means the state program for the equitable distribution of the state's
+8 share of the cost of Montana's basic system of public elementary schools and high schools, through county
+9 equalization aid as provided in 20-9-331 and 20-9-333 and state equalization aid as provided in 20-9-343, in
+10 support of the general fund BASE budgets of districts and special education allowable cost payments as
+11 provided in 20-9-321.
+12 (5) (4) "BASE funding revenue requirement budget levy" means the amount calculated in support of
+13 the BASE budget of a district, which is funded by the countywide levy for BASE funding support under 20-9-362
+14 and may be supplemented by guaranteed tax base aid if the county the district levy in support of the BASE
+15 budget of a district, which may be supplemented by guaranteed tax base aid if the district is eligible under the
+16 provisions of 20-9-366 through 20-9-369.
+17 (5) "BASE funding program" means the state program for the equitable distribution of the state's
+18 share of the cost of Montana's basic system of public elementary schools and high schools, through county
+19 equalization aid as provided in 20-9-331 and 20-9-333 and state equalization aid as provided in 20-9-343, in
+20 support of the BASE budgets of districts and special education allowable cost payments as provided in 20-9-
+21 321.
+22 (6) "Basic entitlement" means:
+23 (a) for each high school district:
+24 (i) $364,401 for fiscal year 2026 and $375,333 for each succeeding fiscal year for school districts
+25 with an ANB of 800 or fewer; and
+26 (ii) $364,401 for fiscal year 2026 and $375,333 for each succeeding fiscal year for school districts
+27 with an ANB of more than 800, plus $18,221 for fiscal year 2026 and $18,768 for each succeeding fiscal year
+28 for each additional 80 ANB over 800;
+- 29 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (b) for each elementary school district or K-12 district elementary program without an approved
+2 and accredited junior high school, 7th and 8th grade program, or middle school:
+3 (i) $60,732 for fiscal year 2026 and $62,554 for each succeeding fiscal year for school districts or
+4 K-12 district elementary programs with an ANB of 250 or fewer; and
+5 (ii) $60,732 for fiscal year 2026 and $62,554 for each succeeding fiscal year for school districts or
+6 K-12 district elementary programs with an ANB of more than 250, plus $3,037 for fiscal year 2026 and $3,128
+7 for each succeeding fiscal year for each additional 25 ANB over 250;
+8 (c) for each elementary school district or K-12 district elementary program with an approved and
+9 accredited junior high school, 7th and 8th grade program, or middle school:
+10 (i) for the district's kindergarten through grade 6 elementary program:
+11 (A) $60,732 for fiscal year 2026 and $62,554 for each succeeding fiscal year for school districts or
+12 K-12 district elementary programs with an ANB of 250 or fewer; and
+13 (B) $60,732 for fiscal year 2026 and $62,554 for each succeeding fiscal year for school districts or
+14 K-12 district elementary programs with an ANB of more than 250, plus $3,037 for fiscal year 2026 and $3,128
+15 for each succeeding fiscal year for each additional 25 ANB over 250; and
+16 (ii) for the district's approved and accredited junior high school, 7th and 8th grade programs, or
+17 middle school:
+18 (A) $121,466 for fiscal year 2026 and $125,110 for each succeeding fiscal year for school districts
+19 or K-12 district elementary programs with combined grades 7 and 8 with an ANB of 450 or fewer; and
+20 (B) $121,466 for fiscal year 2026 and $125,110 for each succeeding fiscal year for school districts
+21 or K-12 district elementary programs with combined grades 7 and 8 with an ANB of more than 450, plus $6,073
+22 for fiscal year 2026 and $6,255 for each succeeding fiscal year for each additional 45 ANB over 450.
+23 (7) "Budget unit" means the unit for which the ANB of a district is calculated separately pursuant to
+24 20-9-311.
+25 (8) "Direct state aid" means 44.7% of the basic entitlement and 44.7% of the total per-ANB
+26 entitlement for the general fund budget of a district and funded with state and county equalization aid.
+27 (9) (a) "Maximum general fund budget" means, except as provided in subsection (9)(b), a district's
+28 general fund budget amount calculated from the basic entitlement for the district, the total per-ANB entitlement
+- 30 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 for the district, the total quality educator and qualified staff payment, the total at-risk student payment, the total
+2 Indian education for all payment, the total American Indian achievement gap payment, the total data-for-
+3 achievement payment, the total future ready payment, and the greater of the district's special education
+4 allowable cost payment multiplied by:
+5 (i) 175%; or
+6 (ii) the ratio, expressed as a percentage, of the district's special education allowable cost
+7 expenditures to the district's special education allowable cost payment for the fiscal year that is 2 years
+8 previous, with a maximum allowable ratio of 200%.
+9 (b) (i) For a district that meets the legislative goal for base teacher pay under 20-9-324 and has
+10 territory within a county in which the median market value for residential properties is greater than 105% of the
+11 median county market value for residential properties in the state, the maximum general fund budget is
+12 calculated by multiplying the amount calculated in subsection (9)(a) by the percentage by which the county
+13 median market value exceeds the median county market value for residential properties in the state divided by
+14 60 and rounded to the nearest hundredth of a percent.
+15 (ii) The department of revenue shall calculate the median market values in subsection (9)(b)(i),
+16 excluding properties with a market value of $50,000 or less, in odd-numbered calendar years and report this
+17 information to the office of public instruction no later than December 1. The values reported must apply to the
+18 calculations in subsection (9)(b)(i) and the maximum general fund budgets of districts calculated under this
+19 subsection (9) in the 2 school fiscal years beginning the following July 1.
+20 (iii) A district adopting a higher general fund budget under this subsection (9)(b) shall expend the
+21 additional budget authority under this subsection (9)(b) on:
+22 (A) housing stipends for employees;
+23 (B) construction or purchase of district-owned housing provided for employees;
+24 (C) rental assistance, including subsidies or discounts on rents on housing for employees;
+25 (D) down-payment assistance, including district provided funds to assist employees with the initial
+26 down payment on a primary residence;
+27 (E) shared ownership of housing by the district and employee with an option for the employee to
+28 buy out the district's interest over time;
+- 31 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (F) district guaranteed or subsidized housing loans, including payment of discount points on
+2 housing loans secured by an employee;
+3 (G) relocation assistance; or
+4 (H) any other financial assistance to employees authorized by the Internal Revenue Code, the
+5 purpose of which is to improve employee access to affordable housing.
+6 (10) "Over-BASE budget levy" means the district levy in support of any general fund amount
+7 budgeted that is above the BASE budget and within the general fund budget limits established in 20-9-308 and
+8 calculated as provided in 20-9-141.
+9 (11) "State's share" means the state funding distributed to school districts in an equitable manner by
+10 the state to support the basic elementary and secondary school system as provided in Article X, section 1(3), of
+11 the Montana constitution, including:
+12 (a) BASE aid for the school district general fund;
+13 (b) retirement guaranteed tax base aid to the counties to support the countywide school retirement
+14 funds that is then distributed to school districts to support employer contributions to the retirement systems;
+15 (c) major maintenance aid for the school district building reserve fund;
+16 (d) transportation reimbursements for the school district transportation fund;
+17 (e) debt service assistance for the school district debt service fund;
+18 (f) technology funding for the school district technology acquisition and depreciation fund;
+19 (g) career and technical education funding for the school district miscellaneous programs fund;
+20 (h) advanced opportunity aid for the school district flexibility fund to help develop the full
+21 educational potential of each student;
+22 (i) gifted and talented funding for the school district miscellaneous programs fund; and
+23 (j) any other state funding provided by the legislature to support the basic elementary and
+24 secondary school system.
+25 (12) "Total American Indian achievement gap payment" means the payment resulting from
+26 multiplying $249 for fiscal year 2026 and $256 for each succeeding fiscal year times the number of American
+27 Indian students enrolled in the district as provided in 20-9-330.
+28 (13) "Total at-risk student payment" means the payment resulting from the distribution of any funds
+- 32 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 appropriated for the purposes of 20-9-328.
+2 (14) "Total data-for-achievement payment" means the payment provided in 20-9-325 resulting from
+3 multiplying $24.29 for fiscal year 2026 and $25.02 for each succeeding fiscal year by the district's ANB
+4 calculated in accordance with 20-9-311.
+5 (15) "Total future ready payment" means the payment provided in 20-9-381 resulting from adding:
+6 (a) (i) for a high school district or K-12 school district, the product of 10% of the high school
+7 maximum per-ANB payment under this section for every graduate of the district in the school year 2 years prior
+8 who achieved the future ready level 1 goal as provided in 20-9-381; and
+9 (ii) for an elementary school district or K-12 school district, the product of 10% of the elementary
+10 school maximum per-ANB payment under this section for every graduate counted under subsection (15)(a)(i)
+11 who was included in the district's spring enrollment count in the graduate's 8th grade year.
+12 (b) (i) for a high school district or K-12 school district, the product of 20% of the high school
+13 maximum per-ANB payment under this section for every graduate of the district in the school year 2 years prior
+14 who achieved the future ready level 2 goal as provided in 20-9-381; and
+15 (ii) for an elementary school district or K-12 school district, the product of 20% of the elementary
+16 school maximum per-ANB payment under this section for every graduate counted under subsection (15)(b)(i)
+17 who was included in the district's spring enrollment count in the graduate's 8th grade year.
+18 (c) (i) for a high school district or K-12 school district, the product of 30% of the high school
+19 maximum per-ANB payment under this section for every graduate of the district in the school year 2 years prior
+20 who achieved the future ready level 3 goal as provided in 20-9-381; and
+21 (ii) for an elementary school district or K-12 school district, the product of 30% of the elementary
+22 school maximum per-ANB payment under this section for every graduate counted under subsection (15)(c)(i)
+23 who was included in the district's spring enrollment count in the graduate's 8th grade year.
+24 (16) "Total Indian education for all payment" means the payment resulting from multiplying $25.37
+25 for fiscal year 2026 and $26.13 for each succeeding fiscal year times the ANB of the district or $100 for each
+26 district, whichever is greater, as provided for in 20-9-329.
+27 (17) "Total per-ANB entitlement" means the district entitlement resulting from the following
+28 calculations and using either the current year ANB or the 3-year ANB provided for in 20-9-311:
+- 33 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (a) for a high school district or a K-12 district high school program, a maximum rate of $8,317 for
+2 fiscal year 2026 and $8,567 for each succeeding fiscal year for the first ANB, decreased at the rate of 50 cents
+3 per ANB for each additional ANB of the district up through 800 ANB, with each ANB in excess of 800 receiving
+4 the same amount of entitlement as the 800th ANB;
+5 (b) for an elementary school district or a K-12 district elementary program without an approved and
+6 accredited junior high school, 7th and 8th grade program, or middle school, a maximum rate of $6,496 for fiscal
+7 year 2026 and $6,691 for each succeeding fiscal year for the first ANB, decreased at the rate of 20 cents per
+8 ANB for each additional ANB of the district up through 1,000 ANB, with each ANB in excess of 1,000 receiving
+9 the same amount of entitlement as the 1,000th ANB; and
+10 (c) for an elementary school district or a K-12 district elementary program with an approved and
+11 accredited junior high school, 7th and 8th grade program, or middle school, the sum of:
+12 (i) a maximum rate of $6,496 for fiscal year 2026 and $6,691 for each succeeding fiscal year for
+13 the first ANB for kindergarten through grade 6, decreased at the rate of 20 cents per ANB for each additional
+14 ANB up through 1,000 ANB, with each ANB in excess of 1,000 receiving the same amount of entitlement as the
+15 1,000th ANB; and
+16 (ii) a maximum rate of $8,317 for fiscal year 2026 and $8,567 for each succeeding fiscal year for
+17 the first ANB for grades 7 and 8, decreased at the rate of 50 cents per ANB for each additional ANB for grades
+18 7 and 8 up through 800 ANB, with each ANB in excess of 800 receiving the same amount of entitlement as the
+19 800th ANB.
+20 (18) (a) "Total quality educator and qualified staff payment" means the payment resulting from
+21 multiplying $3,783 for fiscal year 2026 and $3,896 for each succeeding fiscal year by the number of full-time
+22 equivalent quality educators and qualified staff as provided in 20-9-327, or as provided in 20-9-324, for an
+23 educational entity meeting the legislative goal for competitive base pay of teachers, by two times the number of
+24 full-time equivalent quality educators and qualified staff as provided in 20-9-327.
+25 (b) If an educational entity qualifies for enhanced quality educator and qualified staff payments
+26 under 20-9-324 in a fiscal year, the entity retains that qualification in subsequent years unless the district fails to
+27 qualify for 2 consecutive years. After 2 consecutive years of failure to qualify, an educational entity must
+28 reestablish eligibility before the enhanced quality educator and qualified staff payments under 20-9-324 resume
+- 34 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 for the educational entity.
+2 (c) For a school district qualifying for the shared resource incentive under 20-9-383, the district
+3 must receive additions to the total quality educator and qualified staff payment as described in 20-9-383.
+4 (d) The total quality educator and qualified staff payment for a district meeting the legislative goal
+5 for countywide resource sharing under 20-3-363 must have its total quality educator and qualified staff payment
+6 under subsection (18)(a) of this section increased by 50% as described in 20-3-363.
+7 (19) "Total special education allocation" means the state payment distributed pursuant to 20-9-321
+8 that is the greater of the amount resulting from multiplying $311.63 for fiscal year 2026 and $320.98 for each
+9 succeeding fiscal year by the statewide current year ANB or the amount of the previous year's total special
+10 education allocation."
+11
+12 Section 16. Section 20-9-308, MCA, is amended to read:
+13 "20-9-308. BASE budgets and general fund budget limits. (1) The trustees of a district shall adopt
+14 a general fund budget that is at least equal to the BASE budget established for the district. The trustees of a
+15 district may adopt a general fund budget up to the greater of:
+16 (a) the current year maximum general fund budget; or
+17 (b) the previous year's general fund budget plus any increase in direct state aid for the basic and
+18 per-ANB entitlements and any increases in state funding of the data-for-achievement payment under 20-9-325
+19 and in the general fund payments in 20-9-327 through 20-9-330.
+20 (2) (a) Except as provided in subsection (2)(b), whenever the trustees of a district propose to adopt
+21 a general fund budget that exceeds the BASE budget for the district and propose to increase the over-BASE
+22 budget levy over the highest revenue previously authorized by the electors of the district or imposed by the
+23 district in any of the previous 5 years to support the general fund budget, the trustees shall submit a proposition
+24 to the electors of the district, as provided in 20-9-353.
+25 (b) The intent of this section is to increase the flexibility and efficiency of elected school boards
+26 without increasing school district property taxes. In furtherance of this intent and provided that budget
+27 limitations otherwise specified in law are not exceeded, the trustees of a district may increase the district's over-
+28 BASE budget levy without a vote if the board of trustees reduces nonvoted property tax levies authorized by
+- 35 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 law to be imposed by action of the trustees of the district by at least as much as the amount by which the over-
+2 BASE budget levy is increased. The ongoing authority for any nonvoted increase in the over-BASE budget levy
+3 imposed under this subsection (2)(b) must be decreased in future years to the extent that the trustees of the
+4 district impose any increase in other nonvoted property tax levies.
+5 (3) The BASE budget for the district must be financed by the following sources of revenue:
+6 (a) state equalization aid, as provided in 20-9-343, including any guaranteed tax base aid for which
+7 the district may be eligible, as provided in 20-9-366 through 20-9-369;
+8 (b) county equalization aid, as provided in 20-9-331 and 20-9-333;
+9 (c) a district levy for support of a school not approved as an isolated school under the provisions of
+10 20-9-302;
+11 (d) payments in support of special education programs under the provisions of 20-9-321;
+12 (e) nonlevy revenue, as provided in 20-9-141; and
+13 (f) the countywide levy for BASE funding support under 20-9-362 a BASE budget levy on the
+14 taxable value of all property within the district.
+15 (4) The over-BASE budget amount of a district must be financed by a levy on the taxable value of
+16 all property within the district or other revenue available to the district, as provided in 20-9-141."
+17
+18 Section 17. Section 20-9-310, MCA, is amended to read:
+19 "20-9-310. Oil and natural gas production taxes for school districts -- allocation and limits. (1)
+20 Except as provided in subsection (5), the maximum amount of oil and natural gas production taxes that a
+21 school district may retain is 130% of the school district's maximum budget, determined in accordance with 20-9-
+22 308.
+23 (2) Upon receipt of school district budget reports required under 20-9-134, the superintendent of
+24 public instruction shall provide the department of revenue with a list reporting the maximum general fund
+25 budget for each school district.
+26 (3) Except as provided by 15-36-332(9), the department of revenue shall make the full quarterly
+27 distribution of oil and natural gas production taxes as required under 15-36-332(6) until the amount distributed
+28 reaches the limitation in subsection (1) of this section. The department of revenue shall deposit any amount
+- 36 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 exceeding the limitation in subsection (1) in the guarantee account provided for in 20-9-622.
+2 (4) (a) Subject to the limitation in subsection (1) and the conditions in subsection (4)(b), the
+3 trustees shall budget and allocate the oil and natural gas production taxes anticipated by the district in any
+4 budgeted fund at the discretion of the trustees. Oil and natural gas production taxes allocated to the district
+5 general fund may be applied to the BASE or over-BASE portions of the general fund budget at the discretion of
+6 the trustees.
+7 (b) Except as provided in subsection (4)(c), if the trustees apply an amount less than 12.5% of the
+8 total oil and natural gas production taxes received by the district in the prior school fiscal year to the district's
+9 general fund BASE budget for the upcoming school fiscal year, then:
+10 (i) the trustees shall levy the number of mills required to raise an amount equal to the difference
+11 between 12.5% of the oil and natural gas production taxes received by the district in the prior school fiscal year
+12 and the amount of oil and natural gas production taxes the trustees budget in the district's general fund BASE
+13 budget for the upcoming school fiscal year;
+14 (ii) the mills levied under subsection (4)(b)(i) are not eligible for the guaranteed tax base subsidy
+15 under the provisions of 20-9-366 through 20-9-369; and
+16 (iii) the general fund BASE budget levy requirement calculated in 20-9-141 must be calculated as
+17 though the trustees budgeted 12.5% of the oil and natural gas production taxes received by the district in the
+18 prior year and the number of mills calculated in subsection (4)(b)(i) must be added to the number of mills
+19 calculated in 20-9-141(2).
+20 (c) The provisions of subsection (4)(b) do not apply to the following:
+21 (i) a district that has a maximum general fund budget of less than $1 million;
+22 (ii) a district whose oil and natural gas revenue combined with its adopted general fund budget
+23 totals 105% or less of its maximum general fund budget;
+24 (iii) a district that has a maximum general fund budget of $1 million or more and was eligible for a
+25 significant enrollment increase payment pursuant to 20-9-166 in the fiscal year immediately preceding the fiscal
+26 year to which the provisions of this subsection (4) would otherwise apply; or
+27 (iv) a district that has issued outstanding oil and natural gas revenue bonds. Funds received
+28 pursuant to this section must first be applied by the district to payment of debt service obligations for oil and
+- 37 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 natural gas revenue bonds for the next 12-month period.
+2 (5) (a) The limit on oil and natural gas production taxes that a school district may retain under
+3 subsection (1) must be increased for any school district that was eligible for a significant enrollment increase
+4 payment pursuant to 20-9-166. The increase in the limit on oil and natural gas production taxes that a school
+5 district may retain under subsection (1) applies in the fiscal year immediately following the fiscal year in which
+6 the district was eligible and must be calculated by multiplying $45,000 times each additional ANB used to
+7 calculate the significant enrollment increase payment pursuant to 20-9-166, including the absorption factor
+8 reduction.
+9 (b) For a district in nonoperating status under 20-9-505, the maximum amount of oil and natural
+10 gas production taxes that a school district may retain is 130% of the school district's maximum budget in the
+11 district's most recent operating year, determined in accordance with 20-9-308.
+12 (6) In any year in which the actual oil and natural gas production taxes received by a school district
+13 are less than 50% of the total oil and natural gas production taxes received by the district in the prior year, the
+14 district may transfer money from any budgeted fund to its general fund in an amount not to exceed the amount
+15 of the shortfall."
+16
+17 Section 18. Section 20-9-326, MCA, is amended to read:
+18 "20-9-326. Annual inflation-related adjustments to basic entitlements and per-ANB entitlements
+19 -- reporting. (1) In preparing and submitting an agency budget pursuant to 17-7-111 and 17-7-112, the
+20 superintendent of public instruction shall determine the inflation factor for the basic and per-ANB entitlements,
+21 the data-for-achievement payment, the per-ANB amount used to calculate the total special education allocation
+22 in 20-9-306, and the general fund payments in 20-9-327 through 20-9-330 in each fiscal year of the ensuing
+23 biennium. The inflation factor is calculated as follows:
+24 (a) for the first year of the biennium, divide the consumer price index for July 1 of the prior calendar
+25 year by the consumer price index for July 1 of the calendar year 3 years prior to the prior calendar year and
+26 raise the resulting ratio to the power of one-third; and
+27 (b) for the second year of the biennium, divide the consumer price index for July 1 of the current
+28 calendar year by the consumer price index for July 1 of the calendar year 3 years prior to the current calendar
+- 38 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 year and raise the resulting ratio to the power of one-third.
+2 (2) (a) The present law base for the entitlements referenced in subsection (1) of this section,
+3 calculated under Title 17, chapter 7, part 1, must consist of any enrollment increases or decreases plus the
+4 inflation factor calculated pursuant to this section, not to exceed 3% in each year, applied to both years of the
+5 biennium.
+6 (b) This subsection (2) does not limit the superintendent or the governor from recommending, or
+7 limit the legislature from adopting, inflationary adjustments other than those calculated in this section.
+8 (3) Beginning in fiscal year 2026 and then every even-numbered fiscal year thereafter, the
+9 superintendent of public instruction shall provide a report no later than September 1 to the education interim
+10 budget committee and the education interim committee and no later than December 31 to the legislative finance
+11 committee, in accordance with 5-11-210, regarding the educational relevance in the implementation of this
+12 section. The report must include:
+13 (a) the increase in funding over the prior year on a per-ANB basis for the BASE aid elements
+14 represented in [20-9-306(2)(a) through (2)(f) (2)(g) and (2)(h) (2)(i)] budgeted to be provided to school districts
+15 in the current fiscal year and provided to school districts in the preceding 5 fiscal years, which must be reported
+16 in both dollar and percentage amounts, with the six percentages rounded to the nearest one hundredth;
+17 (b) the percentage change from July of the preceding year to July of the applicable year in the
+18 consumer price index for the current year and the preceding 5 years, with the six percentages rounded to the
+19 nearest one hundredth; and
+20 (c) a cumulative numerical comparison of the difference between the percentages reported in
+21 subsections (3)(a) and (3)(b), rounded to the nearest one hundredth.
+22 (4) For the purposes of this section, "consumer price index" means the consumer price index, U.S.
+23 city average, all urban consumers, for all items, using the 1982-84 base of 100, as published by the bureau of
+24 labor statistics of the U.S. department of labor."
+25
+26 Section 19. Section 20-9-336, MCA, is amended to read:
+27 "20-9-336. School equalization and property tax reduction account -- uses. (1) There is a school
+28 equalization and property tax reduction account in the state special revenue fund. Contingent on appropriation
+- 39 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 by the legislature, money in the account is for distribution to school districts as the second source of funding for
+2 state equalization aid as provided in 20-9-343. At fiscal yearend, any fund balance in the account exceeding
+3 what was appropriated must be transferred to the guarantee account established in 20-9-622.
+4 (2) The account receives revenue as described in 20-9-331, 20-9-333, and 20-9-360.
+5 (3) (a) Beginning in fiscal year 2027, each December the superintendent of public instruction shall
+6 forecast the amount of revenue the account will receive in that fiscal year by dividing the sum of the taxable
+7 value of all property in the state reported by the department of revenue pursuant to 20-9-369 by 1,000 to
+8 determine a statewide value mill and then multiplying that amount by the total number of mills specified in 20-9-
+9 331, 20-9-333, and 20-9-360.
+10 (b) If the forecasted amount in subsection (3)(a) differs from the amount determined through the
+11 same calculation in the prior fiscal year and is less by an amount greater than $2 million, then the
+12 superintendent shall:
+13 (i) decrease the multiplier used to calculate the statewide guaranteed tax base ratio for the
+14 countywide levy for BASE funding support elementary and high school guaranteed tax base ratios used for
+15 funding BASE budgets under 20-9-366 to the nearest whole number determined by the superintendent to result
+16 in a decrease in the amount of guaranteed tax base aid distributed to eligible counties school districts equal to
+17 85% of the decrease in the calculated amount between the 2 years; and
+18 (ii) decrease the multiplier used to calculate the statewide elementary and high school mill value
+19 per ANB for school retirement guaranteed tax base purposes under 20-9-366 to the nearest whole number
+20 determined by the superintendent to result in a decrease in the amount of retirement guaranteed tax base aid
+21 distributed to eligible counties equal to 15% of the decrease in the calculated amount between the 2 years.
+22 (c) If the forecasted amount in subsection (3)(a) is greater than the amount determined through
+23 the same calculation in the prior fiscal year, the superintendent, using an amount equal to 50% of the
+24 forecasted revenue growth up to revenue growth of 105% of the prior fiscal year revenue plus all forecasted
+25 revenue growth above 105% of the prior fiscal year revenue, shall:
+26 (i) first increase the multiplier used to calculate statewide mill value per elementary and high
+27 school ANB for retirement purposes under 20-9-366, not to exceed 305%, to the nearest whole number
+28 determined by the superintendent to result in an increase in the amount of guaranteed tax base aid distributed
+- 40 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 to eligible counties as close as mathematically possible to the excess amount determined in subsection (3)(c);
+2 and
+3 (ii) if there is an excess amount remaining after the 305% cap is hit under subsection (3)(c)(i),
+4 then:
+5 (A) the superintendent shall increase the percentages of the basic and per-ANB entitlements in 20-
+6 9-306 (3)(a) by whole numbers not to exceed 45.3% and 90% respectively, then the multiplier used to calculate
+7 the statewide elementary and high school guaranteed tax base ratios used for guaranteed tax base funding for
+8 the countywide levy for BASE funding support under 20-9-366 by whole numbers in a manner determined by
+9 the superintendent to result in an increase in the amount of guaranteed tax base aid distributed to eligible
+10 counties districts as close as mathematically possible to the excess amount remaining without an increase in
+11 the amount of countywide BASE funding levies on a statewide basis; and
+12 (B) in making the calculations under subsection (3)(c)(ii)(A) and in calculating the guaranteed tax
+13 base aid ratios under 20-9-366 for the ensuing school fiscal year, the superintendent shall utilize a GTBA
+14 budget area for the prior year based on the adjusted percentages of the basic and per-ANB entitlements.
+15 (4) (a) The adjustments to the multipliers and percentages under subsection (3) are applicable to
+16 state equalization aid distributions in the fiscal year following the adjustment.
+17 (b) Adjustments to the multipliers and percentages made under subsection (3) remain in effect in
+18 subsequent years unless further changed under 20-9-366 or subsection (3) of this section or as otherwise
+19 provided by law."
+20
+21 Section 20. Section 20-9-366, MCA, is amended to read:
+22 "20-9-366. Definitions. Subject to adjustments pursuant to 20-9-336, as used in 20-9-366 through
+23 20-9-371 the following definitions apply:
+24 (1) "County retirement mill value per elementary ANB" or "county retirement mill value per high
+25 school ANB" means the sum of the taxable valuation in the previous year of all property in the county divided by
+26 1,000, with the quotient divided by the total county elementary ANB count or the total county high school ANB
+27 count used to calculate the elementary school districts' and high school districts' prior year total per-ANB
+28 entitlement amounts.
+- 41 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (1) (2) (a) "County elementary District guaranteed tax base ratio" or "county high school guaranteed
+2 tax base ratio" for guaranteed tax base funding for the countywide levy for BASE funding support BASE budget
+3 of an eligible county district means the taxable valuation in the previous year of all property in the county,
+4 divided by the sum of the prior year GTBA budget areas of the elementary school districts or the high school
+5 districts in the county. The GTBA budget areas for joint districts must be prorated to each county in which a part
+6 of the district is located in the same proportion as the district ANB of the joint district is distributed by pupil
+7 residence in each county district, except for property value disregarded because of protested taxes under 15-1-
+8 409(2) or property subject to the creation of a new school district under 20-6-326, divided by the district's prior
+9 year GTBA budget area.
+10 (b) "District mill value per ANB", for school facility entitlement purposes, means the taxable
+11 valuation in the previous year of all property in the district, except for property subject to the creation of a new
+12 school district under 20-6-326, divided by 1,000, with the quotient divided by the ANB count of the district used
+13 to calculate the district's prior year total per-ANB entitlement amount.
+14 (2) "County retirement mill value per elementary ANB" or "county retirement mill value per high
+15 school ANB" means the sum of the taxable valuation in the previous year of all property in the county divided by
+16 1,000, with the quotient divided by the total county elementary ANB count or the total county high school ANB
+17 count used to calculate the elementary school districts' and high school districts' prior year total per-ANB
+18 entitlement amounts.
+19 (3) "Facility guaranteed mill value per ANB", for school facility entitlement guaranteed tax base
+20 purposes, means the sum of the taxable valuation in the previous year of all property in the state, multiplied by
+21 140% and divided by 1,000, with the quotient divided by the total state elementary ANB count or the total state
+22 high school ANB count used to calculate the elementary school districts' and high school districts' prior year
+23 total per-ANB entitlement amounts.
+24 (4) "Guaranteed tax base aid budget area" or "GTBA budget area" means the portion of a district's
+25 BASE budget after BASE aid is subtracted the following payments are subtracted:
+26 (a) direct state aid;
+27 (b) the total data-for-achievement payment;
+28 (c) the total quality educator payment;
+- 42 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (d) the total at-risk student payment;
+2 (e) the total Indian education for all payment;
+3 (f) the total American Indian achievement gap payment;
+4 (g) the total future ready payment; and
+5 (h) the state special education allowable cost payment.
+6 (5) (a) "Statewide elementary guaranteed tax base ratio" or "statewide high school guaranteed tax
+7 base ratio", for guaranteed tax base funding for the countywide levy for BASE funding support BASE budget of
+8 an eligible district, means, subject to adjustment under 20-9-336 and 20-9-365, the sum of the taxable valuation
+9 in the previous year of all property in the state, multiplied by the percentage determined under section 25,
+10 Chapter 424, Laws of 2025, for fiscal year 2027 [section 25] for fiscal year 2028 and each succeeding fiscal
+11 year and divided by the prior year statewide GTBA budget area for the state elementary school districts or the
+12 state high school districts.
+13 (b) "Statewide mill value per elementary ANB" or "statewide mill value per high school ANB", for
+14 school retirement guaranteed tax base purposes, means, subject to adjustment under 20-9-336 and 20-9-365,
+15 the sum of the taxable valuation in the previous year of all property in the state, multiplied by 189% and divided
+16 by 1,000, with the quotient divided by the total state elementary ANB count or the total state high school ANB
+17 amount used to calculate the elementary school districts' and high school districts' prior year total per-ANB
+18 entitlement amounts."
+19
+20 Section 21. Section 20-9-367, MCA, is amended to read:
+21 "20-9-367. Eligibility to receive guaranteed tax base aid or state debt service assistance for
+22 school facilities. (1) If the county elementary or high school guaranteed tax base ratio district guaranteed tax
+23 base ratio of an elementary or high school district is less than the corresponding statewide elementary or high
+24 school guaranteed tax base ratio, the county district may receive guaranteed tax base aid based on the number
+25 of mills levied for the countywide levy for BASE funding support in the district in support of up to 35.3% of the
+26 basic entitlement, up to 35.3% of the total per-ANB entitlement, and up to 40% of the special education
+27 allowable cost payment budgeted within the general fund budget.
+28 (2) If the county retirement mill value per elementary ANB or the county retirement mill value per
+- 43 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 high school ANB is less than the corresponding statewide mill value per elementary ANB or high school ANB,
+2 the county may receive guaranteed tax base aid based on the number of mills levied in the county in support of
+3 the retirement fund budgets of the respective elementary or high school districts in the county.
+4 (3) For the purposes of 20-9-370 and 20-9-371, if the district mill value per elementary ANB or the
+5 district mill value per high school ANB is less than the corresponding statewide mill value per elementary ANB
+6 or statewide mill value per high school ANB, the district may receive debt service assistance in the form of a
+7 state advance or reimbursement for school facilities in support of the debt service fund."
+8
+9 Section 22. Section 20-9-368, MCA, is amended to read:
+10 "20-9-368. Amount of guaranteed tax base aid. (1) The amount of guaranteed tax base aid per
+11 ANB that a county may receive in support of the retirement fund budgets of the elementary school districts in
+12 the county is the difference between the county mill value per elementary ANB and the statewide mill value per
+13 elementary ANB, multiplied by the number of mills levied in support of the retirement fund budgets for the
+14 elementary districts in the county.
+15 (2) The amount of guaranteed tax base aid per ANB that a county may receive in support of the
+16 retirement fund budgets of the high school districts in the county is the difference between the county mill value
+17 per high school ANB and the statewide mill value per high school ANB, multiplied by the number of mills levied
+18 in support of the retirement fund budgets for the high school districts in the county.
+19 (3) The amount of guaranteed tax base aid for each mill levied that a county may receive for the
+20 elementary or high school countywide levy for BASE funding support that a district may receive in support of up
+21 to 35.3% of the basic entitlement, up to 35.3% of the total per-ANB entitlement budgeted within the general
+22 fund budget, and up to 40% of the special education payment is calculated in the following manner:
+23 (a) multiply the countywide elementary or high school district's prior year GTBA budget area by the
+24 corresponding statewide guaranteed tax base ratio;
+25 (b) subtract the prior year taxable valuation of the county district from the product obtained in
+26 subsection (3)(a); and
+27 (c) divide the remainder by 1,000 to determine the equivalent to the dollar amount of guaranteed
+28 tax base aid for each mill levied.
+- 44 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (4) Guaranteed tax base aid provided to any county or district under this section is earmarked to
+2 finance the fund or portion of the fund for which it is provided. If a county or district receives more guaranteed
+3 tax base aid than it is entitled to, the excess must be returned to the state as required by 20-9-344."
+4
+5 Section 23. Section 20-9-369, MCA, is amended to read:
+6 "20-9-369. Duties of superintendent of public instruction and department of revenue. (1) The
+7 superintendent of public instruction shall administer the distribution of guaranteed tax base aid by:
+8 (a) providing each school district and county superintendent, by March 1 of each year, with the
+9 preliminary statewide and county guaranteed tax base ratios and, by May 1 of each year, with the final
+10 statewide and county guaranteed tax base ratios, for use in calculating the guaranteed tax base aid available
+11 for the ensuing school fiscal year;
+12 (b) providing each school district and county superintendent, by March 1 of each year, with the
+13 preliminary statewide, county, and district mill values per ANB and, by May 1 of each year, with the final
+14 statewide, county, and district mill values per ANB, for use in calculating the guaranteed tax base aid and state
+15 advance and reimbursement for school facilities available to counties and districts for the ensuing school fiscal
+16 year;
+17 (c) requiring each county and district that qualifies and applies for guaranteed tax base aid to
+18 report to the county superintendent all budget and accounting information required to administer the guaranteed
+19 tax base aid;
+20 (d) keeping a record of the complete data concerning appropriations available for guaranteed tax
+21 base aid and the entitlements for the aid of the counties and districts that qualify;
+22 (e) distributing the guaranteed tax base aid entitlement to each qualified county or district from the
+23 appropriations for that purpose.
+24 (2) The superintendent shall adopt rules necessary to implement 20-9-366 through 20-9-369.
+25 (3) The department of revenue shall provide the superintendent of public instruction by December
+26 1 of each year a final determination of the taxable value of property within each school district and county of the
+27 state reported to the department of revenue based on information delivered to the county clerk and recorder as
+28 required in 15-10-305.
+- 45 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 (4) The superintendent of public instruction shall calculate the district and statewide guaranteed
+2 tax base ratios by applying the prior year's direct state aid payment."
+3
+4 Section 24. Section 20-9-515, MCA, is amended to read:
+5 "20-9-515. Litigation reserve fund. (1) The trustees of a school district may establish a litigation
+6 reserve fund only when litigation that is pending against the district could result in an award against the district.
+7 (2) At the end of each school fiscal year, the trustees of a district may transfer money from the
+8 general fund, within the adopted budget, to establish the fund.
+9 (3) Upon conclusion of litigation, the balance of the money in the fund reverts to the general fund
+10 and must be used to reduce the district's BASE funding revenue general fund BASE budget levy requirement
+11 computed pursuant to 20-9-141."
+12
+13 NEW SECTION. Section 25. Repealer. The following section of the Montana Code Annotated is
+14 repealed:
+15 20-9-362. Countywide levies to support BASE budgets.
+16
+17 NEW SECTION. Section 26. Transition. (1) The legislature intends [this act] to be fully operational in
+18 fiscal year 2029 with district levies to support BASE budgets levied in fiscal year 2029. The office of public
+19 instruction shall prepare for this implementation and support counties and school districts with this transition,
+20 including any necessary rulemaking, in a timely manner.
+21 (2) (a) The superintendent of public instruction shall determine the multiplier used to calculate
+22 guaranteed tax base funding for district BASE levies in 20-9-366(5)(a) for fiscal year 2029 to result in a
+23 statewide distribution of guaranteed tax base funding for the BASE budgets of school districts equal to the
+24 statewide distribution of guaranteed tax base funding for the countywide levy for BASE funding support in fiscal
+25 year 2028 multiplied by 1.03.
+26 (b) The adjustment to the multiplier under subsection (2)(a) must remain in effect for subsequent
+27 fiscal years unless otherwise provided by law.
+28
+- 46 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1838.1
+1 NEW SECTION. Section 27. Codification instruction. [Section 1] is intended to be codified as an
+2 integral part of Title 15, chapter 1, part 4, and the provisions of Title 15, chapter 1, part 4, apply to [section 1].
+3
+4 NEW SECTION. Section 28. Applicability. [This act] applies to fiscal years beginning on or after
+5 July 1, 2028.
+6 - END -
+- 47 - Authorized Print Version – ****

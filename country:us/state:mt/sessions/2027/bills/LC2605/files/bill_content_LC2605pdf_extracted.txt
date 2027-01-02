@@ -1,0 +1,729 @@
+Title: 
+Official Title: 
+Source: versions - LC2605.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC2605.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT REVISING REAL PROPERTY APPRAISAL LAWS; REQUIRING
+5 THE EXCLUSION OF REAL ESTATE TRANSACTION EXPENSES FROM REAL PROPERTY VALUES;
+6 PROVIDING FOR SEPARATE REPORTING OF REAL ESTATE TRANSACTION EXPENSES; REQUIRING
+7 THE USE OF ADJUSTED REAL ESTATE SALES PRICES IN REAL PROPERTY APPRAISALS; PROVIDING
+8 DEFINITIONS; PROVIDING RULEMAKING AUTHORITY; AMENDING SECTIONS 15-1-101, 15-6-145, 15-7-
+9 102, 15-7-305, 15-7-307, 15-8-111, AND 39-71-118, MCA; AND PROVIDING AN EFFECTIVE DATE AND AN
+10 APPLICABILITY DATE.”
+11
+12 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+13
+14 NEW SECTION. Section 1. Legislative findings and purpose. (1) The legislature finds that:
+15 (a) real estate transaction expenses represent the cost of transferring ownership of real property
+16 and do not independently establish or increase the value of the underlying real property;
+17 (b) the inclusion of real estate transaction expenses in comparable sales data may artificially
+18 increase property valuations for taxation purposes; and
+19 (c) property owners should not be subject to recurring property taxation on the value of services
+20 and fees associated with a previous transfer of real property.
+21 (2) It is the intent of the legislature to establish a uniform method of excluding real estate
+22 transaction expenses from property valuations used for taxation.
+23
+24 Section 2. Section 15-1-101, MCA, is amended to read:
+25 "15-1-101. Definitions. (1) Except as otherwise specifically provided, when terms mentioned in this
+26 section are used in connection with taxation, they are defined in the following manner:
+27 (a) The term "adjusted sale price" means the total consideration paid for real property less
+28 documented real estate transaction expenses included in that consideration, regardless of whether the
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 expenses are paid by the buyer, seller, or another party.
+2 (a) (b) The term "agricultural" refers to:
+3 (i) the production of food, feed, and fiber commodities, livestock and poultry, bees, biological
+4 control insects, fruits and vegetables, and sod, ornamental, nursery, and horticultural crops that are raised,
+5 grown, or produced for commercial purposes; and
+6 (ii) the raising of domestic animals and wildlife in domestication or a captive environment.
+7 (b) (c) The term "assessed value" means the value of property as defined in 15-8-111.
+8 (c) (d) The term "average wholesale value" means the value to a dealer prior to reconditioning and the
+9 profit margin shown in national appraisal guides and manuals or the valuation schedules of the department.
+10 (d) (e) (i) The term "commercial", when used to describe property, means property used or owned by
+11 a business, a trade, or a corporation as defined in 35-2-114 or used for the production of income, including
+12 industrial property defined in subsection (1)(j) (1)(l), and excluding property described in subsection (1)(d)(ii)
+13 (1)(e)(ii).
+14 (ii) The following types of property are not commercial:
+15 (A) agricultural lands;
+16 (B) timberlands and forest lands;
+17 (C) single-family residences and ancillary improvements and improvements necessary to the
+18 function of a bona fide farm, ranch, or stock operation;
+19 (D) mobile homes and manufactured homes used exclusively as a residence except when held by
+20 a distributor or dealer as stock in trade; and
+21 (E) all property described in 15-6-135.
+22 (e) (f) The term "comparable property" means property that:
+23 (i) has similar use, function, and utility;
+24 (ii) is influenced by the same set of economic trends and physical, governmental, and social
+25 factors; and
+26 (iii) has the potential of a similar highest and best use.
+27 (f) (g) The term "credit" means solvent debts, secured or unsecured, owing to a person.
+28 (g) (h) (i) "Department", except as provided in subsection (1)(g)(ii) (1)(h)(ii), means the department of
+- 2 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 revenue provided for in 2-15-1301.
+2 (ii) In chapters 70 and 71, department means the department of transportation provided for in 2-
+3 15-2501.
+4 (h) (i) The term "digital assets" means cryptocurrencies, natively electronic assets, including stable
+5 coins and nonfungible tokens, and other digital-only assets that confer economic, proprietary, or access rights
+6 or powers.
+7 (i) (j) The terms "gas" and "natural gas" are synonymous and mean gas as defined in 82-1-111(2).
+8 The terms include all natural gases and all other fluid hydrocarbons, including methane gas or any other natural
+9 gas found in any coal formation.
+10 (j) (k) The term "improvements" includes all buildings, structures, fences, and improvements situated
+11 upon, erected upon, or affixed to land. When the department determines that the permanency of location of a
+12 mobile home, manufactured home, or housetrailer has been established, the mobile home, manufactured
+13 home, or housetrailer is presumed to be an improvement to real property. A mobile home, manufactured home,
+14 or housetrailer may be determined to be permanently located only when it is attached to a foundation that
+15 cannot feasibly be relocated and only when the wheels are removed.
+16 (k) (l) "Industrial property" for purposes of this section includes all land used for industrial purposes,
+17 improvements, and buildings used to house the industrial process and all storage facilities. Under this section,
+18 industrial property does not include personal property classified and taxed under 15-6-135 or 15-6-138.
+19 (l) (m) The term "leasehold improvements" means improvements to mobile homes and mobile homes
+20 located on land owned by another person. This property is assessed under the appropriate classification, and
+21 the taxes are due and payable in two payments as provided in 15-24-202. Delinquent taxes on leasehold
+22 improvements are a lien only on the leasehold improvements.
+23 (m) (n) The term "livestock" means cattle, sheep, swine, goats, horses, mules, asses, llamas, alpacas,
+24 bison, ostriches, rheas, emus, and domestic ungulates.
+25 (n) (o) (i) The term "manufactured home" means a residential dwelling built in a factory in accordance
+26 with the United States department of housing and urban development code and the federal Manufactured
+27 Home Construction and Safety Standards.
+28 (ii) A manufactured home does not include a mobile home, as defined in subsection (1)(p) (1)(q),
+- 3 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 or a mobile home or housetrailer constructed before the federal Manufactured Home Construction and Safety
+2 Standards went into effect on June 15, 1976.
+3 (o) (p) The term "market value" means the value of property as provided in 15-8-111.
+4 (p) (q) The term "mobile home" means forms of housing known as "trailers", "housetrailers", or "trailer
+5 coaches" exceeding 8 feet in width or 45 feet in length, designed to be moved from one place to another by an
+6 independent power connected to them, or any trailer, housetrailer, or trailer coach up to 8 feet in width or 45
+7 feet in length used as a principal residence.
+8 (q) (r) The term "personal property" includes everything that is the subject of ownership but that is not
+9 included within the meaning of the terms "real estate" and "improvements" and "intangible personal property" as
+10 that term is defined in 15-6-218.
+11 (r) (s) The term "poultry" includes all chickens, turkeys, geese, ducks, and other birds raised in
+12 domestication to produce food or feathers.
+13 (s) (t) The term "property" includes money, credits, bonds, stocks, franchises, and all other matters
+14 and things, real, personal, and mixed, capable of private ownership. This definition may not be construed to
+15 authorize the taxation of the stocks of a company or corporation when the property of the company or
+16 corporation represented by the stocks is within the state and has been taxed.
+17 (t) (u) The term "real estate" includes:
+18 (i) the possession of, claim to, ownership of, or right to the possession of land;
+19 (ii) all mines, minerals, and quarries in and under the land subject to the provisions of 15-23-501
+20 and Title 15, chapter 23, part 8;
+21 (iii) all timber belonging to individuals or corporations growing or being on the lands of the United
+22 States; and
+23 (iv) all rights and privileges appertaining to mines, minerals, quarries, and timber.
+24 (v) The term "real estate transaction expense" means a documented fee, commission, charge, or
+25 other expense directly associated with the sale, purchase, financing, or transfer of ownership of real property,
+26 including:
+27 (i) real estate broker and agent commissions;
+28 (ii) title insurance premiums;
+- 4 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 (iii) title search and title examination fees;
+2 (iv) closing and settlement fees;
+3 (v) escrow fees;
+4 (vi) document preparation fees;
+5 (vii) recording and transfer fees;
+6 (viii) mortgage origination fees and financing charges;
+7 (ix) attorney fees directly related to the transfer;
+8 (x) appraisal and inspection fees;
+9 (xi) seller-paid buyer closing costs and other transaction-related concessions; and
+10 (xii) other documented expenses directly attributable to the transfer of ownership that do not
+11 constitute improvements to the real property.
+12 (u) (w) "Recreational" means hunting, fishing, swimming, boating, waterskiing, camping, biking, hiking,
+13 and winter sports, including but not limited to skiing, skating, and snowmobiling.
+14 (v) (x) "Research and development firm" means an entity incorporated under the laws of this state or
+15 a foreign corporation authorized to do business in this state whose principal purpose is to engage in theoretical
+16 analysis, exploration, and experimentation and the extension of investigative findings and theories of a scientific
+17 and technical nature into practical application for experimental and demonstration purposes, including the
+18 experimental production and testing of models, devices, equipment, materials, and processes.
+19 (w) (y) The term "stock in trade" means any mobile home, manufactured home, or housetrailer that is
+20 listed by the dealer as inventory and that is offered for sale, is unoccupied, and is not located on a permanent
+21 foundation. Inventory does not have to be located at the business location of a dealer or a distributor.
+22 (x) (z) The term "taxable value" means the market value multiplied by the classification tax rate as
+23 provided for in Title 15, chapter 6, part 1.
+24 (y) (aa) The term "taxes" in relation to property under 15-6-133, 15-6-134, or 15-6-143 is the amount
+25 owed by a taxpayer that is the market value multiplied by the tax rate multiplied by the applicable mills,
+26 exclusive of local fees and assessments.
+27 (2) The phrase "municipal corporation" or "municipality" or "taxing unit" includes a county, city,
+28 incorporated town, township, school district, irrigation district, or drainage district or a person, persons, or
+- 5 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 organized body authorized by law to establish tax levies for the purpose of raising public revenue.
+2 (3) The term "state board", "Montana board", or "board" when used without other qualification
+3 means the Montana tax appeal board."
+4
+5 Section 3. Section 15-6-145, MCA, is amended to read:
+6 "15-6-145. Class twelve property -- description -- taxable percentage. (1) Class twelve property
+7 includes all property of a railroad car company as defined in 15-23-211, all railroad transportation property as
+8 described in the Railroad Revitalization and Regulatory Reform Act of 1976 as it read on January 1, 1986, and
+9 all airline transportation property as described in the Tax Equity and Fiscal Responsibility Act of 1982 as it read
+10 on January 1, 1986.
+11 (2) For the tax year beginning January 1, 1991, and for each tax year thereafter, class twelve
+12 property is taxed at the percentage rate "R", to be determined by the department as provided in subsection (3),
+13 or 12%, whichever is less.
+14 (3) R = A/B where:
+15 (a) A is the total statewide taxable value of all commercial property, except class twelve property,
+16 as commercial property is described in 15-1-101(1)(d)(1)(e); and
+17 (b) B is the total statewide market value of all commercial property, except class twelve property,
+18 as commercial property is described in 15-1-101(1)(d)(1)(e).
+19 (4) (a) For the taxable year beginning January 1, 1986, and for every taxable year thereafter, the
+20 department shall conduct a sales assessment ratio study of all commercial and industrial real property and
+21 improvements. The study must be based on:
+22 (i) assessments of such property as of January 1 of the year for which the study is being
+23 conducted; and
+24 (ii) a statistically valid sample of sales using data from realty transfer certificates filed during the
+25 same taxable year or from the immediately preceding taxable year, but only if a sufficient number of certificates
+26 is unavailable from the current taxable year to provide a statistically valid sample.
+27 (b) The department shall determine the value-weighted mean sales assessment ratio "M" for all
+28 such property and reduce the taxable value of property described in this subsection (4) only, by multiplying the
+- 6 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 total statewide taxable value of property described in subsection (4)(a) by "M" prior to calculating "A" in
+2 subsection (3)(a).
+3 (c) The adjustment referred to in subsection (4)(b) will be made beginning January 1, 1986, and in
+4 each subsequent tax year to equalize the railroad taxable values.
+5 (5) For the purpose of complying with the Railroad Revitalization and Regulatory Reform Act of
+6 1976, as it read on January 1, 1986, the rate "R" referred to in this section is the equalized average tax rate
+7 generally applicable to commercial and industrial property, except class twelve property, as commercial
+8 property is defined in 15-1-101(1)(d)(1)(e)."
+9
+10 Section 4. Section 15-7-102, MCA, is amended to read:
+11 "15-7-102. Notice of classification, market value, and taxable value to owners -- appeals. (1) (a)
+12 Except as provided in 15-7-138, the department shall mail or provide electronically to each owner or purchaser
+13 under contract for deed a notice that includes the land classification, market value, and taxable value of the
+14 land and improvements owned or being purchased. A notice must be mailed or, with property owner consent,
+15 provided electronically to the owner only if one or more of the following changes pertaining to the land or
+16 improvements have been made since the last notice:
+17 (i) change in ownership;
+18 (ii) change in classification;
+19 (iii) change in valuation; or
+20 (iv) addition or subtraction of personal property affixed to the land.
+21 (b) The notice must include the following for the taxpayer's informational and informal classification
+22 and appraisal review purposes:
+23 (i) a notice of the availability of all the property tax assistance programs available to property
+24 taxpayers, including the intangible land value assistance program provided for in 15-6-240, the property tax
+25 assistance programs provided for in Title 15, chapter 6, part 3, the homestead reduced tax rate provided for in
+26 15-6-405, the rental property reduced tax rate provided for in 15-6-411, the state property tax assistance
+27 provided for in 15-6-701, and the residential property tax credit for the elderly provided for in 15-30-2337
+28 through 15-30-2341;
+- 7 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 (ii) the total amount of mills levied against the property in the prior year;
+2 (iii) the market value for the prior reappraisal cycle;
+3 (iv) if the market value has increased by more than 10%, an explanation for the increase in
+4 valuation;
+5 (v) a statement that the notice is not a tax bill; and
+6 (vi) a taxpayer option to request an informal classification and appraisal review by checking a box
+7 on the notice and returning it to the department.
+8 (c) When the department uses an appraisal method that values land and improvements as a unit,
+9 including the sales comparison approach for residential condominiums or the income approach for commercial
+10 property, the notice must contain a combined appraised value of land and improvements.
+11 (d) Any misinformation provided in the information required by subsection (1)(b) does not affect the
+12 validity of the notice and may not be used as a basis for a challenge of the legality of the notice.
+13 (2) (a) Except as provided in subsection (2)(c), the department shall assign each classification and
+14 appraisal to the correct owner or purchaser under contract for deed and mail or provide electronically the notice
+15 in written or electronic form, adopted by the department, containing sufficient information in a comprehensible
+16 manner designed to fully inform the taxpayer as to the classification and appraisal of the property and of
+17 changes over the prior tax year.
+18 (b) The notice must advise the taxpayer that in order to be eligible for a refund of taxes from an
+19 appeal of the classification or appraisal, the taxpayer is required to pay the taxes under protest as provided in
+20 15-1-402.
+21 (c) The department is not required to mail or provide electronically the notice to a new owner or
+22 purchaser under contract for deed unless the department has received the realty transfer certificate from the
+23 clerk and recorder as provided in 15-7-304 and has processed the certificate before the notices required by
+24 subsection (2)(a) are mailed or provided electronically. The department shall notify the county tax appeal board
+25 of the date of the mailing or the date when the taxpayer is informed the information is available electronically.
+26 (3) (a) If the owner of any land and improvements is dissatisfied with the appraisal as it reflects the
+27 market value of the property as determined by the department or with the classification of the land or
+28 improvements, the owner may request an informal classification and appraisal review by submitting an
+- 8 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 objection on written or electronic forms provided by the department for that purpose or by checking a box on the
+2 notice and returning it to the department in a manner prescribed by the department. The appeal may include a
+3 request to review whether real estate transaction expenses were improperly included in the valuation. The
+4 following timelines apply to objections:
+5 (i) For property other than class three property described in 15-6-133, class four property
+6 described in 15-6-134, class ten property described in 15-6-143, and centrally assessed property described in
+7 15-23-101, the objection must be submitted within 30 days from the date on the notice.
+8 (ii) For class three property described in 15-6-133, class four property described in 15-6-134, and
+9 class ten property described in 15-6-143, the objection may be made only once each valuation cycle. An
+10 objection must be made in writing or by checking a box on the notice within 30 days from the date on the
+11 classification and appraisal notice for a reduction in the appraised value to be considered for both years of the
+12 2-year valuation cycle. An objection made more than 30 days from the date of the classification and appraisal
+13 notice will be applicable only for the second year of the 2-year valuation cycle. For an objection to apply to the
+14 second year of the valuation cycle, the taxpayer shall make the objection in writing or by checking a box on the
+15 notice no later than June 1 of the second year of the valuation cycle or, if a classification and appraisal notice is
+16 received in the second year of the valuation cycle, within 30 days from the date on the notice.
+17 (iii) For centrally assessed property described in 15-23-101(2)(a), the objection must be submitted
+18 within 20 days from the date on the notice. A taxpayer may submit an objection up to 10 days after this deadline
+19 on request to the department.
+20 (iv) (A) For centrally assessed property described in 15-23-101(2)(b) and (2)(c), an objection to the
+21 valuation or classification may be made only once each valuation cycle. An objection must be made in writing
+22 within the time period specified in subsection (3)(a)(iii) for a reduction in the appraised value to be considered
+23 for both years of the 2-year valuation cycle. An objection made after the deadline specified in subsection
+24 (3)(a)(iii) will be applicable only for the second year of the 2-year valuation cycle. For an objection to apply to
+25 the second year of the valuation cycle, the taxpayer shall make the objection in writing no later than June 1 of
+26 the second year of the valuation cycle or, if a classification and appraisal notice is received in the second year
+27 of the valuation cycle, within the time period specified in subsection (3)(a)(iii).
+28 (B) If a property owner has exhausted the right to object to a valuation, as provided for in
+- 9 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 subsection (3)(a)(iv)(A), the property owner may ask the department to consider extenuating circumstances to
+2 adjust the value of property described in 15-23-101(2)(b) or (2)(c). Occurrences that may result in an
+3 adjustment to the value include but are not limited to extraordinary, unusual, or infrequent events that are
+4 material in nature and of a character different from the typical or customary business operations, that are not
+5 expected to recur frequently, and that are not normally considered in the evaluation of the operating results of a
+6 business, including bankruptcies, acquisitions, sales of assets, or mergers.
+7 (b) If the objection relates to residential or commercial property and the objector agrees to the
+8 confidentiality requirements, the department shall provide to the objector, by posted mail or electronically, within
+9 8 weeks of submission of the objection, the following information:
+10 (i) the methodology and sources of data used by the department in the valuation of the property;
+11 and
+12 (ii) if the department uses a blend of evaluations developed from various sources, the reasons that
+13 the methodology was used.
+14 (c) At the request of the objector or a representative of the objector, and only if the objector or
+15 representative signs a written or electronic confidentiality agreement, the department shall provide in written or
+16 electronic form:
+17 (i) comparable sales data used by the department to value the property;
+18 (ii) sales data used by the department to value residential property in the property taxpayer's
+19 market model area; and
+20 (iii) if the cost approach was used by the department to value residential property, the
+21 documentation required in 15-8-111(3) regarding why the comparable sales approach was not reliable.
+22 (d) For properties valued using the income approach as one approximation of market value, notice
+23 must be provided that the taxpayer will be given a form to acknowledge confidentiality requirements for the
+24 receipt of all aggregate model output that the department used in the valuation model for the property.
+25 (e) The review must be conducted informally and is not subject to the contested case procedures
+26 of the Montana Administrative Procedure Act. As a part of the review, the department may consider the actual
+27 selling price of the property and other relevant information presented by the taxpayer in support of the
+28 taxpayer's opinion as to the market value of the property. The department shall consider an independent
+- 10 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 appraisal provided by the taxpayer if the appraisal meets standards set by the Montana board of real estate
+2 appraisers and the appraisal was completed within 6 months of the valuation date pursuant to 15-8-201. If the
+3 department does not use the appraisal provided by the taxpayer in conducting the appeal, the department shall
+4 provide to the taxpayer the reason for not using the appraisal. The department shall give reasonable notice to
+5 the taxpayer of the time and place of the review.
+6 (f) After the review, the department shall determine the correct appraisal and classification of the
+7 land or improvements and notify the taxpayer of its determination by mail or electronically. The department may
+8 not determine an appraised value that is higher than the value that was the subject of the objection unless the
+9 reason for an increase was the result of a physical change in the property or caused by an error in the
+10 description of the property or data available for the property that is kept by the department and used for
+11 calculating the appraised value. In the notification, the department shall state its reasons for revising the
+12 classification or appraisal. When the proper appraisal and classification have been determined, the land must
+13 be classified and the improvements appraised in the manner ordered by the department.
+14 (4) Whether a review as provided in subsection (3) is held or not, the department may not adjust
+15 an appraisal or classification upon the taxpayer's objection unless:
+16 (a) the taxpayer has submitted an objection on written or electronic forms provided by the
+17 department or by checking a box on the notice; and
+18 (b) the department has provided to the objector by mail or electronically its stated reason in writing
+19 for making the adjustment.
+20 (5) A taxpayer's written objection or objection made by checking a box on the notice and
+21 supplemental information provided by a taxpayer that elects to check a box on the notice to a classification or
+22 appraisal and the department's notification to the taxpayer of its determination and the reason for that
+23 determination are public records. The department shall make the records available for inspection during regular
+24 office hours.
+25 (6) Except as provided in 15-2-302 and 15-23-102, if a property owner feels aggrieved by the
+26 classification or appraisal made by the department after the review provided for in subsection (3), the property
+27 owner has the right to first appeal to the county tax appeal board and then to the Montana tax appeal board,
+28 whose findings are final subject to the right of review in the courts. The appeal to the county tax appeal board,
+- 11 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 pursuant to 15-15-102, must be filed within 30 days from the date on the notice of the department's
+2 determination. A county tax appeal board or the Montana tax appeal board may consider the actual selling price
+3 of the property, independent appraisals of the property, negative property features that differentiate the subject
+4 property from the department's comparable sales, and other relevant information presented by the taxpayer as
+5 evidence of the market value of the property. If the county tax appeal board or the Montana tax appeal board
+6 determines that an adjustment should be made, the department shall adjust the base value of the property in
+7 accordance with the board's order."
+8
+9 Section 5. Section 15-7-305, MCA, is amended to read:
+10 "15-7-305. Realty transfer certificate required -- disclosures -- documentation. (1) The county
+11 clerk and recorder shall require the parties to the transaction or their agents or representatives to complete a
+12 certificate declaring the consideration paid or to be paid for the real estate transferred. The certificate must
+13 separately disclose:
+14 (a) the gross consideration paid or to be paid for the real property;
+15 (b) real estate broker and agent commissions;
+16 (c) title insurance premiums and title search and title examination fees;
+17 (d) closing and settlement fees;
+18 (e) other real estate transaction expenses; and
+19 (f) the adjusted sale price of the real property.
+20 (2) An instrument or deed evidencing a transfer of real estate may not be accepted for recordation
+21 until the certificate has been received by the county clerk and recorder. The validity or effectiveness of an
+22 instrument or deed between the parties to it is not affected by failure to comply with the provisions in this part.
+23 (3) (a) Except as provided in 85-2-423, the form of certificate must be prescribed by the
+24 department of revenue, and the department shall provide an adequate supply of forms to each county clerk and
+25 recorder in the state.
+26 (b) The department shall coordinate with the department of natural resources and conservation
+27 and the water court to develop water right ownership update forms. The water right ownership update form
+28 must be part of or attached to the realty transfer certificate.
+- 12 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 (c) The department may require reasonable supporting documentation to verify reported real
+2 estate transaction expenses.
+3 (4) The clerk and recorder shall prepare a certificate for each contract for deed filed for recording.
+4 (5) The clerk and recorder shall transmit each executed certificate to the department."
+5
+6 Section 6. Section 15-7-307, MCA, is amended to read:
+7 "15-7-307. Certificate -- exceptions. The certificate required by this part applies to all transfers.
+8 However, the certificate filed for the following transfers need not disclose the consideration paid or to be paid
+9 for the real estate transferred:
+10 (1) an instrument recorded prior to July 1, 1975;
+11 (2) the sale of agricultural land when the land is used for agricultural purposes;
+12 (3) the sale of timberland when the land is used for producing timber;
+13 (4) (2) a transfer by the United States, this state, or any instrumentality, agency, or subdivision of the
+14 United States or this state;
+15 (5) (3) an instrument that (without added consideration) confirms, corrects, modifies, or supplements a
+16 previously recorded instrument;
+17 (6) (4) a transfer pursuant to a court decree;
+18 (7) (5) a transfer pursuant to mergers, consolidations, or reorganizations of corporations, partnerships,
+19 or other business entities;
+20 (8) (6) a transfer by a subsidiary corporation to its parent corporation without actual consideration or in
+21 sole consideration of the cancellation or surrender of subsidiary stock;
+22 (9) (7) a transfer of decedents' estates;
+23 (10) (8) a transfer of a gift;
+24 (11) (9) a transfer between husband and wife or parent and child with only nominal actual consideration
+25 for the transfer;
+26 (12) (10) an instrument the effect of which is to transfer the property to the same party or parties;
+27 (13) (11) a sale for delinquent taxes or assessments, a sheriff's sale, or a sale pursuant to a
+28 bankruptcy court order;
+- 13 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 (14) (12) a transfer made in contemplation of death."
+2
+3 Section 7. Section 15-8-111, MCA, is amended to read:
+4 "15-8-111. Appraisal -- market value standard -- exceptions -- rulemaking. (1) All taxable property
+5 must be appraised at 100% of its market value except as otherwise provided.
+6 (2) (a) Market value is the value at which property would change hands between a willing buyer
+7 and a willing seller, neither being under any compulsion to buy or to sell and both having reasonable knowledge
+8 of relevant facts.
+9 (b) If the department uses the cost approach as one approximation of market value, the
+10 department shall fully consider reduction in value caused by depreciation, whether through physical
+11 depreciation, functional obsolescence, or economic obsolescence.
+12 (c) If the department uses the income approach as one approximation of market value and
+13 sufficient, relevant information on comparable sales and construction cost exists, the department shall rely upon
+14 the two methods that provide a similar market value as the better indicators of market value.
+15 (d) Except as provided in subsection (4), the market value of special mobile equipment and
+16 agricultural tools, implements, and machinery is the average wholesale value shown in national appraisal
+17 guides and manuals or the value before reconditioning and profit margin. The department shall prepare
+18 valuation schedules showing the average wholesale value when a national appraisal guide does not exist.
+19 (3) (a) In valuing class four residential and commercial property described in 15-6-134, the
+20 department shall conduct the appraisal following the appropriate uniform standards of professional appraisal
+21 practice for mass appraisal promulgated by the appraisal standards board of the appraisal foundation. In
+22 valuing the property, the department shall use information available from any source considered reliable.
+23 Comparable properties used for valuation must represent similar properties within an acceptable proximity of
+24 the property being valued. The department shall use the same valuation method to value residential properties
+25 in the same neighborhood or subdivision unless there is a compelling reason to use a different approach.
+26 (b) When valuing residential property under the cost approach, the department shall document
+27 why the comparable sales model does not support usage of the comparable sales approach, including an
+28 analysis of whether the cost approach is used for other class four residential property in the market area.
+- 14 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 (4) The department may not adopt a lower or different standard of value from market value in
+2 making the official assessment and appraisal of the value of property, except:
+3 (a) the market value for agricultural implements and machinery is the average wholesale value
+4 category as provided in published national agricultural and implement valuation guides. The valuation guide
+5 must provide average wholesale values specific to the state of Montana or a region that includes the state of
+6 Montana. The department shall adopt by rule the valuation guides used as provided in this subsection (4)(a). If
+7 the average wholesale value category is unavailable, the department shall use a comparable wholesale value
+8 category.
+9 (b) (i) for condominium property, the department shall establish the value as provided in
+10 subsection (5) (6); and
+11 (ii) for a townhome or townhouse, as defined in 70-23-102, the department shall determine the
+12 value in a manner established by the department by rule; and
+13 (c) as otherwise authorized in Titles 15 and 61 and subsection (5) of this section.
+14 (5) When valuing real property, the department shall:
+15 (a) exclude real estate transaction expenses, except that a real estate transaction expense may
+16 not be deducted more than once or deducted from a sale price in which the expense was not included;
+17 (b) use adjusted sale prices when developing market value, comparable sales data, mass
+18 appraisal models, market trend analyses, and sales assessment ratio studies;
+19 (c) apply transaction expense adjustments uniformly to similarly situated properties;
+20 (d) establish a reasonable, documented method of estimating transaction expenses when actual
+21 expenses cannot be obtained;
+22 (e) ensure that transaction expenses are not subsequently incorporated into property valuations
+23 through appraisal model adjustments or other valuation methods; and
+24 (f) provide a property owner, upon request and subject to applicable confidentiality requirements,
+25 an explanation of the methodology used to exclude transaction expenses from the owner's property valuation.
+26 (5) (6) (a) Subject to subsection (5)(c) (6)(c), if sufficient, relevant information on comparable sales is
+27 available, the department shall use the sales comparison approach to appraise residential condominium units.
+28 Because the undivided interest in common elements is included in the sales price of the condominium units, the
+- 15 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 department is not required to separately allocate the value of the common elements to the individual units being
+2 valued.
+3 (b) Subject to subsection (5)(c) (6)(c), if sufficient, relevant information on income is made
+4 available to the department, the department shall use the income approach to appraise commercial
+5 condominium units. Because the undivided interest in common elements contributes directly to the income-
+6 producing capability of the individual units, the department is not required to separately allocate the value of the
+7 common elements to the individual units being valued.
+8 (c) If sufficient, relevant information on comparable sales is not available for residential
+9 condominium units or if sufficient, relevant information on income is not made available for commercial
+10 condominium units, the department shall value condominiums using the cost approach. When using the cost
+11 approach, the department shall value the units individually and allocate only the common area elements to the
+12 units based on the percentage of undivided interest in the condominium declaration.
+13 (6) (7) For purposes of taxation, assessed value is the same as appraised value.
+14 (7) (8) The taxable value for all property is the market value multiplied by the tax rate for each class of
+15 property.
+16 (8) (9) The market value of properties in 15-6-131 through 15-6-134, 15-6-143, and 15-6-145 is as
+17 follows:
+18 (a) Properties in 15-6-131, under class one, are assessed at 100% of the annual net proceeds
+19 after deducting the expenses specified and allowed by 15-23-503 or, if applicable, as provided in 15-23-515,
+20 15-23-516, 15-23-517, or 15-23-518.
+21 (b) Properties in 15-6-132, under class two, are assessed at 100% of the annual gross proceeds.
+22 (c) Properties in 15-6-133, under class three, are assessed at 100% of the productive capacity of
+23 the lands when valued for agricultural purposes. All lands that meet the qualifications of 15-7-202 are valued as
+24 agricultural lands for tax purposes.
+25 (d) Properties in 15-6-134, under class four, are assessed at 100% of market value.
+26 (e) Properties in 15-6-143, under class ten, are assessed at 100% of the forest productivity value
+27 of the land when valued as forest land.
+28 (f) Railroad transportation properties in 15-6-145 are assessed based on the valuation formula
+- 16 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 described in 15-23-205.
+2 (9) (10) Land and the improvements on the land are separately assessed when any of the following
+3 conditions occur:
+4 (a) ownership of the improvements is different from ownership of the land;
+5 (b) the taxpayer makes a written request; or
+6 (c) the land is outside an incorporated city or town.
+7 (11) The department shall adopt rules necessary to implement this section, including procedures for
+8 reporting, verifying, estimating, and excluding real estate transaction expenses.
+9 (10) (12) For the purpose of this section, the term "compelling reason" includes but is not limited
+10 to the following:
+11 (a) there are no comparable sales in the neighborhood or subdivision;
+12 (b) the comparable sales model prepared by the department shows that the subject property
+13 cannot be valued using the market sales approach; or
+14 (c) other residential properties in the same neighborhood or subdivision are also valued using the
+15 cost approach and not the market sales approach."
+16
+17 Section 8. Section 39-71-118, MCA, is amended to read:
+18 "39-71-118. Employee, worker, volunteer, volunteer firefighter, and volunteer emergency care
+19 provider defined -- election of coverage. (1) As used in this chapter, the term "employee" or "worker" means:
+20 (a) each person in this state, including a contractor other than an independent contractor, who is in
+21 the service of an employer, as defined by 39-71-117, under any appointment or contract of hire, expressed or
+22 implied, oral or written. The terms include aliens and minors, whether lawfully or unlawfully employed, and all of
+23 the elected and appointed paid public officers and officers and members of boards of directors of quasi-public
+24 or private corporations, except those officers identified in 39-71-401(2), while rendering actual service for the
+25 corporations for pay. Casual employees, as defined by 39-71-116, are included as employees if they are not
+26 otherwise covered by workers' compensation and if an employer has elected to be bound by the provisions of
+27 the compensation law for these casual employments, as provided in 39-71-401(2). Household or domestic
+28 employment is excluded.
+- 17 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 (b) any juvenile who is performing work under authorization of a district court judge in a
+2 delinquency prevention or rehabilitation program;
+3 (c) a person who is receiving on-the-job vocational rehabilitation training or other on-the-job
+4 training under a state or federal vocational training program, whether or not under an appointment or contract of
+5 hire with an employer, as defined in 39-71-117, and, except as provided in subsection (7), whether or not
+6 receiving payment from a third party. However, this subsection (1)(c) does not apply to students enrolled in
+7 vocational training programs, as outlined in this subsection, while they are on the premises of a public school or
+8 community college.
+9 (d) an aircrew member or other person who is employed as a volunteer under 67-2-105;
+10 (e) a person, other than a juvenile as described in subsection (1)(b), who is performing community
+11 service for a nonprofit organization or association or for a federal, state, or local government entity under a
+12 court order, or an order from a hearings officer as a result of a probation or parole violation, whether or not
+13 under appointment or contract of hire with an employer, as defined in 39-71-117, and whether or not receiving
+14 payment from a third party. For a person covered by the definition in this subsection (1)(e):
+15 (i) compensation benefits must be limited to medical expenses pursuant to 39-71-704 and an
+16 impairment award pursuant to 39-71-703 that is based upon the minimum wage established under Title 39,
+17 chapter 3, part 4, for a full-time employee at the time of the injury; and
+18 (ii) premiums must be paid by the employer, as defined in 39-71-117(3), and must be based upon
+19 the minimum wage established under Title 39, chapter 3, part 4, for the number of hours of community service
+20 required under the order from the court or hearings officer.
+21 (f) an inmate working in a federally certified prison industries program authorized under 53-30-
+22 132;
+23 (g) a volunteer firefighter as described in 7-33-4109 or a person who provides ambulance services
+24 under Title 7, chapter 34, part 1;
+25 (h) a person placed at a public or private entity's worksite pursuant to 53-4-704. The person is
+26 considered an employee for workers' compensation purposes only. The department of public health and human
+27 services shall provide workers' compensation coverage for recipients of cash assistance, as defined in 53-4-
+28 201, or for participants in the food stamp program, as defined in 53-2-902, who are placed at public or private
+- 18 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 worksites through an endorsement to the department of public health and human services' workers'
+2 compensation policy naming the public or private worksite entities as named insureds under the policy. The
+3 endorsement may cover only the entity's public assistance participants and may be only for the duration of each
+4 participant's training while receiving cash assistance or while participating in the food stamp program under a
+5 written agreement between the department of public health and human services and each public or private
+6 entity. The department of public health and human services may not provide workers' compensation coverage
+7 for individuals who are covered for workers' compensation purposes by another state or federal employment
+8 training program. Premiums and benefits must be based upon the wage that a probationary employee is paid
+9 for work of a similar nature at the assigned worksite.
+10 (i) subject to subsection (11), a member of a religious corporation, religious organization, or
+11 religious trust while performing services for the religious corporation, religious organization, or religious trust, as
+12 described in 39-71-117(1)(d); and
+13 (j) a member of the army national guard or air national guard while performing state military duty
+14 as defined in 10-1-1003.
+15 (2) The terms defined in subsection (1) do not include a person who is:
+16 (a) performing voluntary service at a recreational facility and who receives no compensation for
+17 those services other than meals, lodging, or the use of the recreational facilities;
+18 (b) performing services as a volunteer, except for a person who is otherwise entitled to coverage
+19 under the laws of this state. As used in this subsection (2)(b), "volunteer" means a person who performs
+20 services on behalf of an employer, as defined in 39-71-117, but who does not receive wages as defined in 39-
+21 71-123.
+22 (c) serving as a foster parent, licensed as a foster care provider in accordance with 52-2-621, and
+23 providing care without wage compensation to no more than six foster children in the provider's own residence.
+24 The person may receive reimbursement for providing room and board, obtaining training, respite care, leisure
+25 and recreational activities, and providing for other needs and activities arising in the provision of in-home foster
+26 care.
+27 (d) performing temporary agricultural work for an employer if the person performing the work is
+28 otherwise exempt from the requirement to obtain workers' compensation coverage under 39-71-401(2)(r) with
+- 19 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 respect to a company that primarily performs agricultural work at a fixed business location or under 39-71-
+2 401(2)(d) and is not required to obtain an independent contractor's exemption certificate under 39-71-417
+3 because the person does not regularly perform agricultural work away from the person's own fixed business
+4 location. For the purposes of this subsection (2)(d), the term "agricultural" has the meaning provided in 15-1-
+5 101(1)(a)(1)(b).
+6 (3) With the approval of the insurer, an employer may elect to include as an employee under the
+7 provisions of this chapter a volunteer as defined in subsection (2)(b) or a volunteer firefighter as defined in 7-
+8 33-4510.
+9 (4) (a) If the employer is a partnership, limited liability partnership, sole proprietor, or a member-
+10 managed limited liability company, the employer may elect to include as an employee within the provisions of
+11 this chapter any member of the partnership or limited liability partnership, the owner of the sole proprietorship,
+12 or any member of the limited liability company devoting full time to the partnership, limited liability partnership,
+13 proprietorship, or limited liability company business.
+14 (b) In the event of an election, the employer shall serve upon the employer's insurer written notice
+15 naming the partners, sole proprietor, or members to be covered and stating the level of compensation coverage
+16 desired by electing the amount of wages to be reported, subject to the limitations in subsection (4)(d). A
+17 partner, sole proprietor, or member is not considered an employee within this chapter until notice has been
+18 given.
+19 (c) A change in elected wages must be in writing and is effective at the start of the next quarter
+20 following notification.
+21 (d) All weekly compensation benefits must be based on the amount of elected wages, subject to
+22 the minimum and maximum limitations of this subsection (4)(d). For premium ratemaking and for the
+23 determination of the weekly wage for weekly compensation benefits, the electing employer may elect an
+24 amount of not less than $900 a month and not more than 1 1/2 times the state's average weekly wage.
+25 (5) (a) If the employer is a quasi-public or a private corporation or a manager-managed limited
+26 liability company, the employer may elect to include as an employee within the provisions of this chapter any
+27 corporate officer or manager exempted under 39-71-401(2).
+28 (b) In the event of an election, the employer shall serve upon the employer's insurer written notice
+- 20 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 naming the corporate officer or manager to be covered and stating the level of compensation coverage desired
+2 by electing the amount of wages to be reported, subject to the limitations in subsection (5)(d). A corporate
+3 officer or manager is not considered an employee within this chapter until notice has been given.
+4 (c) A change in elected wages must be in writing and is effective at the start of the next quarter
+5 following notification.
+6 (d) For the purposes of an election under this subsection (5), all weekly compensation benefits
+7 must be based on the amount of elected wages, subject to the minimum and maximum limitations of this
+8 subsection (5)(d). For premium ratemaking and for the determination of the weekly wage for weekly
+9 compensation benefits, the electing employer may elect an amount of not less than $200 a week and not more
+10 than 1 1/2 times the state's average weekly wage.
+11 (6) Except as provided in Title 39, chapter 8, an employee or worker in this state whose services
+12 are furnished by a person, association, contractor, firm, limited liability company, limited liability partnership, or
+13 corporation, other than a temporary service contractor, to an employer, as defined in 39-71-117, is presumed to
+14 be under the control and employment of the employer. This presumption may be rebutted as provided in 39-71-
+15 117(3).
+16 (7) (a) A student currently enrolled in an elementary, secondary, or postsecondary educational
+17 institution who is participating in work-based learning activities and who is paid wages by the educational
+18 institution or business partner is the employee of the entity that pays the student's wages for all purposes under
+19 this chapter.
+20 (b) An elementary or secondary student who is not paid wages by the business partner or the
+21 educational institution in which the student is enrolled is a volunteer for whom coverage must be provided. The
+22 business partner and the educational institution shall mutually determine and agree in writing whether the
+23 business partner or the educational institution shall elect coverage for the student.
+24 (8) For purposes of this section, an "employee or worker in this state" means:
+25 (a) a resident of Montana who is employed by an employer and whose employment duties are
+26 primarily carried out or controlled within this state;
+27 (b) a nonresident of Montana whose principal employment duties are conducted within this state
+28 on a regular basis for an employer;
+- 21 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 (c) a nonresident employee of an employer from another state engaged in the construction
+2 industry, as defined in 39-71-116, within this state; or
+3 (d) a nonresident of Montana who does not meet the requirements of subsection (8)(b) and whose
+4 employer elects coverage with an insurer that allows an election for an employer whose:
+5 (i) nonresident employees are hired in Montana;
+6 (ii) nonresident employees' wages are paid in Montana;
+7 (iii) nonresident employees are supervised in Montana; and
+8 (iv) business records are maintained in Montana.
+9 (9) An insurer may require coverage for all nonresident employees of a Montana employer who do
+10 not meet the requirements of subsection (8)(b) or (8)(d) as a condition of approving the election under
+11 subsection (8)(d).
+12 (10) (a) An ambulance service not otherwise covered by subsection (1)(g) or a paid or volunteer
+13 nontransporting medical unit, as defined in 50-6-302, in service to a town, city, or county may elect to include as
+14 an employee within the provisions of this chapter a volunteer emergency care provider who serves public safety
+15 through the ambulance service not otherwise covered by subsection (1)(g) or the paid or volunteer
+16 nontransporting medical unit. The ambulance service or nontransporting medical unit may purchase workers'
+17 compensation coverage from any entity authorized to provide workers' compensation coverage under plan No.
+18 1, 2, or 3 as provided in this chapter.
+19 (b) If there is an election under subsection (10)(a), the employer shall report payroll for all
+20 volunteer emergency care providers for premium and weekly benefit purposes based on the number of
+21 volunteer hours of each emergency care provider, but no more than 60 hours, times the state's average weekly
+22 wage divided by 40 hours.
+23 (c) An ambulance service not otherwise covered by subsection (1)(g) or a paid or volunteer
+24 nontransporting medical unit, as defined in 50-6-302, may make a separate election to provide benefits as
+25 described in this subsection (10) to a member who is either a self-employed sole proprietor or partner who has
+26 elected not to be covered under this chapter, but who is covered as a volunteer emergency care provider
+27 pursuant to subsection (10)(a). When injured in the course and scope of employment as a volunteer emergency
+28 care provider, a member may instead of the benefits described in subsection (10)(b) be eligible for benefits at
+- 22 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 an assumed wage of the minimum wage established under Title 39, chapter 3, part 4, for 2,080 hours a year. If
+2 the separate election is made as provided in this subsection (10), payroll information for those self-employed
+3 sole proprietors or partners must be reported and premiums must be assessed on the assumed weekly wage.
+4 (d) A volunteer emergency care provider who receives workers' compensation coverage under this
+5 section may not receive disability benefits under Title 19, chapter 17, if the individual is also eligible as a
+6 volunteer firefighter.
+7 (e) An ambulance service not otherwise covered by subsection (1)(g) or a nontransporting medical
+8 unit, as defined in 50-6-302, that does not elect to purchase workers' compensation coverage for its volunteer
+9 emergency care providers under the provisions of this section shall annually notify its volunteer emergency care
+10 providers that coverage is not provided.
+11 (f) (i) The term "volunteer emergency care provider" means a person who is licensed by the
+12 department as provided in Title 50, chapter 6, part 2, and who serves the public through an ambulance service
+13 not otherwise covered by subsection (1)(g) or a paid or volunteer nontransporting medical unit, as defined in
+14 50-6-302, in service to a town, city, or county.
+15 (ii) The term does not include a volunteer emergency care provider who serves an employer as
+16 defined in 7-33-4510.
+17 (g) The term "volunteer hours" means the time spent by a volunteer emergency care provider in
+18 the service of an employer or as a volunteer for a town, city, or county, including but not limited to training time,
+19 response time, and time spent at the employer's premises.
+20 (11) The definition of "employee" or "worker" in subsection (1)(i) is limited to implementing the
+21 administrative purposes of this chapter and may not be interpreted or construed to create an employment
+22 relationship in any other context."
+23
+24 NEW SECTION. Section 9. Codification instruction. [Section 1] is intended to be codified as an
+25 integral part of Title 15, chapter 8, part 1, and the provisions of Title 15, chapter 8, part 1, apply to [section 1].
+26
+27 NEW SECTION. Section 10. Effective date. [This act] is effective July 1, 2027.
+28
+- 23 - Authorized Print Version – ****
+
+70th Legislature 2027 LC2605.1
+1 NEW SECTION. Section 11. Applicability. [This act] applies to property tax assessments for tax
+2 years beginning after December 31, 2027, including historical comparable sales used in establishing those
+3 assessments.
+4 - END -
+- 24 - Authorized Print Version – ****

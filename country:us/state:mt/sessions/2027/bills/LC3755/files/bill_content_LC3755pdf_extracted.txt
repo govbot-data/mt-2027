@@ -1,0 +1,33 @@
+Title: 
+Official Title: 
+Source: versions - LC3755.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC3755.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT TRANSFERRING FUNDS TO THE 9-1-1 ACCOUNT FOR
+5 DISTRIBUTION TO PUBLIC SAFETY ANSWERING POINTS; PROVIDING FOR USES OF THE
+6 TRANSFERRED FUNDING; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 NEW SECTION. Section 1. Transfer of funds. (1) The state treasurer shall transfer a total of $10
+11 million from the general fund to the account established in 10-4-304(2)(a) as follows:
+12 (a) $5 million on July 1, 2027; and
+13 (b) $5 million on July 1, 2028.
+14 (2) All money transferred pursuant to subsection (1) must be distributed to local and tribal
+15 government entities that host public safety answering points in accordance with rules adopted pursuant to 10-4-
+16 108 and may be used only for procurements or improvements to technology software and hardware. Funds
+17 may not be used for daily operations of the public safety answering points.
+18 (3) Funds transferred pursuant to this section are not subject to allocation under 10-4-304(2).
+19
+20 NEW SECTION. Section 2. Effective date. [This act] is effective on passage and approval.
+21 - END -
+- 1 - Authorized Print Version – ****

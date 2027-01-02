@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - LC1839.pdf
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+70th Legislature 2027 LC1839.1
+1 _____________ BILL NO. _____________
+2 INTRODUCED BY _________________________________________________
+3
+4 A BILL FOR AN ACT ENTITLED: “AN ACT ALLOWING CERTAIN MUNICIPALITIES TO COMPENSATE
+5 AUXILIARY OFFICERS AND VOLUNTEER RESERVE OFFICERS; REVISING THE DEFINITION OF
+6 "AUXILIARY OFFICER"; AND AMENDING SECTIONS 7-4-4201 AND 7-32-201, MCA.”
+7
+8 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+9
+10 Section 1. Section 7-4-4201, MCA, is amended to read:
+11 "7-4-4201. Salary of officers. (1) The council shall determine by ordinance or resolution the salaries
+12 and compensation of elected and appointed city officers and all city employees.
+13 (2) A municipality of the second or third class or a town as described in 7-1-4111 may compensate
+14 an auxiliary or volunteer reserve officer as defined in 7-32-201 in a manner determined by the city or town
+15 council."
+16
+17 Section 2. Section 7-32-201, MCA, is amended to read:
+18 "7-32-201. Definitions. As used in this part, the following definitions apply:
+19 (1) "Auxiliary officer" means an unsworn, part-time, volunteer member of who supports a law
+20 enforcement agency who may perform but is not limited to the performance of such functions with tasks, such
+21 as civil defense, search and rescue, office duties, crowd and traffic control, and other crime prevention activities
+22 as determined by the agency.
+23 (2) "Council" means the Montana public safety officer standards and training council established in
+24 2-15-2029.
+25 (3) "General law enforcement duties" means patrol operations performed for detection, prevention,
+26 and suppression of crime and the enforcement of criminal and traffic codes of this state and its local
+27 governments.
+28 (4) "Law enforcement agency" means a law enforcement service provided directly by a local
+- 1 - Authorized Print Version – ****
+
+70th Legislature 2027 LC1839.1
+1 government.
+2 (5) "Law enforcement officer" means a sworn, full-time, employed member of a law enforcement
+3 agency who is a peace officer, as defined in 46-1-202, and has arrest authority, as described in 46-6-210.
+4 (6) "Reserve officer" means a sworn, part-time, volunteer member of a law enforcement agency or
+5 a part-time, paid member of a law enforcement agency serving as a court officer as provided in 3-6-303. The
+6 volunteer member or the part-time paid member is a peace officer, as defined in 46-1-202, and has arrest
+7 authority, as described in 46-6-210, only when authorized to perform these functions as a representative of the
+8 law enforcement agency.
+9 (7) "Special services officer" means an unsworn, part-time, volunteer member of a law
+10 enforcement agency who may perform functions, other than general law enforcement duties, that require
+11 specialized skills, training, and qualifications, who may be required to train with a firearm, and who may carry a
+12 firearm while on assigned duty as provided in 7-32-239."
+13 - END -
+- 2 - Authorized Print Version – ****
