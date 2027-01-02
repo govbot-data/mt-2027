@@ -7,7 +7,13 @@
     "bill"
   ],
   "subject": [
-    "Education - K-12"
+    "Education - K-12",
+    "Education - School Finance",
+    "Revenue, State",
+    "Rule Making",
+    "State Finance",
+    "Taxation--Individual Income",
+    "Taxation--Property"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -53,6 +59,7 @@
     "logs_latest_update": "2026-11-28T06:43:36Z",
     "text_extraction_latest_update": "2026-12-12T22:18:07.508185Z",
     "text_extraction_from_logs_update": "2026-11-28T06:43:36Z",
-    "substance_rebuild": "mt:2027-01-01-mt-settings"
+    "substance_rebuild": "mt:2027-01-01-mt-settings",
+    "content_latest_update": "2027-01-02T13:38:19Z"
   }
 }

@@ -62,7 +62,19 @@
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC0829.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17052079",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -85,6 +97,7 @@
     "logs_latest_update": "2026-12-30T14:10:36Z",
     "text_extraction_latest_update": "2026-12-30T14:12:10.522854Z",
     "text_extraction_from_logs_update": "2026-12-30T14:10:36Z",
-    "substance_rebuild": "mt:2027-01-01-mt-settings"
+    "substance_rebuild": "mt:2027-01-01-mt-settings",
+    "content_latest_update": "2027-01-02T13:38:20Z"
   }
 }

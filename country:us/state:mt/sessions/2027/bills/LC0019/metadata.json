@@ -111,11 +111,33 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:58Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Final Drafter Review",
+      "date": "2027-01-02T03:47:44+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-02T13:38:19Z"
+      }
     }
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC0019.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17052085",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -135,9 +157,10 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:58Z",
+    "logs_latest_update": "2027-01-02T13:38:19Z",
     "text_extraction_latest_update": "2026-12-29T15:04:50.772486Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:58Z",
-    "substance_rebuild": "mt:2027-01-01-mt-settings"
+    "substance_rebuild": "mt:2027-01-01-mt-settings",
+    "content_latest_update": "2027-01-02T13:38:19Z"
   }
 }

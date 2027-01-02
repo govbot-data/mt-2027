@@ -58,11 +58,43 @@
       "_processing": {
         "log_file_created": "2026-12-29T15:01:56Z"
       }
+    },
+    {
+      "description": "(LC) Draft in Final Drafter Review",
+      "date": "2027-01-01T22:21:30+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-02T13:38:19Z"
+      }
+    },
+    {
+      "description": "(LC) Draft in Assembly",
+      "date": "2027-01-02T00:56:19+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-02T13:38:19Z"
+      }
     }
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC1839.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17054575",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -82,9 +114,10 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-29T15:01:56Z",
+    "logs_latest_update": "2027-01-02T13:38:19Z",
     "text_extraction_latest_update": "2026-12-29T15:04:47.258042Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:56Z",
-    "substance_rebuild": "mt:2027-01-01-mt-settings"
+    "substance_rebuild": "mt:2027-01-01-mt-settings",
+    "content_latest_update": "2027-01-02T13:38:19Z"
   }
 }

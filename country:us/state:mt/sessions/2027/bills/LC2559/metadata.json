@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC2559",
-  "title": "Constitutional amendment revising term limits",
+  "title": "Constitutional amendment to revise legislative term limits",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -54,6 +54,7 @@
     "logs_latest_update": "2026-12-04T14:32:46Z",
     "text_extraction_latest_update": "2026-12-12T22:17:16.690087Z",
     "text_extraction_from_logs_update": "2026-12-04T14:32:46Z",
-    "substance_rebuild": "mt:2027-01-01-mt-settings"
+    "substance_rebuild": "mt:2027-01-01-mt-settings",
+    "content_latest_update": "2027-01-02T13:38:20Z"
   }
 }

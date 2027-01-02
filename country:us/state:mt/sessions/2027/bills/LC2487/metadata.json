@@ -63,7 +63,19 @@
   ],
   "sponsorships": [],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "LC2487.pdf",
+      "links": [
+        {
+          "url": "https://api.legmt.gov/docs/v1/documents/getContent?documentId=17052074",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -86,6 +98,7 @@
     "logs_latest_update": "2026-12-25T13:40:35Z",
     "text_extraction_latest_update": "2026-12-25T13:41:54.961542Z",
     "text_extraction_from_logs_update": "2026-12-25T13:40:35Z",
-    "substance_rebuild": "mt:2027-01-01-mt-settings"
+    "substance_rebuild": "mt:2027-01-01-mt-settings",
+    "content_latest_update": "2027-01-02T13:38:18Z"
   }
 }

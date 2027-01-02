@@ -121,6 +121,16 @@
       "_processing": {
         "log_file_created": "2026-12-31T14:26:14Z"
       }
+    },
+    {
+      "description": "(S) Hearing - (S) Business, Labor and Economic Affairs",
+      "date": "2027-01-01T20:37:36+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-02T13:38:18Z"
+      }
     }
   ],
   "sponsorships": [
@@ -183,7 +193,7 @@
     "division_id": "ocd-division/country:us/state:mt"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-31T14:26:14Z",
+    "logs_latest_update": "2027-01-02T13:38:18Z",
     "text_extraction_latest_update": "2026-12-31T14:28:53.257420Z",
     "text_extraction_from_logs_update": "2026-12-31T14:26:14Z",
     "text_extraction_from_content_update": "",

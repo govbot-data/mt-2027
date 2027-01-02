@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "LC1951",
-  "title": "Generally revise legislative process",
+  "title": "Require alphabetical seating of legislators in chambers",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -83,6 +83,7 @@
     "logs_latest_update": "2026-12-29T15:01:57Z",
     "text_extraction_latest_update": "2026-12-29T15:02:50.813817Z",
     "text_extraction_from_logs_update": "2026-12-29T15:01:57Z",
-    "substance_rebuild": "mt:2027-01-01-mt-settings"
+    "substance_rebuild": "mt:2027-01-01-mt-settings",
+    "content_latest_update": "2027-01-02T13:38:18Z"
   }
 }
